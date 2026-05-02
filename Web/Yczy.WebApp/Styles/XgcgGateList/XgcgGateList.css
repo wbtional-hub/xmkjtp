@@ -1,0 +1,246 @@
+﻿@charset "UTF-8";
+
+@font-face {
+    font-family: "PingFangSC-Medium";
+    src: url("Font/PingFangMedium.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "SourceHanSansCN-Regular";
+    src: url("Font/SourceHanSansCNRegular.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    background: #0e1f34;
+}
+
+/*滚动条*/
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+    overflow: auto;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #0b3770;
+    min-height: 25px;
+    min-width: 25px;
+    border: 1px solid #1263cb;
+}
+
+    ::-webkit-scrollbar-thumb:hover {
+        background-color: #0950a7;
+    }
+
+.ui-hide {
+    display:none;
+}
+
+/*滑道*/
+::-webkit-scrollbar-track {
+    background-color: inherit;
+    border: 1px solid #093a78;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+}
+
+html {
+    background: #0e1f34;
+}
+
+body {
+    padding-top: 15px;
+}
+
+
+.ui-station {
+    float: left;
+    margin: 0 0 15px 15px;
+    padding-top: 10px;
+    
+    border: solid 1px #095bc6;
+    border-radius: 10px;
+}
+
+.ui-station-head {
+    height: 42px;
+    border-left: 9px solid #1c80ff;
+    background-color: #0f3564;
+}
+
+.ui-station-body {
+    white-space: nowrap;
+    overflow-y: hidden;
+}
+
+.ui-station-head-text {
+    float: left;
+    margin-left: 30px;
+    font-size: 24px;
+    line-height: 42px;
+    color: white;
+}
+
+.ui-station-head-time {
+    float: right;
+    margin-right: 30px;
+    font-size: 14px;
+    line-height: 42px;
+    color: #afd3ff;
+}
+
+/*设备 */
+.ui-station-device {
+    float: left;
+    width: 230px;
+    min-height:200px;
+    border-left: solid 1px #0b438d;
+}
+
+    .ui-station-device:first-child {
+        /*width: 190px;*/
+        border-left: none;
+    }
+
+.ui-station-device-head {
+    height: 40px;
+    text-align: center;
+}
+
+.ui-station-device-name {
+    font-size:16px;
+    line-height: 40px;
+    color: white;
+    font-weight: bold;
+}
+
+.ui-station-device-body {
+    padding-bottom:7px;
+    white-space: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.ui-station-device-row {
+    min-height: 38px;
+    overflow: hidden;
+}
+
+.ui-station-device-leftcol {
+    float: left;
+    width: 42%;
+    text-align: right;
+}
+
+.ui-station-device-rightcol {
+    position:relative;
+    float: left;
+    width: 58%;
+    overflow: hidden;
+}
+
+
+.ui-station-tag-name {
+    font-size:16px;
+    line-height: 38px;
+    color: #a5a5a5;
+}
+
+/*标签*/
+.ui-station-tag {
+    float:left;
+    min-width: 90px;
+    height: 26px;
+    margin-top:6px;
+    border-radius: 4px;
+    text-align: center;
+    color:#e0e9f2;
+}
+
+.ui-station-tag-normal {
+    border: solid 1px #119bfe;
+    color: #119bfe;
+    background-color:#0d2f5c;
+}
+
+.ui-station-tag-0 {
+    border: solid 1px red;
+    color: red;
+    background-color:#302e44;
+}
+
+.ui-station-tag-1, .ui-station-tag-2 {
+    border: solid 1px #35c85e;
+    color: #35c85e;
+    background-color:#14404d;
+}
+
+.ui-station-tag-3 {
+    border: solid 1px #ff9a2e;
+    color: #ff9a2e;
+    background-color:#263346;
+}
+
+.ui-station-tag-value {
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.ui-station-tag-unit {
+    font-size: 16px;
+    padding-left: 5px;
+    line-height: 24px;
+}
+
+/*按钮*/
+.ui-station-btn {
+    float:left;
+    width:26px;
+    height:26px;
+    margin-left:7px;
+    margin-top:6px;
+}
+
+.ui-station-ope {
+    display:block;
+    width:26px;
+    height:26px;
+    background:url(Images/kz.png) no-repeat center;
+    cursor:pointer;
+    outline:none;
+    border:none;
+}
+
+.ui-window-tool {
+    height:40px;
+    padding-top:4px;
+    text-align:center;
+}
+
+.ui-li {
+    float:left;
+    margin-left:30px;
+}
+
+    .ui-li:first-child {
+        margin-left:0;
+    }
+
+.ui-state {
+    text-align:center;
+}
+
+.ui-ope-btn {
+    margin-right:20px;
+}

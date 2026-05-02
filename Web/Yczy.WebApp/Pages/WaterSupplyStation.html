@@ -1,0 +1,108 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>供水站点</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Common/Form.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+    <style type="text/css">
+        body {
+            font-family: 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
+            font-size: 14px;
+            background-color: #edf1f4;
+        }
+
+        .tabs-header {
+            display:none;
+        }
+
+        .ui-left-col {
+            position: relative;
+            height: 100%;
+            border-right: solid 5px #3e8fce;
+        }
+
+        .ui-left-col-inner {
+            position: absolute;
+            height: 100%;
+            width: 132px;
+            left: 0;
+            right: 0;
+            background-color: transparent;
+        }
+
+        .ui-left-col-link:link, .ui-left-col-link:visited {
+            display: block;
+            height: 40px;
+            line-height: 40px;
+            padding-left: 18px;
+            color: #2d3130;
+        }
+
+        .ui-left-col-link:hover {
+            color: deepskyblue;
+            border-right: solid 5px #e57505;
+        }
+
+        .ui-left-col-link-selected:link, .ui-left-col-link-selected:visited {
+            color: #0099cd;
+            border-right: solid 5px #e57505;
+            border-left: solid 2px #0099cd;
+        }
+
+        .ui-right-col {
+            position:absolute;
+            left:0;
+            top:10px;
+        }
+        .ui-right-col-link:link, .ui-right-col-link:visited {
+            display:block;
+            float:left;
+            width:100px;
+            height:34px;
+            line-height:34px;
+            border:solid 1px #09c9f6;
+            margin-left:10px;
+            color:black;
+            text-align:center;
+            border-radius:6px;
+            font-size:16px;
+            color:black;
+            background-color:white;
+        }
+
+        .ui-right-col-link:hover {
+            opacity:0.8;
+        }
+
+        .ui-right-col-link-selected:link, .ui-right-col-link-selected:visited {
+            background-color:#c2e0f4;
+            color:black;
+        }
+    </style>
+</head>
+<body id="wrapper">
+    <div data-options="region:'west',split:false,border:false" style="width:150px;padding:0 0 0 18px; background-color:transparent; overflow:hidden;">
+        <div class="ui-left-col">
+            <div id="menu" class="ui-left-col-inner"></div>
+        </div>
+    </div>
+    <div data-options="region:'center',split:false,border:false">
+        <div id="tabs"></div>
+        <div id="submen" class="ui-right-col">
+            <!--<a class="ui-right-col-link ui-right-col-link-selected" href="javascript:void(0);">工艺图</a>
+            <a class="ui-right-col-link" href="javascript:void(0);">表格图</a>-->
+        </div>
+    </div>
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/WaterSupplyStation.js"></script>
+</body>
+</html>

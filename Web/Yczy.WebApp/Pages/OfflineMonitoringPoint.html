@@ -1,0 +1,53 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>离线监测点</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Fancybox/jquery.fancybox.min.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+    <link href="../Styles/StationRealtimeData/StationRealtimeData.css" rel="stylesheet" />
+    <style type="text/css">
+        .ui-updatetime {
+            display: inline-block;
+            min-width: 129px;
+            text-align: right;
+        }
+
+        .ui-station-name {
+            width: 185px;
+        }
+        .ui-time {
+            width:150px;
+            padding-right:5px;
+             text-align: right;
+        }
+    </style>
+</head>
+<body>
+    <div id="main" class="ui-wrapper" data-bind="template: { name: 'station-template', foreach: stationList,as:'station' }"></div>
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Plugins/Fancybox/jquery.fancybox.min.js"></script>
+    <script src="../Scripts/Plugins/Knockout/knockout.debug.js"></script>
+    <script src="../Scripts/Plugins/Knockout/knockout.mapping-2.4.1.debug.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/OfflineMonitoringPoint.js"></script>
+    <script id="station-template" type="text/html">
+        <div class="ui-station ui-station-custom">
+            <div class="ui-head" data-bind="text: station.Title() +'('+ station.Number()+')',attr: { id: station.Code}"></div>
+            <div class="ui-body" data-bind="foreach: {data:Child,as:'child'}">
+                <div class="ui-row">
+                    <div class="ui-station-name" data-bind="text:Name,attr: { title:Name}"></div>
+                    <div class="ui-time" data-bind="text:UpdateTime()==null?'无时间':UpdateTime()"></div>
+                </div>
+            </div>
+        </div>
+    </script>
+</body>
+</html>

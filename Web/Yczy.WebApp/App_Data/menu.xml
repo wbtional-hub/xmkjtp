@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8" ?> 
+<root>
+	<!--accessType:anonymous、authenticated、authorized-->
+	<module moduleName="匿名模块" moduleCode="11" isDisplay="false">
+		<menu menuName="登录" menuCode="1101" isDisplay="false">
+			<function code="120101" name="查看" accessType="anonymous">
+				<url>Pages/Login.html</url>
+				<url>api/Base/GetCaptcha</url>
+				<url>api/Base/Login</url>
+				<url>api/Base/IsLogin</url>
+				<url>api/File/PublicPostFile</url>
+				<url>api/File/PublicGetFile</url>
+				<url>api/File/PublicDeleteFile</url>
+			</function>
+		</menu>
+	</module>
+	<module moduleName="认证模块" moduleCode="12" isDisplay="false">
+		<menu menuName="共用" menuCode="1201" isDisplay="false">
+			<function code="120101" name="获取当前用户信息" accessType="authenticated">
+				<url>api/services/Common/User/GetCurrentUser</url>
+			</function>
+			<function code="120102" name="修改当前用户资料" accessType="authenticated">
+				<url>Pages/EditProfile.html</url>
+				<url>api/services/Common/User/UpdateCurrentUser</url>
+			</function>
+			<function code="120103" name="修改当前用户密码" accessType="authenticated">
+				<url>api/services/Common/User/ChangePassword</url>
+			</function>
+			<function code="120104" name="退出登录" accessType="authenticated">
+				<url>api/Base/Logout</url>
+			</function>
+			<function code="120105" name="下载资料" accessType="authenticated">
+				<url>api/Login/Download</url>
+				<url>api/File/PostFile</url>
+				<url>api/File/GetFile</url>
+				<url>api/File/DeleteFile</url>
+			</function>
+		</menu>
+	</module>
+	<module moduleName="系统管理" moduleCode="13" isDisplay="true">
+		<menu menuName="用户管理" menuCode="1301" isDisplay="true">
+			<function code="130101" name="查看" accessType="authorized">
+				<url>Pages/UserList.html</url>
+				<url>Pages/UserView.html</url>
+				<url>api/services/Common/User/GetList</url>
+				<url>api/services/Common/User/GetByid</url>
+			</function>
+			<function code="130102" name="新建" accessType="authorized">
+				<url>Pages/UserEdit.html</url>
+				<url>api/services/Common/User/Create</url>
+				<url>api/services/Common/User/CheckNotExist</url>
+			</function>
+			<function code="130103" name="编辑" accessType="authorized">
+				<url>Pages/UserEdit.html</url>
+				<url>api/services/Common/User/Update</url>
+				<url>api/services/Common/User/CheckNotExist</url>
+			</function>
+			<function code="130104" name="删除" accessType="authorized">
+				<url>api/services/Common/User/DeleteById</url>
+			</function>
+			<function code="130105" name="锁定" accessType="authorized">
+				<url>api/services/Common/User/Lockout</url>
+			</function>
+			<function code="130106" name="取消锁定" accessType="authorized">
+				<url>api/services/Common/User/Unlock</url>
+			</function>
+			<function code="130107" name="修改密码" accessType="authorized">
+				<url>api/services/Common/User/ChangePassword</url>
+			</function>
+		</menu>
+		<menu menuName="组织管理" menuCode="1302" isDisplay="true">
+			<function code="130201" name="查看" accessType="authorized">
+				<url>Pages/OrganizationList.html</url>
+				<url>Pages/OrganizationView.html</url>
+				<url>api/services/Common/Organization/GetList</url>
+				<url>api/services/Common/Organization/GetByid</url>
+			</function>
+			<function code="130202" name="新建" accessType="authorized">
+				<url>Pages/OrganizationEdit.html</url>
+				<url>api/services/Common/Organization/Create</url>
+				<url>api/services/Common/Organization/CheckNotExist</url>
+			</function>
+			<function code="130203" name="编辑" accessType="authorized">
+				<url>Pages/OrganizationEdit.html</url>
+				<url>api/services/Common/Organization/Update</url>
+				<url>api/services/Common/Organization/CheckNotExist</url>
+			</function>
+			<function code="130204" name="删除" accessType="authorized">
+				<url>api/services/Common/Organization/DeleteById</url>
+			</function>
+		</menu>
+		<menu menuName="关于系统" menuCode="1303"  isDisplay="true">
+			<function code="130301" name="查看" accessType="authorized">
+				<url>Pages/AboutUs.html</url>
+			</function>
+		</menu>
+	</module>
+	<module moduleName="设施管理" moduleCode="14" isDisplay="true">
+		<menu menuName="科技设施一张图" menuCode="1401" isDisplay="true">
+			<function code="140101" name="查看" accessType="authorized">
+				<url>Pages/DisplayOnMap.html</url>
+				<url>api/services/common/Facility/GetList</url>
+				<url>api/services/common/FacilityCategory/GetList</url>
+			</function>
+		</menu>
+		<menu menuName="科技设施管理" menuCode="1402" isDisplay="true">
+			<function code="140201" name="查看" accessType="authorized">
+				<url>Pages/FacilityList.html</url>
+				<url>Pages/FacilityView.html</url>
+				<url>api/services/Common/Facility/GetList</url>
+				<url>api/services/Common/Facility/GetByid</url>
+				<url>api/services/Common/Facility/GetByCode</url>
+			</function>
+			<function code="140202" name="新建" accessType="authorized">
+				<url>Pages/OrganizationEdit.html</url>
+				<url>api/services/Common/Facility/Create</url>
+				<url>api/services/Common/Facility/CheckNotExist</url>
+			</function>
+			<function code="140203" name="编辑" accessType="authorized">
+				<url>Pages/OrganizationEdit.html</url>
+				<url>api/services/Common/Facility/Update</url>
+				<url>api/services/Common/Facility/CheckNotExist</url>
+			</function>
+			<function code="140204" name="删除" accessType="authorized">
+				<url>api/services/Common/Facility/DeleteById</url>
+			</function>
+			<function code="140205" name="入库" accessType="authorized">
+				<url>api/services/Common/Facility/Approve</url>
+			</function>
+			<function code="140206" name="打回" accessType="authorized">
+				<url>api/services/Common/Facility/Return</url>
+			</function>
+		</menu>
+		<menu menuName="移动端科技设施管理" menuCode="1403" isDisplay="true">
+			<function code="140301" name="查看" accessType="authorized">
+				<url>api/services/Common/Facility/GetListForMobile</url>
+				<url>api/services/Common/Facility/GetByIdForMobile</url>
+				<url>api/services/Common/Facility/GetByCode</url>
+			</function>
+			<function code="140302" name="新建" accessType="authorized">
+				<url>Pages/OrganizationEdit.html</url>
+				<url>api/services/Common/Facility/CreateForMobile</url>
+				<url>api/services/Common/Facility/CheckNotExist</url>
+			</function>
+			<function code="140303" name="编辑" accessType="authorized">
+				<url>Pages/OrganizationEdit.html</url>
+				<url>api/services/Common/Facility/UpdateForMobile</url>
+				<url>api/services/Common/Facility/CheckNotExist</url>
+			</function>
+			<function code="140304" name="删除" accessType="authorized">
+				<url>api/services/Common/Facility/DeleteByIdForMobile</url>
+			</function>
+			<function code="140305" name="申请入库" accessType="authorized">
+				<url>api/services/Common/Facility/Apply</url>
+			</function>
+			<function code="140306" name="撤回" accessType="authorized">
+				<url>api/services/Common/Facility/Withdraw</url>
+			</function>
+		</menu>
+		<menu menuName="设施类别管理" menuCode="1404" isDisplay="true">
+			<function code="140401" name="查看" accessType="authorized">
+				<url>Pages/FacilityCategoryList.html</url>
+				<url>Pages/FacilityCategoryView.html</url>
+				<url>api/services/Common/FacilityCategory/GetList</url>
+				<url>api/services/Common/FacilityCategory/GetByid</url>
+			</function>
+			<function code="140402" name="新建" accessType="authorized">
+				<url>Pages/FacilityCategoryEdit.html</url>
+				<url>api/services/Common/FacilityCategory/Create</url>
+			</function>
+			<function code="140403" name="编辑" accessType="authorized">
+				<url>Pages/FacilityCategoryEdit.html</url>
+				<url>api/services/Common/FacilityCategory/Update</url>
+			</function>
+			<function code="140404" name="删除" accessType="authorized">
+				<url>api/services/Common/FacilityCategory/DeleteById</url>
+			</function>
+		</menu>
+		<menu menuName="地名管理" menuCode="1405" isDisplay="true">
+			<function code="140501" name="查看" accessType="authorized">
+				<url>Pages/GeognameList.html</url>
+				<url>Pages/GeognameView.html</url>
+				<url>api/services/Common/Geogname/GetList</url>
+				<url>api/services/Common/Geogname/GetByid</url>
+			</function>
+			<function code="140502" name="新建" accessType="authorized">
+				<url>Pages/GeognameEdit.html</url>
+				<url>api/services/Common/Geogname/Create</url>
+			</function>
+			<function code="140503" name="编辑" accessType="authorized">
+				<url>Pages/GeognameEdit.html</url>
+				<url>api/services/Common/Geogname/Update</url>
+			</function>
+			<function code="140504" name="删除" accessType="authorized">
+				<url>api/services/Common/Geogname/DeleteById</url>
+			</function>
+		</menu>
+		<menu menuName="行政区划管理" menuCode="1406" isDisplay="true">
+			<function code="140601" name="查看" accessType="authorized">
+				<url>Pages/DivisionList.html</url>
+				<url>Pages/DivisionView.html</url>
+				<url>api/services/Common/Division/GetList</url>
+				<url>api/services/Common/Division/GetByid</url>
+				<url>api/services/Common/Division/GetAllDivision</url>
+				<url>api/services/Common/Division/GetChildList</url>
+			</function>
+			<function code="140602" name="新建" accessType="authorized">
+				<url>Pages/DivisionEdit.html</url>
+				<url>api/services/Common/Division/Create</url>
+			</function>
+			<function code="140603" name="编辑" accessType="authorized">
+				<url>Pages/DivisionEdit.html</url>
+				<url>api/services/Common/Division/Update</url>
+			</function>
+			<function code="140604" name="删除" accessType="authorized">
+				<url>api/services/Common/Division/DeleteById</url>
+			</function>
+		</menu>
+		<menu menuName="科技设施统计" menuCode="1407" isDisplay="true">
+			<function code="140701" name="查看" accessType="authorized">
+				<url>Pages/FacilityStatistic.html</url>
+				<url>api/services/common/desktop/GetFacilityCountByDivision</url>
+				<url>api/services/common/desktop/GetFacilityCountByCategory</url>
+				<url>api/services/common/desktop/GetFacilityCountByMaterial</url>
+			</function>
+		</menu>
+	</module>
+</root>

@@ -1,0 +1,116 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>接收报警位号管理</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Common/Form.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="ui-page-loading"></div>
+    <div id="wrapper">
+        <form id="mainForm" class="ui-form">
+            <div class="ui-card">
+                <div class="ui-card-body">
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label required">接收人</label>
+                            </div>
+                            <div class="control">
+                                <input id="RealName" name="RealName" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                         <div class="col2">
+                            <div class="field">
+                                <label class="label required">位号注释名</label>
+                            </div>
+                            <div class="control">
+                                <input id="NoteName" name="NoteName" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">位号的场站</label>
+                            </div>
+                            <div class="control">
+                                <input id="StationName" name="StationName" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">位号的构筑物</label>
+                            </div>
+                            <div class="control">
+                                <input id="StructureTypeName" name="StructureTypeName" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                      
+                         <div class="col2">
+                            <div class="field">
+                                <label class="label required">一级报警</label>
+                            </div>
+                            <div class="control">
+                                <input id="ReceiveLevelOneAlarm" name="ReceiveLevelOneAlarm" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                         <div class="col2">
+                            <div class="field">
+                                <label class="label required">二级报警</label>
+                            </div>
+                            <div class="control">
+                                <input id="ReceiveLevelTwoAlarm" name="ReceiveLevelTwoAlarm" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                         <div class="col2">
+                            <div class="field">
+                                <label class="label required">三级报警</label>
+                            </div>
+                            <div class="control">
+                                <input id="ReceiveLevelThreeAlarm" name="ReceiveLevelThreeAlarm" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="ui-hide">
+                <input type="text" id="ParameterId" name="ParameterId" />
+                <input type="text" id="AlarmReceiverId" name="AlarmReceiverId" />
+                <input type="text" id="Id" name="Id" />
+            </div>
+        </form>
+    </div>
+    <div id="toolbar" class="ui-toolbar">
+        <div class="ui-toolbar-options">
+            <div class="ui-space">
+                <div class="ui-space-item">
+                    <a id="close" href="javascript:void(0);" class="btn" data-options="">关 闭</a>
+                </div>
+                <div class="ui-space-item">
+                    <a id="reset" href="javascript:void(0);" class="btn" data-options="">重 置</a>
+                </div>
+                <div class="ui-space-item">
+                    <a id="save" href="javascript:void(0);" class="btn btn-primary" data-options="">保 存</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/AlarmReceiverAndParameterEdit.js"></script>
+</body>
+</html>

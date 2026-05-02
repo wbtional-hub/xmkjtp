@@ -1,0 +1,263 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>查询数据</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Common/Form.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="ui-page-loading"></div>
+    <div id="panel" style="background-color: #f0f2f5;">
+        <div id="layout">
+            <div data-options="region:'north',split:false,border:false" style="height: 154px;padding: 10px;background-color: transparent;">
+                <div id="northBox" style="background-color: white; padding:0 10px;">
+                    <form id="mainForm" class="ui-form">
+                        <div class="row row-start">
+                            <div class="col2">
+                                <div class="field">
+                                    <label class="label required">开始时间</label>
+                                </div>
+                                <div class="control">
+                                    <input id="StartTime" name="StartTime" type="text" style="width:100%;" />
+                                </div>
+                            </div>
+                            <div class="col2">
+                                <div class="field">
+                                    <label class="label required">截止时间</label>
+                                </div>
+                                <div class="control">
+                                    <input id="EndTime" name="EndTime" type="text" style="width:100%;" />
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col2">
+                                <div class="field">
+                                    <label class="label">时间级别</label>
+                                </div>
+                                <div class="control">
+                                    <input id="TimeLevel" name="TimeLevel" type="text" style="width:100%;" />
+                                </div>
+                            </div>
+                            <div class="col2 search-button">
+                                <div class="ui-space">
+                                    <div class="ui-space-item">
+                                        <a href="javascript:void(0);" id="btnReset" class="btn" data-options="">重 置</a>
+                                    </div>
+                                    <div class="ui-space-item">
+                                        <a href="javascript:void(0);" id="btnQuery" class="btn btn-primary" data-options="">查 询</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ui-hide">
+                            <input type="hidden" id="ParameterId" name="ParameterId" value="" />
+                            <input type="hidden" id="Unit" />
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div data-options="region:'center',split:false,border:false" style="padding:0 10px 10px; background-color:transparent;">
+                <div id="tab">
+                    <div title="图 表" style="display:none;" data-options="onResize:function(){ QueryData.resizeChart(); }">
+                        <div id="chart" style="width:100%;height:100%"></div>
+                    </div>
+                    <div title="表 格" style="display:none;" data-options="onResize:function(){ QueryData.resizeChart(); }">
+                        <table id="dg"></table>
+                    </div>
+                    <div title="报警规则" style="display:none;" data-options="onResize:function(){ QueryData.resizeChart(); }">
+                        <form id="subForm" class="ui-form">
+                            <div class="ui-card">
+                                <div class="ui-card-body">
+                                    <div class="row" style="text-align:center;height:40px;line-height:30px;font-size:16px; font-weight:bold;padding-bottom:10px;">
+                                        <span id="name2"></span>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col4">
+                                            <div class="field">
+                                                <label class="label required">通知间隔分钟</label>
+                                            </div>
+                                            <div class="control">
+                                                <input id="NotificationIntervalMinutes" name="NotificationIntervalMinutes" type="text" style="width:100%;" />
+                                            </div>
+                                        </div>
+                                        <div class="col4">
+                                            <div class="field">
+                                                <label class="label">启用状态</label>
+                                            </div>
+                                            <div class="control">
+                                                <input id="IsEnabled" name="IsEnabled" type="text" style="width:100%;" />
+                                            </div>
+                                        </div>
+                                        <div class="col4">
+                                            
+                                        </div>
+                                        <div class="col4">
+                                            
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col2">
+                                            <div class="field">
+                                                <label class="label">一级报警上限</label>
+                                            </div>
+                                            <div class="control">
+                                                <input id="LevelOneUpperLimit" name="LevelOneUpperLimit" type="text" style="width:100%;" />
+                                            </div>
+                                        </div>
+                                         <div class="col2">
+                                            <div class="field">
+
+                                            </div>
+                                            <div class="control">
+
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col2">
+                                            <div class="field">
+                                                <label class="label">二级报警上限</label>
+                                            </div>
+                                            <div class="control">
+                                                <input id="LevelTwoUpperLimit" name="LevelTwoUpperLimit" type="text" style="width:100%;" />
+                                            </div>
+                                        </div>
+                                        <div class="col2">
+                                            <div class="field">
+
+                                            </div>
+                                            <div class="control">
+
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="row">
+                                        <div class="col2">
+                                            <div class="field">
+                                                <label class="label">二级报警下限</label>
+                                            </div>
+                                            <div class="control">
+                                                <input id="LevelTwoLowerLimit" name="LevelTwoLowerLimit" type="text" style="width:100%;" />
+                                            </div>
+                                        </div>
+                                        <div class="col2">
+                                            <div class="field">
+                                                <label class="label">参考上限值</label>
+                                            </div>
+                                            <div class="control">
+                                                <input id="ReferenceUpperLimit" type="text" style="width:100%;" />
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="row">
+                                        <div class="col2">
+                                            <div class="field">
+                                                <label class="label">一级报警下限</label>
+                                            </div>
+                                            <div class="control">
+                                                <input id="LevelOneLowerLimit" name="LevelOneLowerLimit" type="text" style="width:100%;" />
+                                            </div>
+                                        </div>
+                                        <div class="col2">
+                                            <div class="field">
+                                                <label class="label">参考下限值</label>
+                                            </div>
+                                            <div class="control">
+                                                <input id="ReferenceLowerLimit" type="text" style="width:100%;" />
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col2">
+                                            <div class="field">
+
+                                            </div>
+                                            <div class="control">
+                                                <a href="javascript:void(0);" id="removeRule">删除报警规则</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                                <a href="javascript:void(0);" id="save">保存报警规则</a>
+                                            </div>
+                                        </div>
+                                        <div class="col2">
+                                            <div class="field">
+
+                                            </div>
+                                            <div class="control">
+                                                <a href="javascript:void(0);" id="saveReferenceLimit">保存参考限值</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="ui-hide">
+                                <input type="hidden" id="Id" name="Id" />
+                                <input id="AlarmRuleName" name="AlarmRuleName" type="text" />
+                                <input id="AlarmType" name="AlarmType" type="text" />
+                                <input id="LimitType" name="LimitType" type="text" />
+                                <input id="LevelThreeUpperLimit" name="LevelThreeUpperLimit" type="text" />
+                                <input id="LevelThreeLowerLimit" name="LevelThreeLowerLimit" type="text" />
+                                <input id="SerialNumber" name="SerialNumber" type="text" />
+                                <input id="Description" name="Description" type="text" />
+                            </div>
+                        </form>
+                    </div>
+                    <div title="报 表" style="display:none;" data-options="onResize:function(){ QueryData.resizeChart(); }">
+                        <div class="ui-card">
+                            <div class="ui-card-body">
+                                <div class="row">
+                                    <div class="col2">
+                                        <div class="field">
+                                            <label class="label required">开始日期</label>
+                                        </div>
+                                        <div class="control">
+                                            <input id="StartExportDate" name="StartExportDate" type="text" style="width:100%;" />
+                                        </div>
+                                    </div>
+                                    <div class="col2">
+                                        <div class="field">
+                                        </div>
+                                        <div class="control">
+                                            <a href="javascript:void(0);" id="exportWaterPressureReport">导出水压报表</a>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="footer" class="ui-toolbar">
+        <div class="ui-toolbar-options">
+            <div class="ui-space">
+                <div class="ui-space-item">
+                    <a id="download" href="javascript:void(0);" class="btn" data-options="">下 载</a>
+                </div>
+                <div class="ui-space-item">
+                    <a id="close" href="javascript:void(0);" class="btn btn-primary" data-options="">关 闭</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="ui-hide">
+        <iframe id="downloader"></iframe>
+    </div>
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Plugins/Date/moment.min.js"></script>
+    <script src="../Scripts/Plugins/Echarts/echarts.min.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/QueryData.js?v=20230923"></script>
+</body>
+</html>

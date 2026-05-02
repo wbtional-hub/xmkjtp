@@ -1,0 +1,65 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>参数类型管理</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Common/Form.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+</head>
+<body id="wrapper" style="background-color: #f0f2f5;">
+    <div class="ui-page-loading"></div>
+    <div data-options="region:'north',split:false,border:false" style="height: 100px;padding: 10px;background-color: transparent;">
+        <div id="northBox" style="background-color: white; padding:0 10px;">
+            <form id="mainForm" class="ui-form">
+                <div class="row row-start">
+                    <div class="col3">
+                        <div class="field">
+                            <label class="label">关键字</label>
+                        </div>
+                        <div class="control">
+                            <input id="Key" name="Key" type="text" style="width:100%;" />
+                        </div>
+                    </div>
+                    <div class="col3">
+                        <div class="field">
+                            <label class="label">分组</label>
+                        </div>
+                        <div class="control">
+                            <input id="GroupName" name="GroupName" type="text" style="width:100%;" />
+                        </div>
+                    </div>
+                    <div class="col3 search-button">
+                        <div class="ui-space">
+                            <div class="ui-space-item">
+                                <a href="javascript:void(0);" id="btnReset" class="btn" data-options="">重 置</a>
+                            </div>
+                            <div class="ui-space-item">
+                                <a href="javascript:void(0);" id="btnQuery" class="btn btn-primary" data-options="">查 询</a>
+                            </div>
+                        </div>
+                        <!--<div class="ui-space">
+                            <a>更多<span class="ui-more">>></span></a>
+                        </div>-->
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div data-options="region:'center',split:false,border:false" style="padding:0 10px 10px; background-color:transparent;">
+        <table id="dg"></table>
+    </div>
+    <div id="toolbar" class="ui-toolbar">
+        <div class="ui-toolbar-title">参数列表</div>
+    </div>
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/ParameterTypeList.js"></script>
+</body>
+</html>

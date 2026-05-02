@@ -1,0 +1,13 @@
+﻿cjy01,Abcd1234,采集员
+gdwxy,Abcd1234,工单维修员
+gdgly,Abcd1234,工单管理员
+xjy01,Abcd1234,巡检员
+xjgly,Abcd1234,巡检管理员
+-------------------------------
+采集员	collector
+工单维修员	repairman
+工单管理员	workorder_manager
+巡检员	inspector
+巡检管理员	inspect_manager
+系统管理员	admin
+运维管理员	manager

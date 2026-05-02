@@ -1,0 +1,87 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>编辑解析文本规则</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Common/Form.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="ui-page-loading"></div>
+    <div id="wrapper">
+        <form id="mainForm" class="ui-form">
+                <div class="ui-card">
+                    <div class="ui-card-body">
+                        <div class="row">
+                            <div class="col2">
+                                <div class="field">
+                                    <label class="label required">规则名称</label>
+                                </div>
+                                <div class="control">
+                                    <input id="Name" name="Name" type="text" style="width:100%;" />
+                                </div>
+                            </div>
+                            <div class="col2">
+                                <div class="field">
+                                    <label class="label">序号</label>
+                                </div>
+                                <div class="control">
+                                    <input id="SerialNumber" name="SerialNumber" type="text" style="width:100%;" />
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col1">
+                                <div class="field">
+                                    <label class="label required">源码</label>
+                                </div>
+                                <div class="control multiline" style="min-height: 304px;">
+                                    <input id="SourceCode" name="SourceCode" type="text" style="width:100%;" />
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col1">
+                                <div class="field">
+                                    <label class="label">描述</label>
+                                </div>
+                                <div class="control multiline">
+                                    <input id="Remark" name="Remark" type="text" style="width:100%;" />
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="ui-hide">
+                    <input type="hidden" id="Id" name="Id" />
+                </div>
+            </form>
+
+    </div>
+    <div id="toolbar" class="ui-toolbar">
+        <div class="ui-toolbar-options">
+            <div class="ui-space">
+                <div class="ui-space-item">
+                    <a id="close" href="javascript:void(0);" class="btn" data-options="">关 闭</a>
+                </div>
+                <div class="ui-space-item">
+                    <a id="reset" href="javascript:void(0);" class="btn" data-options="">重 置</a>
+                </div>
+                <div class="ui-space-item">
+                    <a id="save" href="javascript:void(0);" class="btn btn-primary" data-options="">保 存</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/ParseTextRuleEdit.js"></script>
+</body>
+</html>

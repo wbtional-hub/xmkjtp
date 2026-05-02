@@ -1,0 +1,252 @@
+﻿[
+  {
+    "TagId": 385871352877420544,
+    "TagName": "公务码头排海闸状态",
+    "OperationCode": "OpenGate",
+    "OperationName": "开闸",
+    "WriteTag": "ns=2;s=Gongwumatou.Device1.GateOpenSize1HiSet",
+    "DataType": "Float",
+    "MinValue": 0,
+    "MaxValue": 100
+  },
+  {
+    "TagId": 385871352877420544,
+    "TagName": "公务码头排海闸状态",
+    "OperationCode": "CloseGate",
+    "OperationName": "关闸",
+    "WriteTag": "ns=2;s=Gongwumatou.Device1.GateClose1",
+    "DataType": "Boolean",
+    "MinValue": 0,
+    "MaxValue": 1
+  },
+  {
+    "TagId": 373198069715570688,
+    "TagName": "公务码头进水闸状态",
+    "OperationCode": "OpenGate",
+    "OperationName": "开闸",
+    "WriteTag": "ns=2;s=Gongwumatou.Device1.GateOpenSize2HiSet",
+    "DataType": "Float",
+    "MinValue": 0,
+    "MaxValue": 100
+  },
+  {
+    "TagId": 373198069715570688,
+    "TagName": "公务码头进水闸状态",
+    "OperationCode": "CloseGate",
+    "OperationName": "关闸",
+    "WriteTag": "ns=2;s=Gongwumatou.Device1.GateClose2",
+    "DataType": "Boolean",
+    "MinValue": 0,
+    "MaxValue": 1
+  },
+  {
+    "TagId": 373198249470857216,
+    "TagName": "第一码头排海闸状态",
+    "OperationCode": "OpenGate",
+    "OperationName": "开闸",
+    "WriteTag": "ns=2;s=DiyimatouPump.Device1.GateOpenSize1HiSet",
+    "DataType": "Float",
+    "MinValue": 0,
+    "MaxValue": 100
+  },
+  {
+    "TagId": 373198249470857216,
+    "TagName": "第一码头排海闸状态",
+    "OperationCode": "CloseGate",
+    "OperationName": "关闸",
+    "WriteTag": "ns=2;s=DiyimatouPump.Device1.GateClose1",
+    "DataType": "Boolean",
+    "MinValue": 0,
+    "MaxValue": 1
+  },
+  {
+    "TagId": 373198364482867200,
+    "TagName": "第一码头进水闸状态",
+    "OperationCode": "OpenGate",
+    "OperationName": "开闸",
+    "WriteTag": "ns=2;s=DiyimatouPump.Device1.GateOpenSize2HiSet",
+    "DataType": "Float",
+    "MinValue": 0,
+    "MaxValue": 100
+  },
+  {
+    "TagId": 373198364482867200,
+    "TagName": "第一码头进水闸状态",
+    "OperationCode": "CloseGate",
+    "OperationName": "关闸",
+    "WriteTag": "ns=2;s=DiyimatouPump.Device1.GateClose2",
+    "DataType": "Boolean",
+    "MinValue": 0,
+    "MaxValue": 1
+  },
+  {
+    "TagId": 389491576268787712,
+    "TagName": "和平码头控制模式",
+    "OperationCode": "Remote",
+    "OperationName": "远程",
+    "WriteTag": "ns=2;s=HepingmatouPump.Device1.AutoHand",
+    "DataType": "Boolean",
+    "MinValue": 0,
+    "MaxValue": 1
+  },
+  {
+    "TagId": 389491576268787712,
+    "TagName": "和平码头控制模式",
+    "OperationCode": "Auto",
+    "OperationName": "自动",
+    "WriteTag": "ns=2;s=HepingmatouPump.Device1.AutoHand",
+    "DataType": "Boolean",
+    "MinValue": 0,
+    "MaxValue": 1
+  },
+  {
+    "TagId": 389485364290654208,
+    "TagName": "和平码头格栅机状态",
+    "OperationCode": "Start",
+    "OperationName": "启动",
+    "WriteTag": "ns=2;s=HepingmatouPump.Device1.GridStartZZ",
+    "DataType": "Boolean",
+    "MinValue": 0,
+    "MaxValue": 1
+  },
+  {
+    "TagId": 389485364290654208,
+    "TagName": "和平码头格栅机状态",
+    "OperationCode": "Stop",
+    "OperationName": "停止",
+    "WriteTag": "ns=2;s=HepingmatouPump.Device1.GridStartZZ",
+    "DataType": "Boolean",
+    "MinValue": 0,
+    "MaxValue": 1
+  },
+  {
+    "TagId": 389487250615963648,
+    "TagName": "和平码头水泵1状态",
+    "OperationCode": "Start",
+    "OperationName": "启动",
+    "WriteTag": "ns=2;s=HepingmatouPump.Device1.PumpStart1",
+    "DataType": "Boolean",
+    "MinValue": 0,
+    "MaxValue": 1
+  },
+  {
+    "TagId": 389487250615963648,
+    "TagName": "和平码头水泵1状态",
+    "OperationCode": "Stop",
+    "OperationName": "停止",
+    "WriteTag": "ns=2;s=HepingmatouPump.Device1.PumpStart1",
+    "DataType": "Boolean",
+    "MinValue": 0,
+    "MaxValue": 1
+  },
+  {
+    "TagId": 389487773125578752,
+    "TagName": "和平码头水泵2状态",
+    "OperationCode": "Start",
+    "OperationName": "启动",
+    "WriteTag": "ns=2;s=HepingmatouPump.Device1.PumpStart2",
+    "DataType": "Boolean",
+    "MinValue": 0,
+    "MaxValue": 1
+  },
+  {
+    "TagId": 389487773125578752,
+    "TagName": "和平码头水泵2状态",
+    "OperationCode": "Stop",
+    "OperationName": "停止",
+    "WriteTag": "ns=2;s=HepingmatouPump.Device1.PumpStart2",
+    "DataType": "Boolean",
+    "MinValue": 0,
+    "MaxValue": 1
+  },
+  {
+    "TagId": 415821933851054080,
+    "TagName": "会展北路水泵1控制模式",
+    "OperationCode": "Auto",
+    "OperationName": "自动",
+    "WriteTag": "ns=2;s=HuizhanbeiluPump.Device1.PumpControl1",
+    "DataType": "UInt16",
+    "MinValue": 0,
+    "MaxValue": 3
+  },
+  {
+    "TagId": 415826400323440640,
+    "TagName": "会展北路水泵1状态",
+    "OperationCode": "Start",
+    "OperationName": "启动",
+    "WriteTag": "ns=2;s=HuizhanbeiluPump.Device1.PumpControl1",
+    "DataType": "UInt16",
+    "MinValue": 0,
+    "MaxValue": 3
+  },
+  {
+    "TagId": 415826400323440640,
+    "TagName": "会展北路水泵1状态",
+    "OperationCode": "Stop",
+    "OperationName": "停止",
+    "WriteTag": "ns=2;s=HuizhanbeiluPump.Device1.PumpControl1",
+    "DataType": "UInt16",
+    "MinValue": 0,
+    "MaxValue": 3
+  },
+  {
+    "TagId": 415829120069537793,
+    "TagName": "会展北路水泵2控制模式",
+    "OperationCode": "Auto",
+    "OperationName": "自动",
+    "WriteTag": "ns=2;s=HuizhanbeiluPump.Device1.PumpControl2",
+    "DataType": "UInt16",
+    "MinValue": 0,
+    "MaxValue": 3
+  },
+  {
+    "TagId": 415829120069537795,
+    "TagName": "会展北路水泵2状态",
+    "OperationCode": "Start",
+    "OperationName": "启动",
+    "WriteTag": "ns=2;s=HuizhanbeiluPump.Device1.PumpControl2",
+    "DataType": "UInt16",
+    "MinValue": 0,
+    "MaxValue": 3
+  },
+  {
+    "TagId": 415829120069537795,
+    "TagName": "会展北路水泵2状态",
+    "OperationCode": "Stop",
+    "OperationName": "停止",
+    "WriteTag": "ns=2;s=HuizhanbeiluPump.Device1.PumpControl2",
+    "DataType": "UInt16",
+    "MinValue": 0,
+    "MaxValue": 3
+  },
+  {
+    "TagId": 415829120069537792,
+    "TagName": "会展北路水泵3控制模式",
+    "OperationCode": "Auto",
+    "OperationName": "自动",
+    "WriteTag": "ns=2;s=HuizhanbeiluPump.Device1.PumpControl3",
+    "DataType": "UInt16",
+    "MinValue": 0,
+    "MaxValue": 3
+  },
+  {
+    "TagId": 415829120069537794,
+    "TagName": "会展北路水泵3状态",
+    "OperationCode": "Start",
+    "OperationName": "启动",
+    "WriteTag": "ns=2;s=HuizhanbeiluPump.Device1.PumpControl3",
+    "DataType": "UInt16",
+    "MinValue": 0,
+    "MaxValue": 3
+  },
+  {
+    "TagId": 415829120069537794,
+    "TagName": "会展北路水泵3状态",
+    "OperationCode": "Stop",
+    "OperationName": "停止",
+    "WriteTag": "ns=2;s=HuizhanbeiluPump.Device1.PumpControl3",
+    "DataType": "UInt16",
+    "MinValue": 0,
+    "MaxValue": 3
+  }
+]

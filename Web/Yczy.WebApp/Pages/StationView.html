@@ -1,0 +1,170 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>编辑厂站</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Common/Form.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="ui-page-loading"></div>
+    <div id="wrapper">
+        <form id="mainForm" class="ui-form">
+            <div class="ui-card">
+                <div class="ui-card-body">
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label required">场站名称</label>
+                            </div>
+                            <div class="control">
+                                <input id="StationName" name="StationName" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label required">场站编码</label>
+                            </div>
+                            <div class="control">
+                                <input id="StationCode" name="StationCode" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label required">所在区划</label>
+                            </div>
+                            <div class="control">
+                                <input id="DivisionId" name="DivisionId" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label required">是否显示</label>
+                            </div>
+                            <div class="control">
+                                <input id="IsDisplay" name="IsDisplay" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">经度</label>
+                            </div>
+                            <div class="control">
+                                <input id="Longitude" name="Longitude" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">纬度</label>
+                            </div>
+                            <div class="control">
+                                <input id="Latitude" name="Latitude" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col1">
+                            <div class="field">
+                                <label class="label">地址</label>
+                            </div>
+                            <div class="control">
+                                <input id="Address" name="Address" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col1">
+                            <div class="field">
+                                <label class="label">简介</label>
+                            </div>
+                            <div class="control multiline">
+                                <input id="Introduction" name="Introduction" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">联系人一</label>
+                            </div>
+                            <div class="control">
+                                <input id="ContactOne" name="ContactOne" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">联系电话</label>
+                            </div>
+                            <div class="control">
+                                <input id="ContactOnePhone" name="ContactOnePhone" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">联系人二</label>
+                            </div>
+                            <div class="control">
+                                <input id="ContactTwo" name="ContactTwo" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">联系电话</label>
+                            </div>
+                            <div class="control">
+                                <input id="ContactTwoPhone" name="ContactTwoPhone" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">序号</label>
+                            </div>
+                            <div class="control">
+                                <input id="SerialNumber" name="SerialNumber" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                            </div>
+                            <div class="control">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="ui-hide">
+                <input type="hidden" name="Id"  />
+            </div>
+        </form>
+    </div>
+    <div id="toolbar" class="ui-toolbar">
+        <div class="ui-toolbar-options">
+            <div class="ui-space">
+                <div class="ui-space-item">
+                    <a id="close" href="javascript:void(0);" class="btn" data-options="">关 闭</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/StationView.js"></script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+﻿* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    font: 14px/20px "\5FAE\8F6F\96C5\9ED1",tahoma,arial;
+}
+
+.ui-wrapper {
+    height: 100%;
+    padding: 15px 15px 15px 0;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    white-space: nowrap;
+    /*background-color: #bbe6f5;*/
+}
+
+.ui-station {
+    position: relative;
+    display: inline-block;
+    width: 360px;
+    height: 100%;
+    padding-top: 36px;
+    margin-left: 15px;
+    border: solid 1px #95B8E7;
+    vertical-align: top;
+}
+
+.ui-station2 {
+    width: 260px;
+}
+/*.ui-station:after {
+    display:block;
+    clear:both;
+    content:'';
+    visibility:hidden;
+    height:0;
+}*/
+    .ui-head {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 36px;
+        line-height: 36px;
+        text-align: center;
+        border-bottom: solid 1px #95B8E7;
+        font-size: 15px;
+        font-weight: bold;
+        background-color: #E0ECFF;
+        background: -webkit-linear-gradient(top,#EFF5FF 0,#E0ECFF 100%);
+        background: -moz-linear-gradient(top,#EFF5FF 0,#E0ECFF 100%);
+        background: -o-linear-gradient(top,#EFF5FF 0,#E0ECFF 100%);
+        background: linear-gradient(to bottom,#EFF5FF 0,#E0ECFF 100%);
+        background-repeat: repeat-x;
+        filter: progid:DXImageTransform.Microsoft.gradient(startColorstr=#EFF5FF,endColorstr=#E0ECFF,GradientType=0);
+        color: #0E2D5F;
+    }
+
+.ui-body {
+    height: 100%;
+    background: url(Images/row.png) repeat left top;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.ui-body-inner:after {
+    height: 100%;
+    overflow: auto;
+    display: block;
+    content: '';
+    visibility: hidden;
+    height: 0;
+    clear: both;
+}
+
+.ui-row {
+    position: relative;
+    height: 26px;
+    line-height: 26px;
+    overflow: hidden;
+    margin: 0;
+    cursor:pointer;
+}
+
+    .ui-row:hover {
+        opacity:0.8;
+    }
+
+    .ui-row:nth-child(odd) {
+        background-color: white;
+    }
+
+    .ui-row:nth-child(even) {
+        background-color: #eaf2ff;
+    }
+
+
+.ui-name {
+    float: left;
+    width: 56%;
+    padding-left: 5px;
+    padding-right: 16px;
+    text-align: right;
+    color: #222222;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.ui-name2 {
+    width: 68%;
+}
+
+    .ui-name:after {
+        position: absolute;
+        top: 0;
+        right: 44%;
+        content: '：';
+        height: 26px;
+        line-height: 26px;
+    }
+
+.ui-name2:after {
+    right: 32%;
+}
+
+.ui-value {
+    float: left;
+    width: 28%;
+    line-height: 26px;
+    color: black;
+    font-weight: bold;
+    font-size: 13px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.ui-value2 {
+    width: 32%;
+}
+
+    .ui-unit {
+        float: left;
+        width: 16%;
+        color: #000;
+        text-align: left;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+.ui-level-one {
+    color:red;
+}
+
+.ui-level-two {
+    color:orange;
+}

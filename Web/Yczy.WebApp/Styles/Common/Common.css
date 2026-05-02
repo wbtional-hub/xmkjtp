@@ -1,0 +1,428 @@
+﻿html, body {
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    font: normal 12px/20px "\5FAE\8F6F\96C5\9ED1","\5B8B\4F53",tahoma,arial;
+    background-color: white;
+}
+
+.ui-iframe {
+    display:block;
+    width:100%;
+    height:100%;
+    border:none;
+    outline:none;
+}
+
+.ui-page-loading {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: 6000;
+    background: white url(Images/pageLoading.gif) no-repeat center
+}
+
+.textbox, .textbox .textbox-text {
+    border-radius: 0;
+}
+
+.l-btn.define {
+    border-radius: 2px;
+    background: #009688;
+    color: #fff;
+    border: none;
+}
+
+    .l-btn.define .l-btn-text {
+        padding: 0 5px;
+    }
+
+a:link, a:visited {
+    text-decoration: none;
+    outline: none;
+}
+
+.ui-red {
+    color: red;
+}
+.ui-orange {
+    color: orange;
+}
+.ui-yellow {
+    color: #fbc00b;
+}
+
+.ui-require {
+    color: red;
+    font-size: 15px;
+    font-family: '宋体',Arial;
+    vertical-align: baseline;
+}
+/*datagrid rownumber/checkbox列的背景色*/
+.datagrid-view1 .datagrid-row-selected {
+    background: #ffffff;
+}
+
+/*滚动条*/
+::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+    overflow: auto;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #e6e6e6;
+    min-height: 25px;
+    min-width: 25px;
+    border: 1px solid #e0e0e0;
+}
+
+    ::-webkit-scrollbar-thumb:hover {
+        background-color: #d3d3d3;
+    }
+
+/*滑道*/
+::-webkit-scrollbar-track {
+    background-color: #f7f7f7;
+    border: 1px solid #efefef;
+}
+
+.ui-rightBox {
+    position: absolute;
+    height: 46px;
+    right: 14px;
+    top: 11px;
+}
+
+.ui-form-item {
+    float: left;
+    position: relative;
+    overflow: hidden;
+}
+
+.ui-form-btnbox {
+    margin-left: 5px;
+}
+
+.ui-label {
+    display: block;
+    width: 116px;
+    padding-right: 14px;
+    line-height: 38px;
+    text-align: right;
+}
+
+.ui-asterisk {
+    position: absolute;
+    display: block;
+    width: 14px;
+    height: 30px;
+    line-height: 30px;
+    font-size: 16px;
+    right: 0;
+    top: 8px;
+    color: red;
+    text-align: center;
+}
+
+.ui-btnedit {
+    display: inline-block;
+}
+
+.ui-panel {
+    margin-bottom: 10px;
+}
+
+.ui-msg {
+    color: red;
+    text-align: center;
+}
+
+.ui-hide {
+    display: none;
+}
+
+.ui-list {
+    min-height:30px;
+    overflow:hidden;
+}
+.ui-list-item {
+    float:left;
+    white-space:nowrap;
+}
+.ui-checkbox-item {
+    line-height:30px;
+    margin-right:20px;
+}
+.ui-checkbox-label {
+    padding-left:2px;
+}
+
+/*loading*/
+.loading-indicator {
+    height: 80px;
+    width: 80px;
+    background: url( 'Images/loading.gif' );
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.loading-indicator-overlay {
+    background-color: #FFFFFF;
+    opacity: 0.6;
+    filter: alpha(opacity = 60);
+}
+
+/* ui-notify */
+div.ui-nofity {
+    padding: 0;
+    border: none;
+    border-radius:0;
+}
+
+div.ui-nofity-head {
+    display: none;
+}
+
+.ui-nofity div.ui-nofity-body {
+    padding: 5px 10px;
+    border-top-width: 1px;
+    background-color: #f1f1f1;
+    line-height: 30px;
+    color: Black;
+}
+
+.ui-nofity .messager-icon {
+    float: left;
+    width: 32px;
+    height: 32px;
+    margin: 0 5px 0 0;
+}
+
+.ui-nofity .messager-success {
+    background: url(Images/notify.png) no-repeat scroll 0 0;
+}
+
+.ui-nofity .messager-warning {
+    background: url(Images/notify.png) no-repeat scroll -50px 0;
+}
+
+.ui-nofity .messager-error {
+    background: url(Images/notify.png) no-repeat scroll -100px 0;
+}
+
+.ui-nofity .messager-info {
+    background: url(Images/notify.png) no-repeat scroll -150px 0;
+}
+
+.ui-nofity .messager-question {
+    background: url(Images/notify.png) no-repeat scroll -200px 0;
+}
+
+/*多媒体播放*/
+div.fancybox-slide--iframe .fancybox-content {
+    width: 642px;
+    height: 432px;
+    max-width: 80%;
+    max-height: 80%;
+    margin: 0;
+}
+
+.ui-tips {
+    display: inline-block;
+    color: red;
+    line-height: 38px;
+    font-size: 14px;
+}
+
+/*按钮*/
+.ui-query:link, .ui-query:visited {
+    display: inline-block;
+    height: 38px;
+    line-height: 38px;
+    padding: 0 18px;
+    background: #009688;
+    color: white;
+    border: none;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 2px;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 0;
+}
+
+.ui-query:hover {
+    opacity: 0.8;
+    filter: alpha(opacity=80);
+    color: #fff;
+}
+
+.ui-btn:link, .ui-btn:visited {
+    display: inline-block;
+    height: 30px;
+    line-height: 30px;
+    padding: 0 10px;
+    background: #009688;
+    color: white;
+    border: none;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 2px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-right: 8px;
+}
+
+.ui-btn:hover {
+    opacity: 0.8;
+    filter: alpha(opacity=80);
+    color: #fff;
+}
+
+.ui-btn-delete:link, .ui-btn-delete:visited {
+    background-color: #FF5722;
+}
+
+.ui-toolbar {
+    min-height: 50px;
+    overflow:hidden;
+}
+
+.ui-footer {
+    min-height: 51px;
+    padding-top:10px;
+    text-align:center;
+    overflow: hidden;
+}
+
+.ui-row {
+    margin:10px 0;
+    overflow:hidden;
+    white-space:nowrap;
+}
+
+.ui-cell {
+    float:left;
+}
+
+.ui-cell-button {
+    float: left;
+    margin-left:15px;
+}
+
+/*常用表单*/
+.ui-cell-label {
+    display: inline-block;
+    width: 120px;
+    height: 30px;
+    line-height: 30px;
+    padding-right: 5px;
+    text-align: right;
+}
+
+.ui-cell-text {
+    width: 160px;
+    border: 1px solid #D3D3D3;
+    height: 30px;
+    line-height: 28px;
+    padding: 0 4px;
+}
+
+.ui-cell-textarea {
+    border: 1px solid #D3D3D3;
+    padding: 0 4px;
+}
+
+.ui-cell-box {
+    position: relative;
+    height: 46px;
+}
+
+.ui-cell-first {
+    width: 180px;
+    height: 23px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    line-height: 23px;
+    font-size: 13px;
+    font-weight: bold;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.ui-cell-second {
+    height: 23px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    line-height: 23px;
+    font-size: 13px;
+    color: #808080;
+}
+
+.ui-cell-third {
+    height: 23px;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    line-height: 23px;
+    font-size: 13px;
+    color: #808080;
+}
+
+.datagrid-row-selected .ui-cell-second {
+    color: white;
+}
+
+.datagrid-row-selected .ui-cell-third {
+    color: white;
+}
+
+/*上传控件*/
+.webuploader-container {
+    position: relative;
+    display: block;
+    width: auto;
+    height: 30px;
+    margin:0;
+    padding:0;
+}
+
+.webuploader-element-invisible {
+    position: absolute !important;
+    clip: rect(1px 1px 1px 1px); /* IE6, IE7 */
+    clip: rect(1px,1px,1px,1px);
+}
+
+.webuploader-pick {
+    box-sizing:border-box;
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+    background: white;
+    padding: 0 15px;
+    width: 76px;
+    height: 30px;
+    line-height: 30px;
+    color: rgba(0,0,0,.85);
+    text-align: center;
+    border-radius: 3px;
+    overflow: hidden;
+    border: 1px solid #D3D3D3;
+}
+
+.webuploader-pick-hover {
+    color: #40a9ff;
+    background: #fff;
+    border-color: #40a9ff;
+}
+
+.webuploader-pick-disable {
+    opacity: 0.6;
+    pointer-events: none;
+}

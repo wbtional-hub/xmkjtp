@@ -1,0 +1,17 @@
+.ol-overlaycontainer-stopevent {
+	position: absolute;
+	bottom: 0;
+	right: 0;
+}
+
+.ol-zoom {
+	width: 50px;
+	height: 110px;
+}
+
+.ol-zoom button {
+	margin-bottom: -2px;
+	font-size: 34px;
+    height: 40px;
+    width: 40px;
+}

@@ -1,0 +1,39 @@
+﻿body {
+    background: #14192c url(Images/head_bg.png) no-repeat center top;
+    background-size: 100% auto;
+}
+
+.ui-head {
+    background: url(Images/bnehbz.png) no-repeat center 1rem;
+}
+
+.ui-head-pkbz {
+    background: url(Images/pkbz.png) no-repeat center 1rem;
+}
+
+.ui-head-hcbz {
+    background: url(Images/hcbz.png) no-repeat center 1rem;
+}
+
+#t2 .ui-device-box {
+    height: 35rem;
+    background: url(Images/device_box_bg2.png) no-repeat center;
+    background-size: 100% 100%;
+}
+
+#t2 .ui-device-head {
+    height: 3.9rem;
+}
+
+#t2 .ui-device-body {
+    height: 30rem;
+    overflow: auto;
+}
+
+#t2 .ui-device-row {
+    height: 2.75rem;
+}
+
+#t2 .ui-row-label {
+    width: 12rem;
+}

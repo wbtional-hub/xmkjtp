@@ -1,0 +1,531 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>西港泵站</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="Call/css/call.css" rel="stylesheet" />
+    <link href="Call/css/qrcode.css" rel="stylesheet" />
+    <link href="../Styles/Common/Form.css" rel="stylesheet" />
+    <link href="../Styles/Xgbz/Xgbz.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="ui-wrapper">
+        <div class="ui-head">
+        </div>
+        <div class="ui-body">
+            <div class="ui-col-left">
+                <div class="ui-col-left-inner">
+                    <div class="ui-left-top-box">
+                        <div class="ui-inner">
+                            <!--实时数据-->
+                            <div class="ui-module-head"></div>
+                            <div id="realtimeData" class="ui-module-body ui-module-one" data-bind="template: {name: 'realtimeDataTemplate', foreach: data, as: 'detail'}"></div>
+                        </div>
+                    </div>
+                    <div class="ui-left-middel-box">
+                        <div class="ui-inner">
+                            <!--主要数据-->
+                            <div class="ui-module-head2"></div>
+                            <div class="ui-module-body2 ui-module-two">
+                                <div id="zysj"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ui-left-bottom-box">
+                        <div class="ui-inner">
+                            <!--报警中心-->
+                            <div class="ui-module-head3">
+                            </div>
+                            <div class="ui-module-body3 ui-module-three">
+                                <div class="ui-inner">
+                                    <div class="ui-bjzx-tj">
+                                        <div class="ui-bjzx-head-left">
+                                            <span class="ui-bjzx-img1"><span></span></span>
+                                            <span class="ui-bjzx-name">未确认报警通知</span>
+                                            <span class="ui-bjzx-unit">条</span>
+                                            <span id="wqrbjtz" class="ui-bjzx-val">0</span>
+                                        </div>
+                                        <div class="ui-bjzx-head-right">
+                                            <span class="ui-bjzx-img2"><span></span></span>
+                                            <span class="ui-bjzx-name">今日报警通知</span>
+                                            <span class="ui-bjzx-unit">条</span>
+                                            <span id="jrbjtz" class="ui-bjzx-val">0</span>
+                                        </div>
+                                    </div>
+                                    <div class="ui-bjzx-table-head">
+                                        <div class="ui-bjzx-headrow">
+                                            <ul class="ui-bjzx-list">
+                                                <li class="ui-bjzx-title"><span>标题</span></li>
+                                                <li class="ui-bjzx-label"><span>位号</span></li>
+                                                <li class="ui-bjzx-value"><span>报警值</span></li>
+                                                <li class="ui-bjzx-time"><span>报警时间</span></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                    <div id="bjtz" class="ui-bjzx-table-body">
+                                        <div id="bjtz_inner" class="ui-inner" data-bind="template: {name: 'bjtzTemplate', foreach: data, as: 'item'}">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="ui-col-right">
+                <div class="ui-tab-head">
+                    <a href="javascript:void(0);" class="ui-menu-link ui-menu-link-selected" tabid="#t1">工艺图</a>
+                    <a href="javascript:void(0);" class="ui-menu-link" tabid="#t2">设备工况</a>
+                    <a href="javascript:void(0);" class="ui-menu-link" tabid="#t3">电力工况</a>
+                    <a href="javascript:void(0);" class="ui-menu-link" tabid="#t4">视频监控</a>
+                    <a href="javascript:void(0);" class="ui-menu-link" tabid="#t5">日常报表</a>
+                    <a href="javascript:void(0);" class="ui-menu-link" tabid="#t6">操作记录</a>
+                    <a href="javascript:void(0);" class="ui-menu-link" tabid="#t7">访客记录</a>
+                    <a href="javascript:void(0);" class="ui-menu-link" tabid="#t8">报警处理</a>
+                </div>
+                <div class="ui-tab-body">
+                    <div id="t1" class="ui-tab-item"><div class="ui-inner"><iframe class="ui-iframe" src="RealtimePageXgbz.html?station=%E8%A5%BF%E6%B8%AF%E6%B3%B5%E7%AB%99&diagram=processDiagram5"></iframe></div></div>
+                    <div id="t2" class="ui-tab-item ui-hide" style="padding-bottom:1rem;" data-bind="template: {name: 'deviceTemplate', foreach: DeviceList, as: 'Device'}"></div>
+                    <div id="t3" class="ui-tab-item ui-hide" data-bind="template: {name: 'deviceTemplate', foreach: DeviceList, as: 'Device'}"></div>
+                    <div id="t4" class="ui-tab-item ui-hide">
+                        <div class="ui-video-module">
+                            <div class="ui-video-box ui-video-box1" url="http://112.48.86.111:7018/preview.html?channal=fd6c46dfdb084b06bd12f4e4c8462a98&appname=jhs_hv_ps&type=ws&qxd=0">
+                                <div class="ui-video-name">高压柜</div>
+                            </div>
+                            <div class="ui-video-box ui-video-box2" url="http://112.48.86.111:7018/preview.html?channal=6a509edbfcc6410cb8599baf5fa4a735&appname=jhs_hv_ps&type=ws&qxd=0">
+                                <div class="ui-video-name">高压柜（测温镜头）</div>
+                            </div>
+                            <div class="ui-video-box ui-video-box3" url="http://112.48.86.111:7018/preview.html?channal=9166c467a07f44b8bc9479150bffb3e9&appname=jhs_hv_ps&type=ws&qxd=0">
+                                <div class="ui-video-name">低压柜</div>
+                            </div>
+                            <div class="ui-video-box ui-video-box4" url="http://112.48.86.111:7018/preview.html?channal=e22c706bba524e658a70784128513291&appname=jhs_hv_ps&type=ws&qxd=0">
+                                <div class="ui-video-name">低压柜（测温镜头）</div>
+                            </div>
+                            <div class="ui-video-box ui-video-box5" url="http://112.48.86.111:7018/preview.html?channal=d917add582414770b5b680cb6cc7625f&appname=jhs_hv_ps&type=ws&qxd=0">
+                                <div class="ui-video-name">低压柜1</div>
+                            </div>
+                            <div class="ui-video-box ui-video-box6" url="http://112.48.86.111:7018/preview.html?channal=dc11aee2b2364061836ac7b4e0316651&appname=jhs_hv_ps&type=ws&qxd=0">
+                                <div class="ui-video-name">低压柜1（测温镜头）</div>
+                            </div>
+                            <div class="ui-video-box ui-video-box7" url="http://112.48.86.111:7018/preview.html?channal=795c3a228422485a84b3a42b032b666b&appname=jhs_hv_ps&type=ws&qxd=0">
+                                <div class="ui-video-name">大门枪机</div>
+                            </div>
+                            <div class="ui-video-box ui-video-box14" url="http://112.48.86.111:7018/preview.html?channal=55657e02321c4330ad3e5af474820480&appname=jhs_hv_ps&type=ws&qxd=0">
+                                <div class="ui-video-name">大门2</div>
+                            </div>
+                            <div class="ui-video-box ui-video-box8" url="http://112.48.86.111:7018/preview.html?channal=daacec16d1d74d428c0015ef1b34580d&appname=jhs_hv_ps&type=ws&qxd=0">
+                                <div class="ui-video-name">大门球机</div>
+                            </div>
+                            <div class="ui-video-box ui-video-box9" url="http://112.48.86.111:7018/preview.html?channal=58a4a0ef5cb7485db4f51c422904e737&appname=jhs_hv_ps&type=ws&qxd=0">
+                                <div class="ui-video-name">右通道</div>
+                            </div>
+                            <div class="ui-video-box ui-video-box10" url="http://112.48.86.111:7018/preview.html?channal=c9dcf7fd6c0a4dd7bcd2f4c442e8c25b&appname=jhs_hv_ps&type=ws&qxd=0">
+                                <div class="ui-video-name">后围墙</div>
+                            </div>
+                            <div class="ui-video-box ui-video-box11" url="http://112.48.86.111:7018/preview.html?channal=b969b4bf87394715902a11b6a883b6f0&appname=jhs_hv_ps&type=ws&qxd=0">
+                                <div class="ui-video-name">除臭1</div>
+                            </div>
+                            <div class="ui-video-box ui-video-box13" url="http://112.48.86.111:7018/preview.html?channal=358133ce499c4d2eb3920722b7a1bce5&appname=jhs_hv_ps&type=ws&qxd=0">
+                                <div class="ui-video-name">除臭2</div>
+                            </div>
+                            <div class="ui-video-box ui-video-box12" url="http://112.48.86.111:7018/preview.html?channal=27cad095b9204f8bb8f5850b43102677&appname=jhs_hv_ps&type=ws&qxd=0">
+                                <div class="ui-video-name">后通道</div>
+                            </div>
+                            <div class="ui-video-box ui-video-box15" url="http://112.48.86.111:7018/preview.html?channal=a3ec2bfbae66470fb53bd40f2fd7a9bc&appname=jhs_hv_ps&type=ws&qxd=0">
+                                <div class="ui-video-name">外围</div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div id="t5" class="ui-tab-item ui-hide">
+                        <div id="tabLayout5" style="background-color: #f0f2f5;">
+                            <div data-options="region:'north',split:false,border:false" style="height: 100px;padding: 10px;background-color: transparent;">
+                                <div id="northBox5" style="background-color: white; padding:0 10px;">
+                                    <form id="mainForm5" class="ui-form">
+                                        <div class="row row-start">
+                                            <div class="col3">
+                                                <div class="field">
+                                                    <label class="label">开始日期</label>
+                                                </div>
+                                                <div class="control">
+                                                    <input id="StartTime5" name="StartTime" type="text" style="width:100%;" />
+                                                </div>
+                                            </div>
+                                            <div class="col3">
+                                                <div class="field">
+                                                    <label class="label">结束日期</label>
+                                                </div>
+                                                <div class="control">
+                                                    <input id="EndTime5" name="EndTime" type="text" style="width:100%;" />
+                                                </div>
+                                            </div>
+                                            <div class="col3 search-button">
+                                                <div class="ui-space">
+                                                    <div class="ui-space-item">
+                                                        <a href="javascript:void(0);" id="btnReset5" class="btn" data-options="">重 置</a>
+                                                    </div>
+                                                    <div class="ui-space-item">
+                                                        <a href="javascript:void(0);" id="btnQuery5" class="btn btn-primary" data-options="">查 询</a>
+                                                    </div>
+                                                    <div class="ui-space-item">
+                                                        <a id="bntDc" href="javascript:void(0);" class="btn" data-options="">导 出</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                            <div data-options="region:'center',split:false,border:false" style="padding:0 10px 10px;background-color:transparent;">
+                                <table id="dg"></table>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="t6" class="ui-tab-item ui-hide">
+                        <div id="tabLayout6" style="background-color: #f0f2f5;">
+                            <div data-options="region:'north',split:false,border:false" style="height: 100px;padding: 10px;background-color: transparent;">
+                                <div id="northBox6" style="background-color: white; padding:0 10px;">
+                                    <form id="mainForm6" class="ui-form">
+                                        <div class="row row-start">
+                                            <div class="col3">
+                                                <div class="field">
+                                                    <label class="label">开始日期</label>
+                                                </div>
+                                                <div class="control">
+                                                    <input id="StartTime6" name="StartTime" type="text" style="width:100%;" />
+                                                </div>
+                                            </div>
+                                            <div class="col3">
+                                                <div class="field">
+                                                    <label class="label">结束日期</label>
+                                                </div>
+                                                <div class="control">
+                                                    <input id="EndTime6" name="EndTime" type="text" style="width:100%;" />
+                                                </div>
+                                            </div>
+                                            <div class="col3 search-button">
+                                                <div class="ui-space">
+                                                    <div class="ui-space-item">
+                                                        <a href="javascript:void(0);" id="btnReset6" class="btn" data-options="">重 置</a>
+                                                    </div>
+                                                    <div class="ui-space-item">
+                                                        <a href="javascript:void(0);" id="btnQuery6" class="btn btn-primary" data-options="">查 询</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                            <div data-options="region:'center',split:false,border:false" style="padding:0 10px 10px;background-color:transparent;">
+                                <table id="dgCzjl"></table>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="t7" class="ui-tab-item ui-hide">
+                        <div id="tabLayout7" style="background-color: #f0f2f5;">
+                            <div data-options="region:'north',split:false,border:false" style="height: 100px;padding: 10px;background-color: transparent;">
+                                <div id="northBox7" style="background-color: white; padding:0 10px;">
+                                    <form id="mainForm7" class="ui-form">
+                                        <div class="row row-start">
+                                            <div class="col3">
+                                                <div class="field">
+                                                    <label class="label">开始日期</label>
+                                                </div>
+                                                <div class="control">
+                                                    <input id="StartTime7" name="StartTime" type="text" style="width:100%;" />
+                                                </div>
+                                            </div>
+                                            <div class="col3">
+                                                <div class="field">
+                                                    <label class="label">结束日期</label>
+                                                </div>
+                                                <div class="control">
+                                                    <input id="EndTime7" name="EndTime" type="text" style="width:100%;" />
+                                                </div>
+                                            </div>
+                                            <div class="col3 search-button">
+                                                <div class="ui-space">
+                                                    <div class="ui-space-item">
+                                                        <a href="javascript:void(0);" id="btnReset7" class="btn" data-options="">重 置</a>
+                                                    </div>
+                                                    <div class="ui-space-item">
+                                                        <a href="javascript:void(0);" id="btnQuery7" class="btn btn-primary" data-options="">查 询</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                            <div data-options="region:'center',split:false,border:false" style="padding:0 10px 10px;background-color:transparent;">
+                                <table id="dgKmjl"></table>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="t8" class="ui-tab-item ui-hide">
+                        <div id="tabLayout8" style="background-color: #f0f2f5;">
+                            <div data-options="region:'north',split:false,border:false" style="height: 154px;padding: 10px;background-color: transparent;">
+                                <div id="northBox8" style="background-color: white; padding:0 10px;">
+                                    <form id="mainForm8" class="ui-form">
+                                        <div class="row row-start">
+                                            <div class="col3">
+                                                <div class="field">
+                                                    <label class="label">报警等级</label>
+                                                </div>
+                                                <div class="control">
+                                                    <input id="AlarmLevel" name="AlarmLevel" type="text" style="width:100%;" />
+                                                </div>
+                                            </div>
+                                            <div class="col3">
+                                                <div class="field">
+                                                    <label class="label">报警类型</label>
+                                                </div>
+                                                <div class="control">
+                                                    <input id="AlarmType" name="AlarmType" type="text" style="width:100%;" />
+                                                </div>
+                                            </div>
+                                            <div class="col3">
+                                                <div class="field">
+                                                    <label class="label">处理状态</label>
+                                                </div>
+                                                <div class="control">
+                                                    <input id="CurrentStatus" name="CurrentStatus" type="text" style="width:100%;" />
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="row">
+                                            <div class="col3">
+                                                <div class="field">
+                                                    <label class="label">开始日期</label>
+                                                </div>
+                                                <div class="control">
+                                                    <input id="StartTime8" name="StartTime" type="text" style="width:100%;" />
+                                                </div>
+                                            </div>
+                                            <div class="col3">
+                                                <div class="field">
+                                                    <label class="label">结束日期</label>
+                                                </div>
+                                                <div class="control">
+                                                    <input id="EndTime8" name="EndTime" type="text" style="width:100%;" />
+                                                </div>
+                                            </div>
+                                            <div class="col3 search-button">
+                                                <div class="ui-space">
+                                                    <div class="ui-space-item">
+                                                        <a href="javascript:void(0);" id="btnReset8" class="btn" data-options="">重 置</a>
+                                                    </div>
+                                                    <div class="ui-space-item">
+                                                        <a href="javascript:void(0);" id="btnQuery8" class="btn btn-primary" data-options="">查 询</a>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                            </div>
+                            <div data-options="region:'center',split:false,border:false" style="padding:0 10px 10px;background-color:transparent;">
+                                <table id="dgBjcz"></table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="qrcode" v-cloak style="overflow:hidden;box-sizing:border-box;padding:0;margin:0;display:none;">
+                <!-- 应答者 --> <!--v-if="incomingCall && !connect"-->
+                <div id="answerForm" v-if="incomingCall && !connect" style="box-sizing:border-box;padding:0;margin:0;">
+                    <div style="width:100%;height:100%; position:relative;background: linear-gradient(-216deg, #6685a9 0%, #39bce9 100%);">
+                        <div style="height:100px;color:white;font-size:16px; padding-left:20px;padding-top:20px;">
+                            <div>西港泵站</div>
+                            <div>邀请你进行{{callTypeTxt}}通话.</div>
+                        </div>
+                        <div style="position:absolute;height:100px;left:40px;bottom:0;">
+                            <button class="mui-btn mui-btn-red handleInviteeReject" @click="btnAnswerHandleInviteeReject();"></button>
+                        </div>
+                        <div style="position:absolute;height:100px;right:40px;bottom:0;">
+                            <button class="mui-btn mui-btn-green handleUserAccept" @click="btnAnswerHandleUserAccept();"></button>
+                        </div>
+                    </div>
+
+                    <!--<div class="mui-row answerRow">
+                        <div class="mui-col-xs-2 mui-text-right touxiang">-->
+                    <!--<img  v-bind:src="photos" />-->
+                    <!--</div>
+                        <div class="mui-col-xs-6 mui-text-center info">
+                            <div>西港泵站</div>
+                            <div>邀请你进行{{callTypeTxt}}通话.</div>
+                        </div>
+                        <div class="mui-col-xs-4 mui-text-center callOpt">
+                            <button class="mui-btn mui-btn-red handleInviteeReject" @click="btnAnswerHandleInviteeReject();"></button>
+                            <button class="mui-btn mui-btn-green handleUserAccept" @click="btnAnswerHandleUserAccept();"></button>
+                        </div>
+                    </div>-->
+                </div>
+                <!-- 接通话画面 -->
+                <div id="videoShow" v-show="connect">
+                    <div v-for="(item,index) in userList" v-bind:id="'video'+item.userId" v-bind:class="['videoDiv',index==1?'maxVideo':'minVideo']" v-show="video">
+                    </div>
+                    <div class="tip" v-show="!video">语音通话中..</div>
+                    <div class="personInfo" v-show="!video">
+                        <!--<img src="css/call/touxiang.png" />-->
+                        <!--<span>{{loginUserName}}</span>-->
+                    </div>
+                    <div class="callBtn doorCallbtn">
+                        <ul>
+                            <li id="openDoor" @click="btnOpenDoor();">
+                                <div class="door">
+                                    <span></span>
+                                </div>
+                                <span class="text">开门</span>
+                            </li>
+                            <li id="mic" @click="btnMic();" v-if="!video">
+                                <div class="open">
+                                    <span></span>
+                                </div>
+                                <span class="text">麦克风已开</span>
+                            </li>
+                            <li id="phone" @click="btnHangup();">
+                                <div class="red">
+                                    <span></span>
+                                </div>
+                                <span class="text">{{hangupText}}</span>
+                            </li>
+                            <li id="changeAudio" v-if="video" @click="btnSwitchToAudioCall();">
+                                <div class="close">
+                                    <span></span>
+                                </div>
+                                <span class="text">切换语音通话</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="ui-hide">
+        <div class="ui-notice">
+            <div class="ui-notice-detail">
+                <div class="ui-notice-row ui-notice-title"><span></span></div>
+                <div class="ui-notice-row">
+                    <div class="ui-notice-row-left"><span class="ui-notice-value ui-notice-level1"></span><span class="ui-notice-unit"></span></div>
+                    <div class="ui-notice-row-right ui-notice-ref"><span>参考值</span><span class="ui-notice-refvalue"></span><span class="ui-notice-unit"></span></div>
+                </div>
+                <div class="ui-notice-row ui-notice-tag"><span></span></div>
+                <div class="ui-notice-row">
+                    <div class="ui-notice-row-left ui-notice-station"></div>
+                    <div class="ui-notice-row-right ui-notice-time"></div>
+                </div>
+            </div>
+            <div class="ui-notice-pagination">
+                <div class="ui-pagination"></div>
+                <div class="ui-pagination-tool">
+                    <input class="ui-btn-confirm" type="button" value="全部确认" />
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="toolbar" class="ui-toolbar ui-hide">
+        <div class="ui-toolbar-title">日常报表</div>
+    </div>
+    <div id="toolbar2" class="ui-toolbar ui-hide">
+        <div class="ui-toolbar-title">操作记录</div>
+    </div>
+    <div id="toolbar3" class="ui-toolbar ui-hide">
+        <div class="ui-toolbar-title">访客记录</div>
+    </div>
+    <div id="toolbar4" class="ui-toolbar ui-hide">
+        <div class="ui-toolbar-title">报警处理列表</div>
+        <div class="ui-toolbar-options">
+            <div class="ui-space">
+                <div class="ui-space-item">
+                    <a id="btnView" href="javascript:void(0);" class="btn btn-primary">查看</a>
+                </div>
+                <div class="ui-space-item">
+                    <a id="btnArrival" href="javascript:void(0);" class="btn">开始处理</a>
+                </div>
+                <div class="ui-space-item">
+                    <a id="btnComplete" href="javascript:void(0);" class="btn">完成处理</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="ui-hide">
+        <iframe id="downloader"></iframe>
+        <div class="warning">
+            <audio id="audioPlayer" class="audio" src="../Styles/Default/Audio/warn.wav" preload="auto" />
+        </div>
+    </div>
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Plugins/Echarts/echarts.min.js"></script>
+    <script src="../Scripts/Plugins/moment.min.js"></script>
+    <script src="../Scripts/Plugins/Knockout/knockout.debug.js"></script>
+    <script src="../Scripts/Plugins/Knockout/knockout.mapping-2.4.1.debug.js"></script>
+    <script src="../Scripts/Plugins/SuperSlide/jquery.SuperSlide.2.1.3.js"></script>
+
+    <script src="Call/_js/lib/vue.min.js"></script>
+    <script src="Call/js/lib-generate-test-usersig.min.js"></script>
+    <script src="Call/js/debug/GenerateTestUserSig.js"></script>
+    <script src="Call/js/call/trtc.js"></script>
+    <script src="Call/js/call/tim-js.js"></script>
+    <script src="Call/js/call/tsignaling-js.js"></script>
+    <script src="Call/js/call/trtc-calling-js.js"></script>
+
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/AlarmNoticeManager.js"></script>
+    <script src="../Scripts/XgbzData.js"></script>
+    <script src="../Scripts/Xgbz.js"></script>
+    <script src="../Scripts/TicketValidator.js"></script>
+    <script id="realtimeDataTemplate" type="text/html">
+        <div class="ui-realdata-box">
+            <div class="ui-realdata-row">
+                <span class="ui-realdata-val" data-bind="text:Value()!=null?Value():'-'"></span><span class="ui-realdata-unit" data-bind="text:Unit"></span>
+            </div>
+            <div class="ui-realdata-row">
+                <span class="ui-realdata-name" data-bind="text:Name">今日提升水量</span>
+            </div>
+            <div class="ui-realdata-box-lefttop"></div>
+            <div class="ui-realdata-box-rightbottom"></div>
+        </div>
+    </script>
+    <script id="deviceTemplate" type="text/html">
+        <div class="ui-device-box">
+            <div class="ui-device-head"><span class="ui-device-name" data-bind="text:DeviceName"></span></div>
+            <div class="ui-device-body" data-bind="template: {name: 'tagTemplate', foreach: TagList, as: 'Tag'}">
+            </div>
+        </div>
+    </script>
+    <script id="tagTemplate" type="text/html">
+        <div class="ui-device-row" data-bind="attr:{key:Id}">
+            <span class="ui-row-label" data-bind="text:TagName"></span>
+            <span class="ui-row-value" data-bind="text:Text()!=null?Text():(Value()!=null?Value():'-')"></span>
+            <span class="ui-row-unit" data-bind="text:Unit"></span>
+            <!-- ko if: remoteControl  -->
+            <span class="ui-row-control"><a href="javascript:void(0);" class="ui-row-control-link" data-bind="attr:{key:Id,device:$parent.DeviceName}"></a></span>
+            <!-- /ko -->
+        </div>
+    </script>
+    <script id="bjtzTemplate" type="text/html">
+        <div class="ui-bjzx-row">
+            <ul class="ui-bjzx-list">
+                <li class="ui-bjzx-title"><span data-bind="text:Title"></span></li>
+                <li class="ui-bjzx-label"><span data-bind="text:ParameterName"></span></li>
+                <li class="ui-bjzx-value"><span data-bind="text:ParameterValue"></span>&nbsp;<span data-bind="text:ParameterUnit"></span></li>
+                <li class="ui-bjzx-time"><span data-bind="text:Time"></span></li>
+            </ul>
+        </div>
+    </script>
+    <script>
+        setTimeout(() => {
+            $('#qrcode').show();
+        }, 700);
+    </script>
+</body>
+</html>

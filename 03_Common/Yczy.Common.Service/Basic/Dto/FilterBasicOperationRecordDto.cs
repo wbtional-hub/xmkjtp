@@ -1,0 +1,24 @@
+﻿using Abp.Application.Services.Dto;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace Yczy.Common.Service
+{
+    public class FilterBasicOperationRecordDto : PagedAndSortedResultRequestDto
+    {
+        public long? StationId
+        { get; set; }
+
+        public DateTime? StartTime
+        { get; set; }
+
+        public DateTime? EndTime
+        { get; set; }
+
+        public string OperationName
+        { get; set; }
+    }
+}

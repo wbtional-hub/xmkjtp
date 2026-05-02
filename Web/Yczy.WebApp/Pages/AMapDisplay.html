@@ -1,0 +1,61 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>一张图</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Fancybox/jquery.fancybox.min.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Leaflet/Leaflet.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+    <link href="../Styles/DisplayOnMap/DisplayOnMap.css" rel="stylesheet" />
+</head>
+<body>
+    <div id="map" class="wrapper">
+    </div>
+    <!--图例-->
+    <div id="legend" class="ui-legend">
+        <div class="ui-legend-wrapper">
+            <div class="ui-legend-title"><span>设施类别</span><a href="javascript:void(0);" class="ui-legend-collapse" title="折叠"></a></div>
+            <div id="legendBody" class="ui-legend-body">
+            </div>
+        </div>
+    </div>
+    <div class="ui-legend-remark ui-hide">
+        <div class="ui-legend-title ui-legend-title-special"><span>设施类别</span><a href="javascript:void(0);" class="ui-legend-expand" title="展开"></a></div>
+    </div>
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Plugins/Fancybox/jquery.fancybox.min.js"></script>
+    <script src="../Scripts/Plugins/Leaflet/leaflet.js"></script>
+    <script src="../Scripts/Plugins/Leaflet/wicket.js"></script>
+    <script src="../Scripts/Plugins/Leaflet/mapConfig.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/Daqing.js"></script>
+    <script src="../Scripts/AMapDisplay.js"></script>
+    <script id="temp" type="text/html">
+        <div class="ui-popup-box">
+            <div class="ui-popup-col-one">
+                <img class="ui-facility-img" src="{7}" onerror="AMapDisplay.loadImgError(this);" alt="{0}" />
+            </div>
+            <div class="ui-popup-col-two">
+                <div class="ui-facility-title" title="{0}">{0}</div>
+                <div class="ui-facility-item">所在区划：{1}</div>
+                <div class="ui-facility-item">所在地名：{2}</div>
+                <div class="ui-facility-item">设施类别：{3}</div>
+                <div class="ui-facility-item">所在方位：{4} <span class="ui-facility-item-right">顺序码：{5}</span></div>
+                <div class="ui-facility-item">建设年份：{6}年 <span class="ui-facility-item-right">状态：{9}</span></div>
+                <div class="ui-facility-toolbar">
+                    <a class="ui-btn ui-btn-view" href="javascript:void(0);" data="{8}" val="{0}">查看</a>
+                    <a class="ui-btn ui-btn-edit" href="javascript:void(0);" data="{8}" val="{0}">编辑</a>
+                    <a class="ui-btn ui-btn-delete" href="javascript:void(0);" data="{8}" val="{0}">删除</a>
+                </div>
+            </div>
+        </div>
+    </script>
+</body>
+</html>

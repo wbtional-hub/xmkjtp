@@ -1,0 +1,236 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>查看路口评价明细</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Fancybox/jquery.fancybox.min.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Leaflet/Leaflet.css" rel="stylesheet" />
+    <link href="../Styles/Common/Form.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="ui-page-loading"></div>
+    <div id="wrapper">
+        <form id="mainForm" class="ui-form">
+            <!--评价来源-->
+            <div class="ui-card">
+                <div class="ui-card-head">
+                    <div class="ui-card-head-title">评价来源</div>
+                </div>
+                <div class="ui-card-body">
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">设施名称</label>
+                            </div>
+                            <div class="control">
+                                <input id="Name" name="Name" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">设施类型</label>
+                            </div>
+                            <div class="control">
+                                <input id="CategoryName" name="CategoryName" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">所在区划</label>
+                            </div>
+                            <div class="control">
+                                <input id="DivisionName" name="DivisionName" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">所在地名</label>
+                            </div>
+                            <div class="control">
+                                <input id="StandardName" name="StandardName" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--路口评价信息-->
+            <div class="ui-card">
+                <div class="ui-card-head">
+                    <div class="ui-card-head-title">路口评价信息</div>
+                </div>
+                <div class="ui-card-body">
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">拥堵等级</label>
+                            </div>
+                            <div class="control">
+                                <input id="CongestionLevel" name="CongestionLevel" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col1">
+                            <div class="field">
+                                <label class="label">拥堵情况</label>
+                            </div>
+                            <div class="control multiline">
+                                <input id="CongestionSituation" name="CongestionSituation" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">等待等级</label>
+                            </div>
+                            <div class="control">
+                                <input id="WaitingLevel" name="WaitingLevel" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col1">
+                            <div class="field">
+                                <label class="label">等待情况</label>
+                            </div>
+                            <div class="control multiline">
+                                <input id="WaitingSituation" name="WaitingSituation" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">冲突等级</label>
+                            </div>
+                            <div class="control">
+                                <input id="ConflictLevel" name="ConflictLevel" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col1">
+                            <div class="field">
+                                <label class="label">冲突情况</label>
+                            </div>
+                            <div class="control multiline">
+                                <input id="ConflictSituation" name="ConflictSituation" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col1">
+                            <div class="field">
+                                <label class="label">多媒体</label>
+                            </div>
+                            <div class="control">
+                                <div class="multimedia-wrapper">
+                                    <div class="multimedia-list">
+                                    </div>
+                                    <div class="multimedia-tooltip ui-hide">
+                                        <input id="Attachment" type="text" />
+                                    </div>
+                                </div>
+                                <div class="error-box"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!--反馈人信息-->
+            <div class="ui-card">
+                <div class="ui-card-head">
+                    <div class="ui-card-head-title">反馈人信息</div>
+                </div>
+                <div class="ui-card-body">
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">反馈人姓名</label>
+                            </div>
+                            <div class="control">
+                                <input id="RealName" name="RealName" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">反馈人手机号</label>
+                            </div>
+                            <div class="control">
+                                <input id="PhoneNumber" name="PhoneNumber" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">微信账号</label>
+                            </div>
+                            <div class="control">
+                                <input id="WeChatAccount" name="WeChatAccount" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">微信Id</label>
+                            </div>
+                            <div class="control">
+                                <input id="WeChatId" name="WeChatId" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col1">
+                            <div class="field">
+                                <label class="label">所在位置</label>
+                            </div>
+                            <div class="control">
+                                <div class="map-wrapper">
+                                    <div id="LocationWkt"></div>
+                                    <div class="map-tooltip ui-hide"><a id="editLocationWkt" href="javascript:void(0);" class="btn" data-options="">查 看</a></div>
+                                </div>
+                                <div class="error-message"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="ui-hide">
+                <input type="hidden" name="Id" />
+            </div>
+        </form>
+    </div>
+    <div id="toolbar" class="ui-toolbar">
+        <div class="ui-toolbar-options">
+            <div class="ui-space">
+                <div class="ui-space-item">
+                    <a id="close" href="javascript:void(0);" class="btn btn-primary" data-options="">关 闭</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Plugins/Uploader/webuploader.html5only.min.js"></script>
+    <script src="../Scripts/Plugins/Uploader/jquery.simpleuploader.js"></script>
+    <script src="../Scripts/Plugins/Fancybox/jquery.fancybox.min.js"></script>
+    <script src="../Scripts/Plugins/Leaflet/leaflet.js"></script>
+    <script src="../Scripts/Plugins/Leaflet/wicket.js"></script>
+    <script src="../Scripts/Plugins/Leaflet/mapConfig.js"></script>
+    <script src="../Scripts/Plugins/Leaflet/jquery.webmap.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/GeognameReviewView.js"></script>
+</body>
+</html>

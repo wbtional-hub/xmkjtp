@@ -1,0 +1,116 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>测试页面</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Leaflet/Leaflet.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+</head>
+<body>
+    <div id="box"></div>
+
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Plugins/Leaflet/leaflet.js"></script>
+    <script src="../Scripts/Plugins/Leaflet/wicket.js"></script>
+    <script src="../Scripts/Plugins/Leaflet/mapConfig.js"></script>
+    <script src="../Scripts/Plugins/Leaflet/jquery.map.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script type="text/javascript">
+        $(function () {
+            $('#box').map({ title: '测试地图控件', name: 'PointWkt', value: '', fit: true });
+        });
+
+        /**
+        var map;
+        var drawnItems
+        function init() {
+            //声明地图
+            map = new L.Map('map', {
+                center: GeoDe.getCenter(),
+                zoom: 13,
+                layers: [GeoDe.getDefaultLayer()],
+                attributionControl: true
+            });
+
+            //关闭双击事件
+            map.off('dblclick');
+
+            //绘制层组
+            drawnItems = L.featureGroup().addTo(map);
+
+            //设置图层信息
+            L.control.layers(
+                GeoDe.getAllLayers(),
+                {
+                    '绘制层': drawnItems
+                },
+                {
+                    position: 'topright',
+                    collapsed: false
+                }
+            ).addTo(map);
+            map.attributionControl.setPrefix('');
+        }
+
+        function test() {
+
+        }
+
+        //get WKT string
+        function getData() {
+            var allLayers = drawnItems.getLayers();
+            if (allLayers.length == 0) {
+                document.getElementById('msg').value = 'null';
+                return null;
+            }
+            var result = new Wkt.Wkt().fromObject(allLayers[0]);
+            for (var i = 1; i < allLayers.length; i++) {
+                var current = new Wkt.Wkt().fromObject(allLayers[i]);
+                result.merge(current);
+            }
+            var str = result.write().toString();
+            console.log(str);
+            document.getElementById('msg').value = convertCoordinate(str);
+        }
+
+        //set WKT
+        function setData(wkt) {
+            wkt = convertCoordinate(wkt);
+            var newLayer = new Wkt.Wkt().read(wkt).toObject({ color: '#0892fb' }).addTo(map);
+            drawnItems.addLayer(newLayer);
+            if (newLayer.getBounds) {
+                map.fitBounds(newLayer.getBounds());//fitBounds flyToBounds
+            } else if (newLayer.getLatLng) {
+                map.panTo(newLayer.getLatLng());//panTo  flyTo
+            }
+        }
+
+        //转换坐标
+        function convertCoordinate(wkt) {
+            var reg = /((([1-9][0-9]*)|0)([\.][0-9]{1,14})?)\s((([1-9][0-9]*)|0)([\.][0-9]{1,14})?)/g;
+            wkt = wkt.replace(reg, function (val) {
+                var list = val.split(' ');
+                var x = parseFloat(list[0]);
+                var y = parseFloat(list[1]);
+                var result = coordtransform.gcj02towgs84(x, y);
+                var ret = result[0] + ' ' + result[1];
+                return ret;
+            });
+            return wkt;
+        }
+
+        function resizeMap() {
+            if (map) {
+                map.invalidateSize(true);
+            }
+        }
+        */
+    </script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+﻿html, body {
+    width: 100%;
+    height: 100%;
+    font: 14px/20px "\5FAE\8F6F\96C5\9ED1",tahoma,arial;
+}
+
+.ui-station {
+    float: left;
+    width: 240px;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.ui-station-head {
+    position: relative;
+    height: 60px;
+    padding: 0 5px;
+    border: solid 1px #7aadd3;
+    background-color: #bbe1ff;
+}
+
+.ui-station-name {
+    width:228px;
+    margin-top: 6px;
+    height: 20px;
+    font-size: 18px;
+    color: #024478;
+    overflow:hidden;
+    white-space:nowrap;
+    text-overflow:ellipsis;
+}
+
+.ui-station-division {
+    margin-top: 8px;;
+    color: #024579;
+}
+
+.ui-station-time {
+    position: absolute;
+    height: 20px;
+    right: 5px;
+    bottom: 4px;
+    color: #024478;
+}
+
+/*表格*/
+.ui-table {
+    width:100%;
+    border-collapse: collapse;
+}
+    .ui-table td {
+        border-collapse: collapse;
+        border: solid 1px #d8d8d8;
+    }
+
+
+.ui-td-label {
+    width:92px;
+    height: 20px;
+    padding: 5px;
+    background-color: #e2e9ff;
+}
+
+.ui-td-field {
+    height: 20px;
+    padding: 5px 6px;
+    background-color: white;
+}
+
+.ui-sensor-name {
+    color:#222222;
+    cursor:pointer;
+}
+
+.ui-sensor-value {
+	width: 87px;
+    float:left;
+    height: 20px;
+    color:black;
+    font-weight:bold;
+}
+
+.ui-sensor-unit {
+    float:right;
+    height: 20px;
+    right: 6px;
+    font-size:12px;
+}

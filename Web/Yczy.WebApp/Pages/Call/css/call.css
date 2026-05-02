@@ -1,0 +1,225 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+html,
+body {
+	width: 100%;
+	height: 100%;
+	background: transparent;
+}
+
+#app {
+	width: 100%;
+	height: 100%;
+}
+
+#dialForm,
+#videoShow {
+	width: 100%;
+	height: 100%;
+	background: url(call/callBg2.jpg) no-repeat;
+	background-size: cover;
+}
+
+.tip {
+	position: absolute;
+	top: 40px;
+	color: #fff;
+	width: 100%;
+	text-align: center;
+	font-size: 16px;
+	letter-spacing: 3px;
+}
+
+.personInfo {
+	position: absolute;
+	top: 100px;
+	left: 0;
+	width: 100%;
+	height: 100px;
+	text-align: center;
+}
+
+.personInfo img {
+	width: 90px;
+	height: 90px;
+	border-radius: 50%;
+}
+
+.personInfo span {
+	color: #fff;
+	width: 100%;
+	display: block;
+	font-size: 15px;
+	letter-spacing: 3px;
+}
+
+.callBtn {
+	position: absolute;
+	bottom: 30px;
+	width: 100%;
+}
+
+.callBtn ul {
+	width: 100%;
+	list-style: none;
+}
+
+.callBtn ul li {
+	float: left;
+	width: 50%;
+}
+
+.callBtn ul li div {
+	width: 80px;
+	height: 80px;
+	border-radius: 50%;
+	margin: 0 auto;
+	text-align: center;
+	line-height: 110px;
+}
+
+.callBtn ul li div span {
+	width: 100%;
+	height: 100%;
+	display: block;
+}
+
+.callBtn ul li#mic div.open span {
+	background: url(call/mic.png) no-repeat center center;
+	background-size: 43px 43px;
+}
+
+.callBtn ul li#mic div.close span {
+	background: url(call/micStop.png) no-repeat center center;
+	background-size: 43px 43px;
+}
+
+.callBtn ul li#audio div.open span {
+	background: url(call/audioStart.png) no-repeat center center;
+	background-size: 40px 40px;
+}
+
+.callBtn ul li#audio div.close span {
+	background: url(call/audioStop.png) no-repeat center center;
+	background-size: 40px 40px;
+}
+
+.callBtn ul li#phone div.red span {
+	background: url(call/phone.png) no-repeat center center;
+	background-size: 43px 43px;
+}
+
+.callBtn ul li#changeAudio div.close span {
+	background: url(call/switchVoice.png) no-repeat center center;
+	background-size: 40px 40px;
+}
+
+.callBtn ul li span.text {
+	display: block;
+	width: 100%;
+	text-align: center;
+	color: #ccc;
+	letter-spacing: 3px;
+	height: 35px;
+	line-height: 35px;
+	font-size: 13px;
+}
+
+.callBtn ul li div.open {
+	background: #fff;
+}
+
+.callBtn ul li div.red {
+	background: #e14438;
+}
+
+.callBtn ul li div.close {
+	background: rgba(123, 127, 133, 0.65);
+}
+
+#answerForm {
+	width: 100%;
+	height: 100%;
+	background: #fff;
+	margin-top: 0px;
+}
+
+#answerForm .answerRow {
+	width: 95%;
+	height: 100px;
+	background: linear-gradient(-216deg, #6685a9 0%, #39bce9 100%);
+	color: #fff;
+	border-radius: 5px;
+	position: absolute;
+	left: 2.5%;
+	top: 10px;
+	padding-top: 10px;
+}
+
+#answerForm .answerRow img {
+	width: 50px;
+	height: 50px;
+	border-radius: 50%;
+}
+
+#answerForm .answerRow .info {
+	padding-top: 10px;
+}
+
+#answerForm .answerRow .info div {
+	width: 100%;
+	height: 30px;
+	line-height: 30px;
+	font-size: 14px;
+}
+
+#answerForm .handleInviteeReject {
+	background: #dd524d url(call/phone.png) center center no-repeat;
+	background-size: 25px 25px;
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+}
+
+#answerForm .handleUserAccept {
+	background: #4cd964 url(call/accept.png) center center no-repeat;
+	background-size: 25px 25px;
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	padding-left: 10px;
+	float: right;
+	margin-right: 4px;
+}
+
+#answerForm .touxiang {
+	padding-top: 15px;
+}
+
+#answerForm .callOpt {
+	padding-top: 19px;
+}
+
+
+#videoShow {
+	height: 100%;
+}
+
+#videoShow .videoDiv {}
+
+#videoShow .maxVideo {
+	width: 100%;
+	height: 100%;
+}
+
+#videoShow .minVideo {
+	width: 80px;
+	height: 110px;
+	position: absolute;
+	top: 40px;
+    right: 10px;
+    z-index: 99;
+}

@@ -1,0 +1,88 @@
+﻿.popup-container {
+    position: relative;
+    background: linear-gradient(-135deg, rgba(17,58,165,0.8) 0%, rgba(17,58,165,0.4) 90%,rgba(17,58,165,0.9) 100%);
+    box-shadow: 1px 1px 15px 1px #1089DE inset;
+    z-index: 1000;
+    border-radius: 4px;
+}
+
+    .popup-container:after {
+        position: absolute;
+        top: 50%;
+        height: 0;
+        width: 0;
+        content: " ";
+        border: solid transparent;
+        pointer-events: none;
+        border-width: 14px;
+        margin-top: -14px;
+    }
+
+    .popup-container.center-right:after {
+        left: 100%;
+        border-left-color: #1088debe;
+    }
+
+    .popup-container.center-left:after {
+        right: 100%;
+        border-right-color: #1088debe;
+    }
+
+.popup-top {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 32px;
+    line-height: 32px;
+    padding: 0 8px;
+    box-sizing: border-box;
+    border-radius: 4px 4px 0 0;
+    background: linear-gradient(90deg, rgba(8,79,202,.9) 0%, rgba(80,141,163, 0.5) 100%);
+    color: white;
+}
+
+.popup-content {
+    position: absolute;
+    top: 32px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    box-sizing: border-box;
+    border-radius: 0 0 4px 4px;
+}
+
+    .popup-content iframe {
+        width: 100%;
+        height: 100%;
+    }
+
+.popup-title {
+    display: inline-block;
+}
+
+.popup-toolbar {
+    position: absolute;
+    display: inline-block;
+    right: 8px;
+}
+
+    .popup-toolbar i {
+        float: right;
+        height: 32px;
+        width: 32px;
+        background-size: 50%;
+        background-position: center;
+        background-repeat: no-repeat;
+        cursor: pointer;
+    }
+
+    .popup-toolbar::after {
+        content: "";
+        display: block;
+        clear: both;
+    }
+
+.popup-closer {
+    background-image: url(../img/close.png);
+}

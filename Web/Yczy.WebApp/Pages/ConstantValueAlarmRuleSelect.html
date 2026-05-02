@@ -1,0 +1,86 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>选择恒值报警规则</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Common/Form.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="ui-page-loading"></div>
+    <div id="panel" style="background-color: #f0f2f5;">
+        <div id="layout">
+            <div data-options="region:'north',split:false,border:false" style="height: 100px;padding: 10px;background-color: transparent;">
+                <div id="northBox" style="background-color: white; padding:0 10px;">
+                    <form id="mainForm" class="ui-form">
+                        <div class="row row-start">
+                            <div class="col4">
+                                <div class="field">
+                                    <label class="label">报警规则名称</label>
+                                </div>
+                                <div class="control">
+                                    <input id="AlarmRuleName" name="AlarmRuleName" type="text" style="width:100%;" />
+                                </div>
+                            </div>
+                            <div class="col4">
+                                <div class="field">
+                                    <label class="label">报警类型</label>
+                                </div>
+                                <div class="control">
+                                    <input id="AlarmType" name="AlarmType" type="text" style="width:100%;" />
+                                </div>
+                            </div>
+                            <div class="col4">
+                                <div class="field">
+                                    <label class="label">是否启用</label>
+                                </div>
+                                <div class="control">
+                                    <input id="IsEnabled" name="IsEnabled" type="text" style="width:100%;" />
+                                </div>
+                            </div>
+                            <div class="col4 search-button">
+                                <div class="ui-space">
+                                    <div class="ui-space-item">
+                                        <a href="javascript:void(0);" id="btnReset" class="btn" data-options="">重 置</a>
+                                    </div>
+                                    <div class="ui-space-item">
+                                        <a href="javascript:void(0);" id="btnQuery" class="btn btn-primary" data-options="">查 询</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div data-options="region:'center',split:false,border:false" style="padding:0 10px 10px; background-color:transparent;">
+                <table id="dg"></table>
+            </div>
+        </div>
+    </div>
+    <div id="toolbar" class="ui-toolbar">
+        <div class="ui-toolbar-title">恒值报警规则列表</div>
+    </div>
+    <div id="footer" class="ui-toolbar">
+        <div class="ui-toolbar-options">
+            <div class="ui-space">
+                <div class="ui-space-item">
+                    <a id="close" href="javascript:void(0);" class="btn" data-options="">关 闭</a>
+                </div>
+                <div class="ui-space-item">
+                    <a id="select" href="javascript:void(0);" class="btn btn-primary" data-options="">选 择</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/ConstantValueAlarmRuleSelect.js"></script>
+</body>
+</html>

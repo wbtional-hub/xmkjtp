@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>门禁系统音视频通话</title>
+		<meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, shrink-to-fit=no">
+		<link rel="stylesheet" href="_css/mui/mui.min.css">
+		<link rel="stylesheet" href="_css/common.css?ver=1.0.0">
+		<link rel="stylesheet" href="css/call.css?ver=1.0.0">
+		<link rel="stylesheet" href="css/qrcode.css?ver=1.0.0">
+	</head>
+	<body>
+		<div id="qrcode" v-cloak>
+			<!-- 应答者 -->
+			<div v-if="incomingCall && !connect" id="answerForm">
+				<div class="mui-row answerRow">
+					<div class="mui-col-xs-2 mui-text-right touxiang">
+						<!--<img  v-bind:src="photos" />-->
+					</div>
+					<div class="mui-col-xs-6 mui-text-center info">
+						<div>西港泵站</div>
+						<div>邀请你进行{{callTypeTxt}}通话.</div>
+					</div>
+					<div class="mui-col-xs-4 mui-text-center callOpt">
+						<button class="mui-btn mui-btn-red handleInviteeReject"
+							@tap="btnAnswerHandleInviteeReject();"></button>
+						<button class="mui-btn mui-btn-green handleUserAccept"
+							@tap="btnAnswerHandleUserAccept();"></button>
+					</div>
+				</div>
+			</div>
+			<!-- 接通话画面 -->
+			<div id="videoShow" v-show="connect">
+				<div v-for="(item,index) in userList" v-bind:id="'video'+item.userId" v-bind:class="['videoDiv',index==0?'maxVideo':'minVideo']" v-show="video">
+				</div>
+				<div class="tip" v-show="!video">语音通话中..</div>
+				<div class="personInfo" v-show="!video">
+					<img src="css/call/touxiang.png" />
+					<span>{{loginUserName}}</span>
+				</div>
+				<div class="callBtn">
+					<ul>
+						<li id="mic" @tap="btnMic();" v-if="!video">
+							<div class="open">
+								<span></span>
+							</div>
+							<span class="text">麦克风已开</span>
+						</li>
+						<li id="phone" @tap="btnHangup();">
+							<div class="red">
+								<span></span>
+							</div>
+							<span class="text">{{hangupText}}</span>
+						</li>
+						<li id="changeAudio" v-if="video" @tap="btnSwitchToAudioCall();">
+							<div class="close">
+								<span></span>
+							</div>
+							<span class="text">切换语音通话</span>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+		<script src="js/jquery-3.2.1.min.js"></script>
+		<script src="js/lib-generate-test-usersig.min.js"></script>
+		<script src="js/debug/GenerateTestUserSig.js"></script>
+		<script src="js/call/trtc.js"></script>
+		<script src="js/call/tim-js.js"></script>
+		<script src="js/call/tsignaling-js.js"></script>
+		<script src="js/call/trtc-calling-js.js"></script>
+		<script src="_js/lib/mui.min.js"></script>
+		<script src="_js/lib/vue.min.js"></script>
+		<script src="_js/common.js?ver=1.0.0"></script>
+		<script src="js_page/qrcode.js?ver=1.0.0."></script>
+	</body>
+</html>

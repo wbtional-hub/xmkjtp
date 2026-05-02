@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>编辑空间位置</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Leaflet/Leaflet.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Leaflet/Leaflet.draw.css" rel="stylesheet" />
+    <link href="../Styles/Common/Form.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="ui-page-loading"></div>
+    <div id="panel" style="background-color: #f0f2f5;">
+        <div id="layout">
+            <div data-options="region:'center',split:false,border:false" style="background-color:transparent;">
+                <div id="mapBox" style="width:100%;height:100%;"></div>
+            </div>
+            <div data-options="region:'south',split:false,border:false" style="height: 124px;padding: 10px;background-color: transparent;border-top-width:1px;">
+                <div class="row">
+                    <div class="col1">
+                        <div class="field">
+                            <label class="label">WKT值</label>
+                        </div>
+                        <div class="control">
+                            <input id="wkt" type="text" style="width:100%;height:56px;" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="footer" class="ui-toolbar">
+        <div class="ui-toolbar-options">
+            <div class="ui-space">
+                <div class="ui-space-item">
+                    <a id="close" href="javascript:void(0);" class="btn" data-options="">关 闭</a>
+                </div>
+                <div class="ui-space-item">
+                    <a id="reset" href="javascript:void(0);" class="btn" data-options="">重 置</a>
+                </div>
+                <!--<div class="ui-space-item">
+                    <a id="clear" href="javascript:void(0);" class="btn" data-options="">清 空</a>
+                </div>-->
+                <div class="ui-space-item">
+                    <a id="save" href="javascript:void(0);" class="btn btn-primary" data-options="">确 定</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Plugins/Leaflet/leaflet.js"></script>
+    <script src="../Scripts/Plugins/Leaflet/wicket.js"></script>
+    <script src="../Scripts/Plugins/Leaflet/mapConfig.js"></script>
+    <!--<script src="../Scripts/Plugins/Leaflet/jquery.webmap.js"></script>-->
+    <script src="../Scripts/Plugins/Leaflet/leaflet.draw.all.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/MapEdit.js"></script>
+</body>
+</html>

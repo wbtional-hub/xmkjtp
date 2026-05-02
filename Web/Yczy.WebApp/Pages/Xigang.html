@@ -1,0 +1,322 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>西港泵站</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Common/Form.css" rel="stylesheet" />
+    <link href="../Styles/Xigang/Xigang.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="ui-wrapper">
+        <div class="ui-head"><div class="ui-system-name">厦门市政排水公司集海所西港泵站</div></div>
+        <div class="ui-body">
+            <div class="ui-body-left">
+                <div class="ui-body-left-inner">
+                    <div class="ui-body-left-row-one">
+                        <div class="ui-body-left-row-one-inner">
+                            <!--站点简介-->
+                            <div class="ui-box">
+                                <div class="ui-box-head">
+                                    <div class="ui-box-head-outter">
+                                        <div class="ui-box-head-inner">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="ui-box-head-text ui-box-head-zdjj"><span class="ui-box-title">站点简介</span></div>
+                                <div class="ui-box-body ui-big-text">
+                                    该泵站在2016年12月启用，设计规模2.2万吨/天。主要收集海沧港区西部及周边村庄污水。进水管DN800，出水管DN600。污水提升至困瑶泵站。主要设备: 2台格栅机，3台潜污泵，1台流量计，1台液位计，1台除臭设备。
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ui-body-left-row-two">
+                        <div class="ui-body-left-row-two-inner">
+                            <!--提升水量-->
+                            <div class="ui-box">
+                                <div class="ui-box-head">
+                                    <div class="ui-box-head-outter">
+                                        <div class="ui-box-head-inner">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="ui-box-head-text ui-box-head-tssl"><span class="ui-box-title">提升水量</span></div>
+                                <div class="ui-box-body">
+                                    <div id="tssl" class="ui-box-tssl"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ui-body-left-row-three">
+                        <div class="ui-body-left-row-three-inner">
+                            <!--提升水量-->
+                            <div class="ui-box">
+                                <div class="ui-box-head">
+                                    <div class="ui-box-head-outter">
+                                        <div class="ui-box-head-inner">
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="ui-box-head-text ui-box-head-tssl"><span class="ui-box-title">用电量</span></div>
+                                <div class="ui-box-body">
+                                    <div id="ydl" class="ui-box-tssl"></div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="ui-body-right">
+                <div class="ui-body-right-inner">
+                    <div class="ui-tab">
+                        <div class="ui-tab-head">
+                            <ul class="ui-tab-head-list">
+                                <li><a href="#" class="ui-tab-menu ui-tab-menu-selected" tabid="#ui-tab-body-one"><span class="ui-tab-menu-text">工艺图</span></a></li>
+                                <li><a href="#" class="ui-tab-menu" tabid="#ui-tab-body-5"><span class="ui-tab-menu-text">表格图1</span></a></li>
+                                <li><a href="#" class="ui-tab-menu" tabid="#ui-tab-body-6"><span class="ui-tab-menu-text">表格图2</span></a></li>
+                                <li><a href="#" class="ui-tab-menu" tabid="#ui-tab-body-4"><span class="ui-tab-menu-text">表格图3</span></a></li>
+                                <li><a href="#" class="ui-tab-menu" tabid="#ui-tab-body-two"><span class="ui-tab-menu-text">设备控制</span></a></li>
+                                <li><a href="#" class="ui-tab-menu" tabid="#ui-tab-body-three"><span class="ui-tab-menu-text">视频监控</span></a></li>
+                                <li><a href="#" class="ui-tab-menu" tabid="#ui-tab-body-7"><span class="ui-tab-menu-text">导出报表</span></a></li>
+                            </ul>
+                        </div>
+                        <div class="ui-tab-body">
+                            <div id="ui-tab-body-one" class="ui-tab-body-item">
+                                <iframe class="ui-iframe" src="RealtimePage.html?station=西港泵站&diagram=processDiagram"></iframe>
+                            </div>
+                            <div id="ui-tab-body-5" class="ui-tab-body-item">
+                                <iframe class="ui-iframe" src="RealtimePage.html?station=西港泵站&diagram=processDiagram3"></iframe>
+                            </div>
+                            <div id="ui-tab-body-6" class="ui-tab-body-item">
+                                <iframe class="ui-iframe" src="RealtimePage.html?station=西港泵站&diagram=processDiagram4"></iframe>
+                            </div>
+                            <div id="ui-tab-body-4" class="ui-tab-body-item">
+                                <iframe class="ui-iframe" src="RealtimePage.html?station=西港泵站&diagram=processDiagram2"></iframe>
+                            </div>
+                            <div id="ui-tab-body-two" class="ui-tab-body-item ui-hide">
+                                <div class="ui-control">
+                                    <div class="ui-control-left">
+                                        <!--设备列表-->
+                                        <div id="deviceContent" class="ui-control-left-inner" data-bind="template: { name: 'deviceTemplate', foreach: deviceGroupList,as:'deviceGroup' }">
+                                        </div>
+                                    </div>
+                                    <div class="ui-control-right">
+                                        <div class="ui-control-right-top">
+                                            <div class="ui-control-right-top-inner">
+                                                <!--设备控制记录-->
+                                                <div class="ui-box">
+                                                    <div class="ui-box-head">
+                                                        <div class="ui-box-head-outter">
+                                                            <div class="ui-box-head-inner">
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="ui-box-head-text ui-box-head-tssl"><span class="ui-box-title">设备控制记录</span></div>
+                                                    <div class="ui-box-body">
+                                                        <div class="ui-box-body-inner">
+                                                            <div class="ui-record-row">
+                                                                <div class="ui-record-content">控制柜水泵控制模式：恒液位</div>
+                                                                <div class="ui-record-remark">调度</div>
+                                                                <div class="ui-record-realname">李中华</div>
+                                                                <div class="ui-record-time">2023-10-28 18:53:22</div>
+                                                            </div>
+                                                            <div class="ui-record-row">
+                                                                <div class="ui-record-content">1#潜污泵运行状态：启动</div>
+                                                                <div class="ui-record-remark">调度</div>
+                                                                <div class="ui-record-realname">李中华</div>
+                                                                <div class="ui-record-time">2023-10-28 18:53:22</div>
+                                                            </div>
+                                                            <div class="ui-record-row">
+                                                                <div class="ui-record-content">1#潜污泵运行状态：停止</div>
+                                                                <div class="ui-record-remark">调度</div>
+                                                                <div class="ui-record-realname">李中华</div>
+                                                                <div class="ui-record-time">2023-10-28 18:53:22</div>
+                                                            </div>
+                                                            <div class="ui-record-row">
+                                                                <div class="ui-record-content">1号格栅启动小时间隔：3 h</div>
+                                                                <div class="ui-record-remark">调度</div>
+                                                                <div class="ui-record-realname">李中华</div>
+                                                                <div class="ui-record-time">2023-10-28 18:53:22</div>
+                                                            </div>
+                                                            <div class="ui-record-row">
+                                                                <div class="ui-record-content">1#潜污泵运行状态：启动</div>
+                                                                <div class="ui-record-remark">调度</div>
+                                                                <div class="ui-record-realname">李中华</div>
+                                                                <div class="ui-record-time">2023-10-28 18:53:22</div>
+                                                            </div>
+                                                            <div class="ui-record-row">
+                                                                <div class="ui-record-content">1号格栅启动小时间隔：2 h</div>
+                                                                <div class="ui-record-remark">调度</div>
+                                                                <div class="ui-record-realname">李中华</div>
+                                                                <div class="ui-record-time">2023-10-28 18:53:22</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="ui-control-right-bottom">
+                                            <div class="ui-control-right-bottom-inner">
+                                                <!--门禁开门记录-->
+                                                <div class="ui-box">
+                                                    <div class="ui-box-head">
+                                                        <div class="ui-box-head-outter">
+                                                            <div class="ui-box-head-inner">
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                    <div class="ui-box-head-text ui-box-head-tssl"><span class="ui-box-title">门禁开门记录</span></div>
+                                                    <div class="ui-box-body">
+                                                        <div class="ui-box-body-inner">
+                                                            <div class="ui-record-row">
+                                                                <div class="ui-record-content">低压配电间大门:人脸识别开门</div>
+                                                                <div class="ui-record-remark">比对分值：80</div>
+                                                                <div class="ui-record-realname">李中华</div>
+                                                                <div class="ui-record-time">2023-10-28 18:53:22</div>
+                                                            </div>
+                                                            <div class="ui-record-row">
+                                                                <div class="ui-record-content">泵站大门:出门按钮开门(弹起)</div>
+                                                                <div class="ui-record-remark">比对分值：85</div>
+                                                                <div class="ui-record-realname">李中华</div>
+                                                                <div class="ui-record-time">2023-10-28 17:53:22</div>
+                                                            </div>
+                                                            <div class="ui-record-row">
+                                                                <div class="ui-record-content">低压配电间大门:人脸识别开门</div>
+                                                                <div class="ui-record-remark">比对分值：80</div>
+                                                                <div class="ui-record-realname">李中华</div>
+                                                                <div class="ui-record-time">2023-10-28 18:53:22</div>
+                                                            </div>
+                                                            <div class="ui-record-row">
+                                                                <div class="ui-record-content">泵站大门:出门按钮开门(弹起)</div>
+                                                                <div class="ui-record-remark">比对分值：85</div>
+                                                                <div class="ui-record-realname">李中华</div>
+                                                                <div class="ui-record-time">2023-10-28 17:53:22</div>
+                                                            </div><div class="ui-record-row">
+                                                                <div class="ui-record-content">低压配电间大门:人脸识别开门</div>
+                                                                <div class="ui-record-remark">比对分值：80</div>
+                                                                <div class="ui-record-realname">李中华</div>
+                                                                <div class="ui-record-time">2023-10-28 18:53:22</div>
+                                                            </div>
+                                                            <div class="ui-record-row">
+                                                                <div class="ui-record-content">泵站大门:出门按钮开门(弹起)</div>
+                                                                <div class="ui-record-remark">比对分值：85</div>
+                                                                <div class="ui-record-realname">李中华</div>
+                                                                <div class="ui-record-time">2023-10-28 17:53:22</div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="ui-tab-body-three" class="ui-tab-body-item ui-hide">
+                                <div class="ui-video-module">
+                                    <div class="ui-video-box ui-video-box1" url="http://112.48.86.111:7018/preview.html?channal=fd6c46dfdb084b06bd12f4e4c8462a98&appname=jhs_hv_ps&type=ws&qxd=0">
+                                        <div class="ui-video-name">高压柜</div>
+                                    </div>
+                                    <div class="ui-video-box ui-video-box2" url="http://112.48.86.111:7018/preview.html?channal=6a509edbfcc6410cb8599baf5fa4a735&appname=jhs_hv_ps&type=ws&qxd=0">
+                                        <div class="ui-video-name">高压柜（测温镜头）</div>
+                                    </div>
+                                    <div class="ui-video-box ui-video-box3" url="http://112.48.86.111:7018/preview.html?channal=9166c467a07f44b8bc9479150bffb3e9&appname=jhs_hv_ps&type=ws&qxd=0">
+                                        <div class="ui-video-name">低压柜</div>
+                                    </div>
+                                    <div class="ui-video-box ui-video-box4" url="http://112.48.86.111:7018/preview.html?channal=e22c706bba524e658a70784128513291&appname=jhs_hv_ps&type=ws&qxd=0">
+                                        <div class="ui-video-name">低压柜（测温镜头）</div>
+                                    </div>
+                                    <div class="ui-video-box ui-video-box5" url="http://112.48.86.111:7018/preview.html?channal=d917add582414770b5b680cb6cc7625f&appname=jhs_hv_ps&type=ws&qxd=0">
+                                        <div class="ui-video-name">低压柜1</div>
+                                    </div>
+                                    <div class="ui-video-box ui-video-box6" url="http://112.48.86.111:7018/preview.html?channal=dc11aee2b2364061836ac7b4e0316651&appname=jhs_hv_ps&type=ws&qxd=0">
+                                        <div class="ui-video-name">低压柜1（测温镜头）</div>
+                                    </div>
+                                    <div class="ui-video-box ui-video-box7" url="http://112.48.86.111:7018/preview.html?device=506481616&channal=5&appname=xm_hk_ps5&tools=rp">
+                                        <div class="ui-video-name">大门枪机</div>
+                                    </div>
+                                    <div class="ui-video-box ui-video-box8" url="http://112.48.86.111:7018/preview.html?device=506481616&channal=4&appname=xm_hk_ps5&tools=rp">
+                                        <div class="ui-video-name">大门球击</div>
+                                    </div>
+                                    <div class="ui-video-box ui-video-box9" url="http://112.48.86.111:7018/preview.html?device=506481616&channal=6&appname=xm_hk_ps5&tools=rp">
+                                        <div class="ui-video-name">右通道</div>
+                                    </div>
+                                    <div class="ui-video-box ui-video-box10" url="http://112.48.86.111:7018/preview.html?device=506481616&channal=3&appname=xm_hk_ps5&tools=rp">
+                                        <div class="ui-video-name">后围墙</div>
+                                    </div>
+                                    <div class="ui-video-box ui-video-box11" url="http://112.48.86.111:7018/preview.html?device=506481616&channal=2&appname=xm_hk_ps5&tools=rp">
+                                        <div class="ui-video-name">前围墙</div>
+                                    </div>
+                                    <div class="ui-video-box ui-video-box12" url="http://112.48.86.111:7018/preview.html?device=506481616&channal=1&appname=xm_hk_ps5&tools=rp">
+                                        <div class="ui-video-name">后围墙</div>
+                                    </div>
+                                    <div class="ui-video-box ui-video-box13" url="http://112.48.86.111:7018/preview.html?channal=0c9b9486e17b4ee483765b5520398c04&appname=jhs_hv_ps&type=ws&qxd=0">
+                                        <div class="ui-video-name">北侧围墙</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div id="ui-tab-body-7" class="ui-tab-body-item ui-hide">
+                                <table style="margin-left: 50px; margin-top: 50px; ">
+                                    <tr>
+                                        <td>
+                                            <div style="color:white;">选择日期：</div>
+                                        </td>
+                                        <td>
+                                            <div id="dcrq" class="easyui-datebox" style="width: 200px; height: 30px;" ></div>
+                                        </td>
+                                        <td style="padding-left:10px;">
+                                            <a id="bntDc" href="#"  data-options="">导出</a>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="ui-hide">
+        <iframe id="downloader"></iframe>
+    </div>
+
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Plugins/Echarts/echarts.min.js"></script>
+    <script src="../Scripts/Plugins/Knockout/knockout.debug.js"></script>
+    <script src="../Scripts/Plugins/Knockout/knockout.mapping-2.4.1.debug.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/XigangControlledData.js"></script>
+    <script src="../Scripts/Xigang.js"></script>
+    <script id="deviceTemplate" type="text/html">
+        <div class="ui-device-row-list" data-bind="foreach: {data:DeviceList,as:'device'}">
+            <div class="ui-device">
+                <div class="ui-device-top-line"></div>
+                <div class="ui-device-inner">
+                    <div class="ui-device-box">
+                        <div class="ui-tag-row">
+                            <div class="ui-device-name" data-bind="text:Name"></div>
+                        </div>
+                        <div data-bind="template: { name: 'tagTemplate', foreach: ParameterList, as: 'Parameter' }">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </script>
+    <script id="tagTemplate" type="text/html">
+        <div class="ui-tag-row">
+            <div class="ui-device-state">
+                <div class="ui-tag-cell"><span class="ui-tag-name" data-bind="text:Name()+'：'"></span></div>
+                <div class="ui-tag-cell"><span class="ui-tag-control"><span class="ui-tag-value" data-bind="text:Text()!=null?Text():(Value()!=null?Value():'-')"></span><span class="ui-tag-unit" data-bind="text:Unit"></span></span></div>
+                <div class="ui-tag-operate"><a href="javascript:void(0);" class="ui-tag-operate-link" data-bind="attr:{key:Id,device:$parent.Name}"></a></div>
+            </div>
+        </div>
+    </script>
+</body>
+</html>

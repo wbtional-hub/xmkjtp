@@ -1,0 +1,133 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>短信通知</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Common/Form.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+    <style type="text/css">
+        .ui-group {
+            margin-bottom: 10px;
+        }
+
+        .ui-group-head {
+            position: relative;
+            height: 30px;
+            line-height: 30px;
+        }
+
+        .ui-group-head-line {
+            height: 50%;
+            border-bottom: solid 1px #D3D3D3;
+        }
+
+        .ui-group-head-content {
+            position: absolute;
+            left: 10px;
+            top: 0;
+            height: 100%;
+            padding: 0 5px;
+            background-color: #ffffff;
+            font-weight: bold;
+            font-size: 15px;
+        }
+
+            .ui-group-head-content .hcb {
+                margin-right: 3px;
+                vertical-align: middle;
+            }
+
+        .ui-group-body {
+            line-height: 30px;
+            padding-left: 15px;
+            overflow: hidden;
+        }
+
+        .ui-group-body {
+        }
+
+            .ui-group-body label {
+                float: left;
+                min-width: 70px;
+                margin-right: 10px;
+            }
+
+            .ui-group-body .cb {
+                margin-right: 3px;
+                vertical-align: middle;
+            }
+    </style>
+</head>
+<body>
+    <div class="ui-page-loading"></div>
+    <div id="wrapper">
+        <form id="mainForm" class="ui-form">
+            <div class="ui-card">
+                <div class="ui-card-body">
+                    <div class="row">
+                        <div class="col1">
+                            <div class="field">
+                                <label class="label required">短信内容</label>
+                            </div>
+                            <div class="control multiline">
+                                <input id="SmsContent" name="SmsContent" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col1">
+                            <div class="field">
+                                <label class="label required">接收人</label>
+                            </div>
+                            <div id="main" class="control">
+                      
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="ui-hide">
+                <input type="hidden" name="Id" />
+            </div>
+        </form>
+    </div>
+    <div id="toolbar" class="ui-toolbar">
+        <div class="ui-toolbar-options">
+            <div class="ui-space">
+                <div class="ui-space-item">
+                    <a id="reset" href="javascript:void(0);" class="btn" data-options="">重 置</a>
+                </div>
+                <div class="ui-space-item">
+                    <a id="save" href="javascript:void(0);" class="btn btn-primary" data-options="">发 送</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Plugins/moment.min.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/CustomSmsNotice.js"></script>
+    <script id="groupTemplate" type="text/html">
+        <div class="ui-group">
+            <div class="ui-group-head">
+                <div class="ui-group-head-line">
+                    <div class="ui-group-head-content">
+                        <label><input type="checkbox" class="hcb" />{0}</label>
+                    </div>
+                </div>
+            </div>
+            <div class="ui-group-body">
+                {1}
+            </div>
+        </div>
+    </script>
+    <script id="cellTemplate" type="text/html"><label><input type="checkbox" class="cb" phone="{1}" />{0}</label></script>
+</body>
+</html>

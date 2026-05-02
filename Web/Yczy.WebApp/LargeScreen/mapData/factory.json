@@ -1,0 +1,573 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [ 118.17642735, 24.46355135 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "前埔水质净化厂",
+        "Lite": "前埔厂",
+        "Group": "厦门",
+        "oldId": 15,
+        "ProcQualityA": 20,
+        "ProcQualityB": 20,
+        "offsetX": 0,
+        "offsetY": 0,
+        "Id": "350201",
+        "posi": "tc",
+        "FacType": 3,
+        "techSrc": "",
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 118.07563901, 24.4690199 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "筼筜水质净化厂",
+        "Lite": "筼筜厂",
+        "Group": "厦门",
+        "ProcQualityA": 30,
+        "ProcQualityB": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "Id": "350202",
+        "posi": "tc",
+        "FacType": 1,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 118.152880, 24.548050 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "高崎水质净化厂",
+        "Group": "厦门",
+        "Lite": "高崎厂",
+        "Id": "350210",
+        "oldId": 21,
+        "ProcQualityA": 0,
+        "ProcQualityB": 20,
+        "offsetX": 0,
+        "offsetY": 0,
+        "posi": "tc",
+        "FacType": 3,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 118.02895799, 24.46215836 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "海沧水质净化厂",
+        "Lite": "海沧厂",
+        "Group": "厦门",
+        "oldId": 14,
+        "ProcQualityA": 10,
+        "ProcQualityB": 10,
+        "offsetX": 0,
+        "offsetY": 0,
+        "Id": "350205",
+        "posi": "bc",
+        "FacType": 1,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 117.99257582, 24.5267076 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "马銮湾水质净化厂",
+        "Lite": "马銮湾厂",
+        "Group": "厦门",
+        "Id": "350211",
+        "oldId": 19,
+        "ProcQualityA": 0,
+        "ProcQualityB": 5,
+        "offsetX": -85,
+        "offsetY": 0,
+        "posi": "mc",
+        "FacType": 5,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 117.98337112, 24.58641941 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "前场水质净化厂",
+        "Lite": "前场厂",
+        "Group": "厦门",
+        "Id": "350212",
+        "ProcQualityA": 0,
+        "ProcQualityB": 5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "posi": "tl",
+        "FacType": 3,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 118.04441001, 24.55563887 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "杏林水质净化厂",
+        "Group": "厦门",
+        "Lite": "杏林厂",
+        "ProcQualityA": 6,
+        "ProcQualityB": 4,
+        "offsetX": 0,
+        "offsetY": 0,
+        "Id": "350204",
+        "posi": "bc",
+        "FacType": 1,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 118.11081729, 24.58124268 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "集美水质净化厂",
+        "Lite": "集美厂",
+        "Group": "厦门",
+        "oldId": 20,
+        "ProcQualityA": 9,
+        "ProcQualityB": 6,
+        "offsetX": -75,
+        "offsetY": -60,
+        "Id": "350203",
+        "posi": "mc",
+        "FacType": 3,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 118.16230595, 24.70113845 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "同安水质净化厂",
+        "Lite": "同安厂",
+        "Group": "厦门",
+        "oldId": 17,
+        "ProcQualityA": 10,
+        "ProcQualityB": 10,
+        "offsetX": 0,
+        "offsetY": 0,
+        "Id": "350206",
+        "posi": "tc",
+        "FacType": 3,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 118.10270744, 24.68204903 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "同安工业园水质净化厂",
+        "Group": "厦门",
+        "Lite": "工业园厂",
+        "Id": "-1",
+        "ProcQualityA": 0,
+        "ProcQualityB": 6,
+        "offsetX": 0,
+        "offsetY": 0,
+        "posi": "ml",
+        "FacType": 4,
+        "Builded": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 118.16712968, 24.65864227 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "西柯水质净化厂",
+        "Lite": "西柯厂",
+        "Group": "厦门",
+        "Id": "350210",
+        "oldId": 18,
+        "ProcQualityA": 0,
+        "ProcQualityB": 5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "posi": "bc",
+        "FacType": 5,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 118.19160224, 24.69088815 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "洪塘水质净化厂",
+        "Group": "厦门",
+        "Lite": "洪塘厂",
+        "Id": "350215",
+        "ProcQualityA": 0,
+        "ProcQualityB": 5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "posi": "tr",
+        "FacType": 2,
+        "Builded": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 118.21428576, 24.66081807 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "下潭尾水质净化厂",
+        "Group": "厦门",
+        "Lite": "下潭尾厂",
+        "Id": "350214",
+        "ProcQualityA": 0,
+        "ProcQualityB": 6,
+        "offsetX": 0,
+        "offsetY": 0,
+        "posi": "tr",
+        "FacType": 4,
+        "Builded": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 118.26206285, 24.64413879 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "内田水质净化厂",
+        "Lite": "内田厂",
+        "Group": "厦门",
+        "Id": "350216",
+        "ProcQualityA": 0,
+        "ProcQualityB": 6,
+        "offsetX": 0,
+        "offsetY": 0,
+        "posi": "mr",
+        "FacType": 3,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 118.23973717, 24.63279079 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "翔安水质净化厂",
+        "Group": "厦门",
+        "Lite": "翔安厂",
+        "ProcQualityA": 5,
+        "ProcQualityB": 5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "Id": "350207",
+        "posi": "bc",
+        "FacType": 1,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 118.32554228, 24.54279325 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "大嶝水质净化厂",
+        "Group": "厦门",
+        "Lite": "大嶝厂",
+        "Id": "350218",
+        "ProcQualityA": 0,
+        "ProcQualityB": 2.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "posi": "mr",
+        "FacType": 4,
+        "Builded": 0
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 118.23472412, 24.55255161 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "澳头水质净化厂",
+        "Group": "厦门",
+        "Lite": "澳头厂",
+        "ProcQualityA": 1,
+        "ProcQualityB": 3,
+        "offsetX": 0,
+        "offsetY": 0,
+        "Id": "350209",
+        "posi": "bc",
+        "FacType": 1,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 118.2738090, 24.7284243 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "新圩水质净化厂",
+        "Group": "厦门",
+        "Lite": "新圩厂",
+        "ProcQualityA": 0.5,
+        "ProcQualityB": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "Id": "350208",
+        "posi": "tc",
+        "FacType": 1,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 118.671022605, 24.865822239 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "泉州东海污水厂",
+        "Group": "泉州",
+        "Lite": "东海厂",
+        "ProcQualityA": 2.5,
+        "ProcQualityB": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "Id": "350502",
+        "posi": "tc",
+        "FacType": 1,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 118.659006308, 24.930023594 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "泉州城东污水厂",
+        "Group": "泉州",
+        "Lite": "城东厂",
+        "ProcQualityA": 4.5,
+        "ProcQualityB": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "Id": "350501",
+        "posi": "tc",
+        "FacType": 1,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 118.304353904, 27.024292392 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "建瓯污水处理厂",
+        "Group": "南平",
+        "Lite": "建瓯厂",
+        "ProcQualityA": 2.5,
+        "ProcQualityB": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "Id": "350704",
+        "posi": "tc",
+        "FacType": 1,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 118.031927298, 27.765869541 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "马厂洲水质净化厂",
+        "Lite": "马厂洲厂",
+        "Group": "南平",
+        "ProcQualityA": 3,
+        "ProcQualityB": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "Id": "350701",
+        "posi": "tc",
+        "FacType": 1,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 118.026262473, 27.734970493 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "江源水质净化厂",
+        "Lite": "江源厂",
+        "Group": "南平",
+        "ProcQualityA": 1,
+        "ProcQualityB": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "Id": "350702",
+        "posi": "tc",
+        "FacType": 1,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 113.413734288105, 33.7203377799312 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "平顶山第一污水处理厂",
+        "Group": "平顶山",
+        "Lite": "平顶山一厂",
+        "ProcQualityA": 15,
+        "ProcQualityB": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "Id": "410401",
+        "posi": "tc",
+        "FacType": 1,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 113.371376909216, 33.68848225520976 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "平顶山第二污水处理厂",
+        "Group": "平顶山",
+        "Lite": "平顶山二厂",
+        "ProcQualityA": 5,
+        "ProcQualityB": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "Id": "410402",
+        "posi": "tc",
+        "FacType": 1,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 113.21280368785, 33.7728309924128 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "平顶山第三污水处理厂",
+        "Group": "平顶山",
+        "Lite": "平顶山三厂",
+        "ProcQualityA": 3,
+        "ProcQualityB": 3,
+        "offsetX": 0,
+        "offsetY": 0,
+        "Id": "410403",
+        "posi": "tc",
+        "FacType": 1,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 113.894973944, 35.340127391 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "骆驼湾污水处理厂",
+        "Group": "新乡",
+        "Lite": "骆驼湾厂",
+        "ProcQualityA": 15,
+        "ProcQualityB": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "Id": "410701",
+        "posi": "tc",
+        "FacType": 1,
+        "Builded": 1
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [ 118.900018882, 39.436375541 ],
+        "type": "Point"
+      },
+      "properties": {
+        "NAME": "乐亭污水处理厂",
+        "Group": "唐山",
+        "Lite": "乐亭厂",
+        "ProcQualityA": 4,
+        "ProcQualityB": 0,
+        "offsetX": 0,
+        "offsetY": 0,
+        "Id": "130201",
+        "posi": "tc",
+        "FacType": 1,
+        "Builded": 1
+      },
+      "type": "Feature"
+    }
+  ]
+}

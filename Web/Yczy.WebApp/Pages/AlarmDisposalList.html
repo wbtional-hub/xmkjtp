@@ -1,0 +1,145 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>报警处理管理</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Common/Form.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+    <style type="text/css">
+        .ui-green {
+            display: inline-block;
+            width: 24px;
+            height: 20px;
+            line-height: 20px;
+            background-color: green;
+            color: white;
+        }
+    </style>
+</head>
+<body id="wrapper" style="background-color: #f0f2f5;">
+    <div class="ui-page-loading"></div>
+    <div data-options="region:'north',split:false,border:false" style="height: 208px;padding: 10px;background-color: transparent;">
+        <div id="northBox" style="background-color: white; padding:0 10px;">
+            <form id="mainForm" class="ui-form">
+                <div class="row row-start">
+                    <div class="col3">
+                        <div class="field">
+                            <label class="label">场站</label>
+                        </div>
+                        <div class="control">
+                            <input id="StationId" name="StationId" type="text" style="width:100%;" />
+                        </div>
+                    </div>
+                    <div class="col3">
+                        <div class="field">
+                            <label class="label">报警等级</label>
+                        </div>
+                        <div class="control">
+                            <input id="AlarmLevel" type="text" style="width:100%;" />
+                        </div>
+                    </div>
+                    <div class="col3">
+                        <div class="field">
+                            <label class="label">报警类型</label>
+                        </div>
+                        <div class="control">
+                            <input id="AlarmType" name="AlarmType" type="text" style="width:100%;" />
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col3">
+                        <div class="field">
+                            <label class="label">处理状态</label>
+                        </div>
+                        <div class="control">
+                            <input id="CurrentStatus" name="CurrentStatus" type="text" style="width:100%;" />
+                        </div>
+                    </div>
+                    <div class="col3">
+                        <div class="field">
+                            <label class="label">报警原因</label>
+                        </div>
+                        <div class="control">
+                            <input id="AlarmReason" name="AlarmReason" type="text" style="width:100%;" />
+                        </div>
+                    </div>
+                    <div class="col3">
+                        <div class="field">
+                            <label class="label">处理措施</label>
+                        </div>
+                        <div class="control">
+                            <input id="Measures" name="Measures" type="text" style="width:100%;" />
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col3">
+                        <div class="field">
+                            <label class="label">开始时间</label>
+                        </div>
+                        <div class="control">
+                            <input id="StartTime" name="StartTime" type="text" style="width:100%;" />
+                        </div>
+                    </div>
+                    <div class="col3">
+                        <div class="field">
+                            <label class="label">结束时间</label>
+                        </div>
+                        <div class="control">
+                            <input id="EndTime" name="EndTime" type="text" style="width:100%;" />
+                        </div>
+                    </div>
+
+                    <div class="col3 search-button">
+                        <div class="ui-space">
+                            <div class="ui-space-item">
+                                <a href="javascript:void(0);" id="btnReset" class="btn" data-options="">重 置</a>
+                            </div>
+                            <div class="ui-space-item">
+                                <a href="javascript:void(0);" id="btnQuery" class="btn btn-primary" data-options="">查 询</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+    <div data-options="region:'center',split:false,border:false" style="padding:0 10px 10px; background-color:transparent;">
+        <table id="dg"></table>
+    </div>
+    <div id="toolbar" class="ui-toolbar">
+        <div class="ui-toolbar-title">报警处理列表</div>
+        <div class="ui-toolbar-options">
+            <div class="ui-space">
+                <div class="ui-space-item">
+                    <a id="btnView" href="javascript:void(0);" class="btn btn-primary">查看</a>
+                </div>
+                <div class="ui-space-item">
+                    <a id="btnArrival" href="javascript:void(0);" class="btn">开始处理</a>
+                </div>
+                <div class="ui-space-item">
+                    <a id="btnComplete" href="javascript:void(0);" class="btn">完成处理</a>
+                </div>
+                <div class="ui-space-item">
+                    <a id="btnExport" href="javascript:void(0);" class="btn">导出</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="ui-hide">
+        <iframe id="downloader"></iframe>
+    </div>
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/moment.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/AlarmDisposalList.js"></script>
+</body>
+</html>

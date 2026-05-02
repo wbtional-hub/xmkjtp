@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>地图展示</title>
+		<link rel="stylesheet" href="map/css/map.css">
+		<style type="text/css">
+			body,html{
+				width: 100%;
+				height: 100%;
+			    padding: 0;
+				margin: 0;
+			}
+			#map{
+				width:100%;
+				height:100%;
+			}
+			.optMapType {
+				display: block;
+				position: absolute;
+				right: 10px;
+				top: 30px;
+			}
+
+			.topMap {
+				top: 22px;
+			}
+
+			.optMapType .mapType {
+				width: 50px;
+				height: 50px;
+				display: block;
+				border-radius: 5px;
+				box-shadow: 0px 0px 10px #ccc;
+				border: 1px solid #fff;
+			}
+
+			.optMapType #btnSatellite {
+				float: left;
+				background: #fff url(map/css/images/satellite.jpg) no-repeat center top;
+			}
+
+			.optMapType .mapType span {
+				margin-top: 32px;
+				font-size: 13px;
+				float: left;
+				text-align: center;
+				width: 100%;
+			}
+
+			.optMapType #btnNormal {
+				float: right;
+				background: #fff url(map/css/images/normal.jpg) no-repeat center top;
+			}
+			.ol-zoom{
+			position: absolute;
+				bottom: 0px;
+				left: 10px;
+			}
+		</style>
+	</head>
+	<body>
+		<div id="map"></div>
+		<div class="optMapType topMap">
+               <div id="btnSatellite" class="mapType"><span>卫星</span></div>
+               <div id="btnNormal" class="mapType" style="display: none;"><span>地图</span></div>
+        </div>
+		<!-- 微信 JS-SDK 如果不需要兼容小程序，则无需引用此 JS 文件。 -->  
+		<!--<script type="text/javascript" src="https://res.wx.qq.com/open/js/jweixin-1.4.0.js"></script>   -->
+		<!-- uni 的 SDK，必须引用。用1.8.2版本编译， 网页里面使用uni.navigateTo可以正常跳转路由
+用1.8.8版本编译，网页里面使用uni.navigateTo，就报错Uncaught ReferenceError: UniPlusBridge is not defined -->  
+		<script src="https://js.cdn.aliyun.dcloud.net.cn/dev/uni-app/uni.webview.1.5.1.js"></script>
+		<script src="https://cdn.jsdelivr.net/gh/openlayers/openlayers.github.io@master/en/v6.4.3/build/ol.js"></script>
+		<script type="text/javascript" src="map/map.js"></script>
+		<script type="text/javascript">
+			function getQueryString(name) {
+			var reg = new RegExp("(^|&)" + name + "=([^&]*)(&|$)", "i");
+			var r = window.location.search.substr(1).match(reg);
+			if (r != null) {
+				return unescape(r[2]);
+			}
+			return null;
+			}
+			var point=getQueryString("pointwkt");
+			//var point='POINT (125.11103046121957 46.576710722135758)';
+			document.addEventListener('UniAppJSBridgeReady', function() {  
+
+				mapOperation.init(function(){
+				  mapOperation.getClickCoords();
+				  mapOperation.addMarker(point,'','');
+				});
+				uni.postMessage({  
+					data: {  
+						action: "111"  
+					}  
+				});  
+	 
+			});
+			document.addEventListener('UniAppJSBridgeReady', function() {  
+				uni.getEnv(function(res) {  
+					if (res.plus) {  
+						//alert('当前环境为【5+App】');  
+					} else if (res.miniprogram) {  
+						//alert('当前环境为【微信小程序】');  
+					}  
+				});  
+			});
+		</script>
+	</body>
+</html>

@@ -1,0 +1,52 @@
+﻿.center-panel .panel-body {
+    background: #000000 url(Images/bg.png) no-repeat center;
+}
+.ui-west {
+    position: relative;
+    padding-top: 30px;
+    height:100%;
+}
+.ui-west-top {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 30px;
+}
+
+.ui-west-main {
+    overflow-x:hidden;
+    overflow-y:auto;
+    height:100%;
+}
+
+.ui-station-content {
+    width:490px;
+    height:auto;
+    padding-left:10px;
+}
+
+.ui-station-row {
+    margin: 5px 0;
+    overflow: hidden;
+    clear: both;
+}
+
+.ui-station-column {
+    float: left;
+    width: 160px;
+    height: auto;
+}
+
+.ui-station-header {
+    display: block;
+    font-weight: bold;
+    color: #1890ff;
+}
+
+.ui-station-link:link, .ui-station-link:visited {
+    display: block;
+    height: 22px;
+    line-height: 22px;
+    color: #606266;
+}

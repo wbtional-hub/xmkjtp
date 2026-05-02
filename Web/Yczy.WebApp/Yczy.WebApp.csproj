@@ -1,0 +1,1579 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\TypeScript\Microsoft.TypeScript.Default.props" Condition="Exists('$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\TypeScript\Microsoft.TypeScript.Default.props')" />
+  <Import Project="..\..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{C3BEAFE4-9971-42BB-87A8-3B156CAC7B12}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Yczy.WebApp</RootNamespace>
+    <AssemblyName>Yczy.WebApp</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <MvcBuildViews>false</MvcBuildViews>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <TypeScriptToolsVersion>3.8</TypeScriptToolsVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Abp, Version=5.9.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Abp.5.9.0\lib\netstandard2.0\Abp.dll</HintPath>
+    </Reference>
+    <Reference Include="Abp.AutoMapper, Version=5.9.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Abp.AutoMapper.5.9.0\lib\netstandard2.0\Abp.AutoMapper.dll</HintPath>
+    </Reference>
+    <Reference Include="Abp.Castle.Log4Net, Version=5.9.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Abp.Castle.Log4Net.5.9.0\lib\netstandard2.0\Abp.Castle.Log4Net.dll</HintPath>
+    </Reference>
+    <Reference Include="Abp.Web, Version=5.9.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Abp.Web.5.9.0\lib\net461\Abp.Web.dll</HintPath>
+    </Reference>
+    <Reference Include="Abp.Web.Api, Version=5.9.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Abp.Web.Api.5.9.0\lib\net461\Abp.Web.Api.dll</HintPath>
+    </Reference>
+    <Reference Include="Abp.Web.Common, Version=5.9.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Abp.Web.Common.5.9.0\lib\netstandard2.0\Abp.Web.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="Abp.Web.Mvc, Version=5.9.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Abp.Web.Mvc.5.9.0\lib\net461\Abp.Web.Mvc.dll</HintPath>
+    </Reference>
+    <Reference Include="AutoMapper, Version=9.0.0.0, Culture=neutral, PublicKeyToken=be96cd2c38ef1005, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\AutoMapper.9.0.0\lib\net461\AutoMapper.dll</HintPath>
+    </Reference>
+    <Reference Include="AutoMapper.Collection, Version=6.0.0.0, Culture=neutral, PublicKeyToken=e57c3f0a3d6646db, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\AutoMapper.Collection.6.0.0\lib\net461\AutoMapper.Collection.dll</HintPath>
+    </Reference>
+    <Reference Include="Castle.Core, Version=4.0.0.0, Culture=neutral, PublicKeyToken=407dd0808d44fbdc, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Castle.Core.4.4.1\lib\net45\Castle.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Castle.Core.AsyncInterceptor, Version=2.0.21.0, Culture=neutral, PublicKeyToken=e33b67d3bb5581e4, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Castle.Core.AsyncInterceptor.2.0.21-alpha\lib\net45\Castle.Core.AsyncInterceptor.dll</HintPath>
+    </Reference>
+    <Reference Include="Castle.Facilities.AspNet.SystemWeb, Version=5.0.0.0, Culture=neutral, PublicKeyToken=407dd0808d44fbdc, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Castle.Facilities.AspNet.SystemWeb.5.0.1\lib\net45\Castle.Facilities.AspNet.SystemWeb.dll</HintPath>
+    </Reference>
+    <Reference Include="Castle.Facilities.Logging, Version=5.0.0.0, Culture=neutral, PublicKeyToken=407dd0808d44fbdc, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Castle.LoggingFacility.5.0.1\lib\net45\Castle.Facilities.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="Castle.Windsor, Version=5.0.0.0, Culture=neutral, PublicKeyToken=407dd0808d44fbdc, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Castle.Windsor.5.0.1\lib\net45\Castle.Windsor.dll</HintPath>
+    </Reference>
+    <Reference Include="FreeIM, Version=1.0.5.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\FreeIM.1.0.5\lib\net45\FreeIM.dll</HintPath>
+    </Reference>
+    <Reference Include="FreeRedis, Version=1.1.9.0, Culture=neutral, PublicKeyToken=9aa6a3079358d437, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\FreeRedis.1.1.9\lib\net451\FreeRedis.dll</HintPath>
+    </Reference>
+    <Reference Include="FreeSql, Version=1.6.0.0, Culture=neutral, PublicKeyToken=a33928e5d4a4b39c, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\FreeSql.1.6.0\lib\net45\FreeSql.dll</HintPath>
+    </Reference>
+    <Reference Include="FreeSql.DbContext, Version=1.6.0.0, Culture=neutral, PublicKeyToken=d6971b25f8f033dc, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\FreeSql.DbContext.1.6.0\lib\net45\FreeSql.DbContext.dll</HintPath>
+    </Reference>
+    <Reference Include="FreeSql.Provider.SqlServer, Version=1.6.0.0, Culture=neutral, PublicKeyToken=d313b98af285bd88, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\FreeSql.Provider.SqlServer.1.6.0\lib\net451\FreeSql.Provider.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="FreeSql.Repository, Version=1.6.0.0, Culture=neutral, PublicKeyToken=e2c05379863de526, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\FreeSql.Repository.1.6.0\lib\net45\FreeSql.Repository.dll</HintPath>
+    </Reference>
+    <Reference Include="JetBrains.Annotations, Version=2020.1.0.0, Culture=neutral, PublicKeyToken=1010a0d8d6380325, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\JetBrains.Annotations.2020.1.0\lib\net20\JetBrains.Annotations.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net, Version=2.0.8.0, Culture=neutral, PublicKeyToken=669e0ddf0bb1aa2a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\log4net.2.0.8\lib\net45-full\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.Extensions.Caching.Abstractions, Version=3.1.4.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.Extensions.Caching.Abstractions.3.1.4\lib\netstandard2.0\Microsoft.Extensions.Caching.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Caching.Memory, Version=3.1.4.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.Extensions.Caching.Memory.3.1.4\lib\netstandard2.0\Microsoft.Extensions.Caching.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.DependencyInjection.Abstractions, Version=5.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.Extensions.DependencyInjection.Abstractions.5.0.0\lib\net461\Microsoft.Extensions.DependencyInjection.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Logging.Abstractions, Version=5.0.0.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.Extensions.Logging.Abstractions.5.0.0\lib\net461\Microsoft.Extensions.Logging.Abstractions.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Options, Version=3.1.4.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.Extensions.Options.3.1.4\lib\netstandard2.0\Microsoft.Extensions.Options.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Extensions.Primitives, Version=3.1.4.0, Culture=neutral, PublicKeyToken=adb9793829ddae60, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.Extensions.Primitives.3.1.4\lib\netstandard2.0\Microsoft.Extensions.Primitives.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.SqlServer.Types, Version=14.0.0.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.SqlServer.Types.14.0.1016.290\lib\net40\Microsoft.SqlServer.Types.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Newtonsoft.Json.13.0.1\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Nito.AsyncEx.Context, Version=5.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Nito.AsyncEx.Context.5.0.0\lib\netstandard2.0\Nito.AsyncEx.Context.dll</HintPath>
+    </Reference>
+    <Reference Include="Nito.AsyncEx.Coordination, Version=5.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Nito.AsyncEx.Coordination.5.0.0\lib\netstandard2.0\Nito.AsyncEx.Coordination.dll</HintPath>
+    </Reference>
+    <Reference Include="Nito.AsyncEx.Tasks, Version=5.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Nito.AsyncEx.Tasks.5.0.0\lib\netstandard2.0\Nito.AsyncEx.Tasks.dll</HintPath>
+    </Reference>
+    <Reference Include="Nito.Collections.Deque, Version=1.0.4.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Nito.Collections.Deque.1.0.4\lib\netstandard2.0\Nito.Collections.Deque.dll</HintPath>
+    </Reference>
+    <Reference Include="Nito.Disposables, Version=2.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Nito.Disposables.2.0.0\lib\netstandard2.0\Nito.Disposables.dll</HintPath>
+    </Reference>
+    <Reference Include="NUglify, Version=1.5.14.0, Culture=neutral, PublicKeyToken=15bc7810aec21b5e, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\NUglify.1.5.14\lib\net40\NUglify.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Buffers, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Buffers.4.5.1\lib\net461\System.Buffers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Collections.Immutable, Version=1.2.5.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Collections.Immutable.1.7.1\lib\net461\System.Collections.Immutable.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ComponentModel.Annotations, Version=4.2.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.ComponentModel.Annotations.4.7.0\lib\net461\System.ComponentModel.Annotations.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Configuration.ConfigurationManager, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Configuration.ConfigurationManager.4.7.0\lib\net461\System.Configuration.ConfigurationManager.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.Common, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Data.Common.4.3.0\lib\net451\System.Data.Common.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Data.OracleClient" />
+    <Reference Include="System.Data.SqlClient, Version=4.6.1.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Data.SqlClient.4.8.1\lib\net461\System.Data.SqlClient.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Linq.Dynamic.Core, Version=1.1.1.0, Culture=neutral, PublicKeyToken=0f07ec44de6ac832, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Linq.Dynamic.Core.1.1.1\lib\net46\System.Linq.Dynamic.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Memory, Version=4.0.1.2, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Memory.4.5.5\lib\net461\System.Memory.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=4.0.6.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Runtime.CompilerServices.Unsafe.4.7.1\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Remoting" />
+    <Reference Include="System.Runtime.Serialization.Formatters, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Runtime.Serialization.Formatters.4.3.0\lib\net46\System.Runtime.Serialization.Formatters.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization.Primitives, Version=4.1.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Runtime.Serialization.Primitives.4.3.0\lib\net46\System.Runtime.Serialization.Primitives.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security" />
+    <Reference Include="System.Security.AccessControl, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Security.AccessControl.4.7.0\lib\net461\System.Security.AccessControl.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Claims, Version=4.0.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Security.Claims.4.3.0\lib\net46\System.Security.Claims.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Security.Permissions, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Security.Permissions.4.7.0\lib\net461\System.Security.Permissions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Security.Principal.Windows, Version=4.1.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Security.Principal.Windows.4.7.0\lib\net461\System.Security.Principal.Windows.dll</HintPath>
+    </Reference>
+    <Reference Include="System.ServiceProcess" />
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.ValueTuple.4.5.0\lib\net461\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Abstractions" />
+    <Reference Include="System.Web.Routing" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="Microsoft.Web.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\..\packages\Microsoft.Web.Infrastructure.1.0.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http">
+    </Reference>
+    <Reference Include="System.Net.Http.Formatting, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.AspNet.WebApi.Client.5.2.7\lib\net45\System.Net.Http.Formatting.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http.WebRequest">
+    </Reference>
+    <Reference Include="System.Web.Helpers, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.Helpers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Http, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.AspNet.WebApi.Core.5.2.7\lib\net45\System.Web.Http.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Http.WebHost, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Microsoft.AspNet.WebApi.WebHost.5.2.7\lib\net45\System.Web.Http.WebHost.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Mvc, Version=5.2.7.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\..\packages\Microsoft.AspNet.Mvc.5.2.7\lib\net45\System.Web.Mvc.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Optimization">
+      <HintPath>..\..\packages\Microsoft.AspNet.Web.Optimization.1.1.3\lib\net40\System.Web.Optimization.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\..\packages\Microsoft.AspNet.Razor.3.2.7\lib\net45\System.Web.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Deployment, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.Deployment.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\..\packages\Microsoft.AspNet.WebPages.3.2.7\lib\net45\System.Web.WebPages.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.XmlDocument, Version=4.0.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Xml.XmlDocument.4.3.0\lib\net46\System.Xml.XmlDocument.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Xml.XPath, Version=4.0.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Xml.XPath.4.3.0\lib\net46\System.Xml.XPath.dll</HintPath>
+      <Private>True</Private>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System.Xml.XPath.XmlDocument, Version=4.0.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\System.Xml.XPath.XmlDocument.4.3.0\lib\net46\System.Xml.XPath.XmlDocument.dll</HintPath>
+    </Reference>
+    <Reference Include="TimeZoneConverter, Version=3.2.0.0, Culture=neutral, PublicKeyToken=e20ab7d0d9479841, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\TimeZoneConverter.3.2.0\lib\net461\TimeZoneConverter.dll</HintPath>
+    </Reference>
+    <Reference Include="Vibrant.InfluxDB.Client, Version=4.0.4.0, Culture=neutral, PublicKeyToken=8467aa639b032f6d, processorArchitecture=MSIL">
+      <HintPath>..\..\packages\Vibrant.InfluxDB.Client.4.0.4\lib\net45\Vibrant.InfluxDB.Client.dll</HintPath>
+    </Reference>
+    <Reference Include="WebGrease">
+      <Private>True</Private>
+      <HintPath>..\..\packages\WebGrease.1.6.0\lib\WebGrease.dll</HintPath>
+    </Reference>
+    <Reference Include="Antlr3.Runtime">
+      <Private>True</Private>
+      <HintPath>..\..\packages\Antlr.3.5.0.2\lib\Antlr3.Runtime.dll</HintPath>
+    </Reference>
+    <Reference Include="WindowsBase" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="App_Start\BundleConfig.cs" />
+    <Compile Include="App_Start\FilterConfig.cs" />
+    <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="App_Start\UrlManager.cs" />
+    <Compile Include="App_Start\YczyWebAppModule.cs" />
+    <Compile Include="Areas\HelpPage\ApiDescriptionExtensions.cs" />
+    <Compile Include="Areas\HelpPage\App_Start\HelpPageConfig.cs" />
+    <Compile Include="Areas\HelpPage\Controllers\HelpController.cs" />
+    <Compile Include="Areas\HelpPage\HelpPageAreaRegistration.cs" />
+    <Compile Include="Areas\HelpPage\HelpPageConfigurationExtensions.cs" />
+    <Compile Include="Areas\HelpPage\ModelDescriptions\CollectionModelDescription.cs" />
+    <Compile Include="Areas\HelpPage\ModelDescriptions\ComplexTypeModelDescription.cs" />
+    <Compile Include="Areas\HelpPage\ModelDescriptions\DictionaryModelDescription.cs" />
+    <Compile Include="Areas\HelpPage\ModelDescriptions\EnumTypeModelDescription.cs" />
+    <Compile Include="Areas\HelpPage\ModelDescriptions\EnumValueDescription.cs" />
+    <Compile Include="Areas\HelpPage\ModelDescriptions\IModelDocumentationProvider.cs" />
+    <Compile Include="Areas\HelpPage\ModelDescriptions\KeyValuePairModelDescription.cs" />
+    <Compile Include="Areas\HelpPage\ModelDescriptions\ModelDescription.cs" />
+    <Compile Include="Areas\HelpPage\ModelDescriptions\ModelDescriptionGenerator.cs" />
+    <Compile Include="Areas\HelpPage\ModelDescriptions\ModelNameAttribute.cs" />
+    <Compile Include="Areas\HelpPage\ModelDescriptions\ModelNameHelper.cs" />
+    <Compile Include="Areas\HelpPage\ModelDescriptions\ParameterAnnotation.cs" />
+    <Compile Include="Areas\HelpPage\ModelDescriptions\ParameterDescription.cs" />
+    <Compile Include="Areas\HelpPage\ModelDescriptions\SimpleTypeModelDescription.cs" />
+    <Compile Include="Areas\HelpPage\Models\HelpPageApiModel.cs" />
+    <Compile Include="Areas\HelpPage\SampleGeneration\HelpPageSampleGenerator.cs" />
+    <Compile Include="Areas\HelpPage\SampleGeneration\HelpPageSampleKey.cs" />
+    <Compile Include="Areas\HelpPage\SampleGeneration\ImageSample.cs" />
+    <Compile Include="Areas\HelpPage\SampleGeneration\InvalidSample.cs" />
+    <Compile Include="Areas\HelpPage\SampleGeneration\ObjectGenerator.cs" />
+    <Compile Include="Areas\HelpPage\SampleGeneration\SampleDirection.cs" />
+    <Compile Include="Areas\HelpPage\SampleGeneration\TextSample.cs" />
+    <Compile Include="Areas\HelpPage\XmlDocumentationProvider.cs" />
+    <Compile Include="Controllers\HomeController.cs" />
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="SqlServerTypes\Loader.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="404.html" />
+    <Content Include="Abp\Framework\scripts\abp.js" />
+    <Content Include="Abp\Framework\scripts\abp.min.js" />
+    <Content Include="Abp\Framework\scripts\libs\abp.blockUI.js" />
+    <Content Include="Abp\Framework\scripts\libs\abp.blockUI.min.js" />
+    <Content Include="Abp\Framework\scripts\libs\abp.jquery.js" />
+    <Content Include="Abp\Framework\scripts\libs\abp.jquery.min.js" />
+    <Content Include="Abp\Framework\scripts\libs\abp.jtable.js" />
+    <Content Include="Abp\Framework\scripts\libs\abp.jtable.min.js" />
+    <Content Include="Abp\Framework\scripts\libs\abp.moment.js" />
+    <Content Include="Abp\Framework\scripts\libs\abp.moment.min.js" />
+    <Content Include="Abp\Framework\scripts\libs\abp.signalr-client.js" />
+    <Content Include="Abp\Framework\scripts\libs\abp.signalr-client.min.js" />
+    <Content Include="Abp\Framework\scripts\libs\abp.signalr.js" />
+    <Content Include="Abp\Framework\scripts\libs\abp.signalr.min.js" />
+    <Content Include="Abp\Framework\scripts\libs\abp.spin.js" />
+    <Content Include="Abp\Framework\scripts\libs\abp.spin.min.js" />
+    <Content Include="Abp\Framework\scripts\libs\abp.sweet-alert.js" />
+    <Content Include="Abp\Framework\scripts\libs\abp.sweet-alert.min.js" />
+    <Content Include="Abp\Framework\scripts\libs\abp.toastr.js" />
+    <Content Include="Abp\Framework\scripts\libs\abp.toastr.min.js" />
+    <Content Include="Abp\Framework\scripts\libs\angularjs\abp.ng.js" />
+    <Content Include="Abp\Framework\scripts\libs\angularjs\abp.ng.min.js" />
+    <Content Include="Abp\Framework\scripts\libs\requirejs\plugins\service.js" />
+    <Content Include="Abp\Framework\scripts\libs\requirejs\plugins\service.min.js" />
+    <Content Include="Abp\Framework\scripts\utils\ie10fix.js" />
+    <Content Include="Abp\Framework\scripts\utils\ie10fix.min.js" />
+    <Content Include="Abp\Framework\styles\abp.css" />
+    <Content Include="Abp\Framework\styles\abp.min.css" />
+    <Content Include="Abp\Framework\styles\abp.mixings.css" />
+    <Content Include="Abp\Framework\styles\abp.mixings.min.css" />
+    <Content Include="Abp\Framework\styles\utils\ie10fix.css" />
+    <Content Include="AMap\AMap.html" />
+    <Content Include="AMap\AMapBase.js" />
+    <Content Include="AMap\icon\coord4.png" />
+    <Content Include="AMap\icon\coords.svg" />
+    <Content Include="AMap\icon\coords0.png" />
+    <Content Include="AMap\icon\coords0.svg" />
+    <Content Include="AMap\icon\coords1.png" />
+    <Content Include="AMap\icon\coords1.svg" />
+    <Content Include="AMap\icon\coords2.png" />
+    <Content Include="AMap\icon\coords2.svg" />
+    <Content Include="AMap\icon\coords3.png" />
+    <Content Include="AMap\icon\coords3.svg" />
+    <Content Include="AMap\icon\coords4.png" />
+    <Content Include="AMap\icon\coords4.svg" />
+    <Content Include="AMap\icon\coords5.png" />
+    <Content Include="AMap\icon\coords5.svg" />
+    <Content Include="AMap\icon\coords6.png" />
+    <Content Include="AMap\icon\coords6.svg" />
+    <Content Include="AMap\icon\coords7.png" />
+    <Content Include="AMap\icon\coords7.svg" />
+    <Content Include="AMap\icon\icon.png" />
+    <Content Include="AMap\icon\icon0.png" />
+    <Content Include="AMap\icon\icon1.png" />
+    <Content Include="AMap\icon\icon2.png" />
+    <Content Include="AMap\icon\icon3.png" />
+    <Content Include="AMap\icon\icon4.png" />
+    <Content Include="AMap\icon\icon5.png" />
+    <Content Include="AMap\icon\icon6.png" />
+    <Content Include="AMap\icon\icon7.png" />
+    <Content Include="AMap\icon\iconsel.png" />
+    <Content Include="AMap\icon\iconsel0.png" />
+    <Content Include="AMap\icon\iconsel1.png" />
+    <Content Include="AMap\icon\iconsel2.png" />
+    <Content Include="AMap\icon\iconsel3.png" />
+    <Content Include="AMap\icon\iconsel4.png" />
+    <Content Include="AMap\icon\iconsel5.png" />
+    <Content Include="AMap\icon\iconsel6.png" />
+    <Content Include="AMap\icon\iconsel7.png" />
+    <Content Include="AMap\mapCfg.js" />
+    <Content Include="AMap\mapEdit.html" />
+    <Content Include="AMap\mapEdit.js" />
+    <Content Include="App_Data\BdsSmsVerifier.txt" />
+    <Content Include="App_Data\Menu.xml" />
+    <None Include="App_Data\ReportConfig\101101.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+    <Content Include="App_Data\SmsVerifier.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="App_Data\WriteDataConfig.txt">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="App_Data\数据库更新.sql" />
+    <Content Include="App_Data\状态值和中文名称映射关系.txt" />
+    <Content Include="App_Data\设计图片\厦门市政水务调度系统.png" />
+    <Content Include="App_Data\账号信息.txt" />
+    <Content Include="App_Data\首页统计.sql" />
+    <Content Include="Areas\HelpPage\HelpPage.css" />
+    <Content Include="favicon.ico" />
+    <Content Include="Global.asax" />
+    <Content Include="Areas\HelpPage\Views\Web.config" />
+    <Content Include="Areas\HelpPage\Views\Shared\_Layout.cshtml" />
+    <Content Include="Areas\HelpPage\Views\Help\ResourceModel.cshtml" />
+    <Content Include="Areas\HelpPage\Views\Help\Index.cshtml" />
+    <Content Include="Areas\HelpPage\Views\Help\DisplayTemplates\TextSample.cshtml" />
+    <Content Include="Areas\HelpPage\Views\Help\DisplayTemplates\SimpleTypeModelDescription.cshtml" />
+    <Content Include="Areas\HelpPage\Views\Help\DisplayTemplates\Samples.cshtml" />
+    <Content Include="Areas\HelpPage\Views\Help\DisplayTemplates\Parameters.cshtml" />
+    <Content Include="Areas\HelpPage\Views\Help\DisplayTemplates\ModelDescriptionLink.cshtml" />
+    <Content Include="Areas\HelpPage\Views\Help\DisplayTemplates\KeyValuePairModelDescription.cshtml" />
+    <Content Include="Areas\HelpPage\Views\Help\DisplayTemplates\InvalidSample.cshtml" />
+    <Content Include="Areas\HelpPage\Views\Help\DisplayTemplates\ImageSample.cshtml" />
+    <Content Include="Areas\HelpPage\Views\Help\DisplayTemplates\HelpPageApiModel.cshtml" />
+    <Content Include="Areas\HelpPage\Views\Help\DisplayTemplates\EnumTypeModelDescription.cshtml" />
+    <Content Include="Areas\HelpPage\Views\Help\DisplayTemplates\DictionaryModelDescription.cshtml" />
+    <Content Include="Areas\HelpPage\Views\Help\DisplayTemplates\ComplexTypeModelDescription.cshtml" />
+    <Content Include="Areas\HelpPage\Views\Help\DisplayTemplates\CollectionModelDescription.cshtml" />
+    <Content Include="Areas\HelpPage\Views\Help\DisplayTemplates\ApiGroup.cshtml" />
+    <Content Include="Areas\HelpPage\Views\Help\Api.cshtml" />
+    <Content Include="LargeScreen\assets\1.04cb3b30.png" />
+    <Content Include="LargeScreen\assets\2.7e318ce2.png" />
+    <Content Include="LargeScreen\assets\3.5deff8e6.png" />
+    <Content Include="LargeScreen\assets\4.cacffad8.png" />
+    <Content Include="LargeScreen\assets\5.7f658501.png" />
+    <Content Include="LargeScreen\assets\arrow-text.0d827665.png" />
+    <Content Include="LargeScreen\assets\arrow.cb782fb5.svg" />
+    <Content Include="LargeScreen\assets\arrow.cc658b6e.svg" />
+    <Content Include="LargeScreen\assets\checkbox.dce91e09.svg" />
+    <Content Include="LargeScreen\assets\circle.b7d19e4a.png" />
+    <Content Include="LargeScreen\assets\circle2.2fe6db90.svg" />
+    <Content Include="LargeScreen\assets\circle21.97f5f995.svg" />
+    <Content Include="LargeScreen\assets\close2.9d50da96.svg" />
+    <Content Include="LargeScreen\assets\conner-0.a847867a.png" />
+    <Content Include="LargeScreen\assets\conner-1.978e260b.png" />
+    <Content Include="LargeScreen\assets\conner-2.be01bc08.png" />
+    <Content Include="LargeScreen\assets\conner-3.b30934a7.png" />
+    <Content Include="LargeScreen\assets\index.5b181046.css" />
+    <Content Include="LargeScreen\assets\index.d124c67d.js" />
+    <Content Include="LargeScreen\assets\line.e9a7ee80.svg" />
+    <Content Include="LargeScreen\assets\logo.0882a8a7.png" />
+    <Content Include="LargeScreen\assets\menu.acfd2330.svg" />
+    <Content Include="LargeScreen\assets\styleMap.46dd7030.css" />
+    <Content Include="LargeScreen\assets\title.f64bb558.png" />
+    <Content Include="LargeScreen\assets\vue.5532db34.svg" />
+    <Content Include="LargeScreen\assets\window-bg.1fbcc8f4.png" />
+    <Content Include="LargeScreen\image\weather\black\0%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\0%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\1%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\1%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\10%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\10%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\11%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\11%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\12%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\12%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\13%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\13%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\14%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\14%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\15%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\15%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\16%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\16%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\17%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\17%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\18%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\18%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\19%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\19%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\2%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\2%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\20%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\20%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\21%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\21%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\22%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\22%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\23%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\23%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\24%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\24%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\25%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\25%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\26%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\26%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\27%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\27%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\28%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\28%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\29%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\29%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\3%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\3%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\30%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\30%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\31%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\31%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\32%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\32%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\33%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\33%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\34%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\34%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\35%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\35%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\36%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\36%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\37%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\37%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\38%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\38%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\4%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\4%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\5%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\5%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\6%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\6%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\7%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\7%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\8%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\8%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\9%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\9%402x.png" />
+    <Content Include="LargeScreen\image\weather\black\99%401x.png" />
+    <Content Include="LargeScreen\image\weather\black\99%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\0%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\0%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\1%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\1%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\10%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\10%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\11%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\11%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\12%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\12%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\13%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\13%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\14%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\14%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\15%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\15%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\16%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\16%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\17%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\17%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\18%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\18%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\19%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\19%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\2%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\2%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\20%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\20%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\21%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\21%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\22%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\22%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\23%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\23%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\24%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\24%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\25%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\25%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\26%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\26%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\27%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\27%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\28%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\28%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\29%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\29%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\3%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\3%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\30%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\30%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\31%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\31%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\32%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\32%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\33%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\33%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\34%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\34%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\35%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\35%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\36%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\36%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\37%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\37%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\38%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\38%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\4%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\4%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\5%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\5%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\6%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\6%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\7%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\7%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\8%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\8%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\9%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\9%402x.png" />
+    <Content Include="LargeScreen\image\weather\white\99%401x.png" />
+    <Content Include="LargeScreen\image\weather\white\99%402x.png" />
+    <Content Include="LargeScreen\Index.html" />
+    <Content Include="LargeScreen\mapCfg.js" />
+    <Content Include="LargeScreen\vite.svg" />
+    <Content Include="Login.html" />
+    <Content Include="Pages\AboutUs.html" />
+    <Content Include="Pages\AcquisitionDeviceList.html" />
+    <Content Include="Pages\AlarmDisposalFilling.html" />
+    <Content Include="Pages\AlarmDisposalList.html" />
+    <Content Include="Pages\AlarmDisposalStatistics.html" />
+    <Content Include="Pages\AlarmList.html" />
+    <Content Include="Pages\AlarmNoticeList.html" />
+    <Content Include="Pages\AlarmProcessView.html" />
+    <Content Include="Pages\AlarmReceiverAndParameterEdit.html" />
+    <Content Include="Pages\AlarmReceiverEdit.html" />
+    <Content Include="Pages\AlarmReceiverList.html" />
+    <Content Include="Pages\AlarmReceiverSelect.html" />
+    <Content Include="Pages\AlarmRuleConfig.html" />
+    <Content Include="Pages\AlarmRuleEdit.html" />
+    <Content Include="Pages\AlarmRuleList.html" />
+    <Content Include="Pages\AlarmRuleView.html" />
+    <Content Include="Pages\AlarmShieldingEdit.html" />
+    <Content Include="Pages\AlarmShieldingList.html" />
+    <Content Include="Pages\AlarmShieldingUnshield.html" />
+    <Content Include="Pages\AlarmShieldingView.html" />
+    <Content Include="Pages\AMapDisplay.html" />
+    <Content Include="Pages\ArrivalInfo.html" />
+    <Content Include="Pages\Bnehbz.html" />
+    <Content Include="Pages\CallbackCreate.html" />
+    <Content Include="Pages\Call\call.html" />
+    <Content Include="Pages\Call\css\bootstrap-material-design.min.css" />
+    <Content Include="Pages\Call\css\call.css" />
+    <Content Include="Pages\Call\css\call\accept.png" />
+    <Content Include="Pages\Call\css\call\audioStart.png" />
+    <Content Include="Pages\Call\css\call\audioStop.png" />
+    <Content Include="Pages\Call\css\call\callBg.jpg" />
+    <Content Include="Pages\Call\css\call\callBg2.jpg" />
+    <Content Include="Pages\Call\css\call\mic.png" />
+    <Content Include="Pages\Call\css\call\micDisabled.fw.png" />
+    <Content Include="Pages\Call\css\call\micStop.png" />
+    <Content Include="Pages\Call\css\call\phone.png" />
+    <Content Include="Pages\Call\css\call\switchVoice.png" />
+    <Content Include="Pages\Call\css\call\touxiang.png" />
+    <Content Include="Pages\Call\css\call\touxiang1.png" />
+    <Content Include="Pages\Call\css\call\video.png" />
+    <Content Include="Pages\Call\css\index.css" />
+    <Content Include="Pages\Call\css\qrcode.css" />
+    <Content Include="Pages\Call\css\room.css" />
+    <Content Include="Pages\Call\js\bootstrap-material-design.js" />
+    <Content Include="Pages\Call\js\call\tim-js.js" />
+    <Content Include="Pages\Call\js\call\trtc-calling-js.js" />
+    <Content Include="Pages\Call\js\call\trtc.js" />
+    <Content Include="Pages\Call\js\call\tsignaling-js.js" />
+    <Content Include="Pages\Call\js\common.js" />
+    <Content Include="Pages\Call\js\debug\GenerateTestUserSig.js" />
+    <Content Include="Pages\Call\js\device-testing.js" />
+    <Content Include="Pages\Call\js\iconfont.js" />
+    <Content Include="Pages\Call\js\index.js" />
+    <Content Include="Pages\Call\js\jquery-3.2.1.min.js" />
+    <Content Include="Pages\Call\js\lib-generate-test-usersig.min.js" />
+    <Content Include="Pages\Call\js\popper.js" />
+    <Content Include="Pages\Call\js\presetting.js" />
+    <Content Include="Pages\Call\js\presetting_1.js" />
+    <Content Include="Pages\Call\js\rtc-client.js" />
+    <Content Include="Pages\Call\js\rtc-detection.js" />
+    <Content Include="Pages\Call\js\share-client.js" />
+    <Content Include="Pages\Call\js\trtc.js" />
+    <Content Include="Pages\Call\js_page\qrcode.js" />
+    <Content Include="Pages\Call\_css\common.css" />
+    <Content Include="Pages\Call\_js\common.js" />
+    <Content Include="Pages\Call\_js\lib\mui.min.js" />
+    <Content Include="Pages\Call\_js\lib\vue.min.js" />
+    <Content Include="Pages\ChangePassword.html" />
+    <Content Include="Pages\CodingSchemeList.html" />
+    <Content Include="Pages\CompletedInfo.html" />
+    <Content Include="Pages\ConstantValueAlarmRuleEdit.html" />
+    <Content Include="Pages\ConstantValueAlarmRuleList.html" />
+    <Content Include="Pages\ConstantValueAlarmRuleSelect.html" />
+    <Content Include="Pages\CustomSmsNotice.html" />
+    <Content Include="Pages\DataPermissionEdit.html" />
+    <Content Include="Pages\Default.html" />
+    <Content Include="Pages\Desktop.html" />
+    <Content Include="Pages\DeviceControl.html" />
+    <Content Include="Pages\DeviceOperationMonitoring.html" />
+    <Content Include="Pages\DeviceTypeList.html" />
+    <Content Include="Pages\DisplayOnMap.html" />
+    <Content Include="Pages\DivisionEdit.html" />
+    <Content Include="Pages\DivisionList.html" />
+    <Content Include="Pages\EditProfile.html" />
+    <Content Include="Pages\Flow.html" />
+    <Content Include="Pages\FlowTwo.html" />
+    <Content Include="Pages\GeognameEdit.html" />
+    <Content Include="Pages\GeognameList.html" />
+    <Content Include="Pages\GeognameReviewList.html" />
+    <Content Include="Pages\GeognameReviewView.html" />
+    <Content Include="Pages\GeognameSelect.html" />
+    <Content Include="Pages\GeognameView.html" />
+    <Content Include="Pages\Index.html" />
+    <Content Include="Pages\FlowQueryData.html" />
+    <Content Include="Pages\MonitoringPoint.html" />
+    <Content Include="Pages\MonitoringPointSelect.html" />
+    <Content Include="Pages\OfflineMonitoringPoint.html" />
+    <Content Include="Pages\OfflineStation.html" />
+    <Content Include="Pages\PressureMonitoringPoint.html" />
+    <Content Include="Pages\ProcessChart.html" />
+    <Content Include="Pages\ProcessChartDetail.html" />
+    <Content Include="Pages\RealtimePage.html" />
+    <Content Include="Pages\RealtimePageTwo.html" />
+    <Content Include="Pages\SensorParameterEdit.html" />
+    <Content Include="Pages\SensorParameterSelect.html" />
+    <Content Include="Pages\Shcld.html" />
+    <Content Include="Pages\Start.html" />
+    <Content Include="Pages\WaterSupplyStation.html" />
+    <Content Include="Pages\WaterVolumeAndQualityEdit.html" />
+    <Content Include="Pages\WaterVolumeAndQualityList.html" />
+    <Content Include="Pages\WebCalling.html" />
+    <Content Include="Pages\Xgbz.html" />
+    <Content Include="Pages\XgcgGate.html" />
+    <Content Include="Pages\XgcgGateList.html" />
+    <Content Include="Pages\Xigang.html" />
+    <Content Include="Pages\Ycld.html" />
+    <Content Include="Pages\MapEdit.html" />
+    <Content Include="Pages\MyProblemList.html" />
+    <Content Include="Pages\OrganizationEdit.html" />
+    <Content Include="Pages\OrganizationList.html" />
+    <Content Include="Pages\OrganizationSelect.html" />
+    <Content Include="Pages\OrganizationView.html" />
+    <Content Include="Pages\ParameterTypeList.html" />
+    <Content Include="Pages\ParseTextRuleEdit.html" />
+    <Content Include="Pages\ParseTextRuleList.html" />
+    <Content Include="Pages\ParseValueRuleEdit.html" />
+    <Content Include="Pages\ParseValueRuleList.html" />
+    <Content Include="Pages\PlayVideo.html" />
+    <Content Include="Pages\QueryData.html" />
+    <Content Include="Pages\MonitoringPointList.html" />
+    <Content Include="Pages\SmsVerification.html" />
+    <Content Include="Pages\StationDataMonitoring.html" />
+    <Content Include="Pages\StationRealtimeData2.html" />
+    <Content Include="Pages\StationRemoteControl.html" />
+    <Content Include="Pages\RoleEdit.html" />
+    <Content Include="Pages\RoleList.html" />
+    <Content Include="Pages\RoleView.html" />
+    <Content Include="Pages\AlarmRuleSelect.html" />
+    <Content Include="Pages\SensorEdit.html" />
+    <Content Include="Pages\SensorList.html" />
+    <Content Include="Pages\SensorParameterList.html" />
+    <Content Include="Pages\SensorView.html" />
+    <Content Include="Pages\StationEdit.html" />
+    <Content Include="Pages\StationList.html" />
+    <Content Include="Pages\StationRealtimeData.html" />
+    <Content Include="Pages\StationView.html" />
+    <Content Include="Pages\StructureEdit.html" />
+    <Content Include="Pages\StructureList.html" />
+    <Content Include="Pages\StructureSelect.html" />
+    <Content Include="Pages\StructureView.html" />
+    <Content Include="Pages\DataSync.html" />
+    <Content Include="Pages\Test.html" />
+    <Content Include="Pages\UserEdit.html" />
+    <Content Include="Pages\UserList.html" />
+    <Content Include="Pages\UserSelect.html" />
+    <Content Include="Pages\UserView.html" />
+    <Content Include="Scripts\AcquisitionDeviceList.js" />
+    <Content Include="Scripts\AlarmDisposalFilling.js" />
+    <Content Include="Scripts\AlarmDisposalList.js" />
+    <Content Include="Scripts\AlarmDisposalStatistics.js" />
+    <Content Include="Scripts\AlarmList.js" />
+    <Content Include="Scripts\AlarmNoticeList.js" />
+    <Content Include="Scripts\AlarmNoticeManager.js" />
+    <Content Include="Scripts\AlarmProcessView.js" />
+    <Content Include="Scripts\AlarmReceiverAndParameterEdit.js" />
+    <Content Include="Scripts\AlarmReceiverEdit.js" />
+    <Content Include="Scripts\AlarmReceiverList.js" />
+    <Content Include="Scripts\AlarmReceiverSelect.js" />
+    <Content Include="Scripts\AlarmRuleConfig.js" />
+    <Content Include="Scripts\AlarmRuleEdit.js" />
+    <Content Include="Scripts\AlarmRuleList.js" />
+    <Content Include="Scripts\AlarmRuleSelect.js" />
+    <Content Include="Scripts\AlarmShieldingEdit.js" />
+    <Content Include="Scripts\AlarmShieldingList.js" />
+    <Content Include="Scripts\AlarmShieldingUnshield.js" />
+    <Content Include="Scripts\AlarmShieldingView.js" />
+    <Content Include="Scripts\AMapDisplay.js" />
+    <Content Include="Scripts\ArrivalInfo.js" />
+    <Content Include="Scripts\Bnehbz.js" />
+    <Content Include="Scripts\BnehbzData.js" />
+    <Content Include="Scripts\CallbackCreate.js" />
+    <Content Include="Scripts\ChangePassword.js" />
+    <Content Include="Scripts\CodingSchemeList.js" />
+    <Content Include="Scripts\Common.js" />
+    <Content Include="Scripts\CommonTwo.js" />
+    <Content Include="Scripts\CompletedInfo.js" />
+    <Content Include="Scripts\ConstantValueAlarmRuleEdit.js" />
+    <Content Include="Scripts\ConstantValueAlarmRuleList.js" />
+    <Content Include="Scripts\ConstantValueAlarmRuleSelect.js" />
+    <Content Include="Scripts\CustomSmsNotice.js" />
+    <Content Include="Scripts\Daqing.js" />
+    <Content Include="Scripts\DataPermissionEdit.js" />
+    <Content Include="Scripts\Default.js" />
+    <Content Include="Scripts\Desktop.js" />
+    <Content Include="Scripts\DeviceControl.js" />
+    <Content Include="Scripts\DeviceOperationMonitoring.js" />
+    <Content Include="Scripts\DeviceTypeList.js" />
+    <Content Include="Scripts\DisplayOnMap.js" />
+    <Content Include="Scripts\DivisionEdit.js" />
+    <Content Include="Scripts\DivisionList.js" />
+    <Content Include="Scripts\EditProfile.js" />
+    <Content Include="Scripts\Flow.js" />
+    <Content Include="Scripts\FlowQueryData.js" />
+    <Content Include="Scripts\FlowTwo.js" />
+    <Content Include="Scripts\GeognameEdit.js" />
+    <Content Include="Scripts\GeognameList.js" />
+    <Content Include="Scripts\GeognameReviewList.js" />
+    <Content Include="Scripts\GeognameReviewView.js" />
+    <Content Include="Scripts\GeognameSelect.js" />
+    <Content Include="Scripts\GeognameView.js" />
+    <Content Include="Scripts\HcbzData.js" />
+    <Content Include="Scripts\Index.js" />
+    <Content Include="Scripts\MonitoringPointSelect.js" />
+    <Content Include="Scripts\OfflineMonitoringPoint.js" />
+    <Content Include="Scripts\OfflineStation.js" />
+    <Content Include="Scripts\OpeningValueSelect.js" />
+    <Content Include="Scripts\ParameterTypeList.js" />
+    <Content Include="Scripts\ParseTextRuleEdit.js" />
+    <Content Include="Scripts\ParseTextRuleList.js" />
+    <Content Include="Scripts\ParseValueRuleEdit.js" />
+    <Content Include="Scripts\ParseValueRuleList.js" />
+    <Content Include="Scripts\MonitoringPoint.js" />
+    <Content Include="Scripts\PkbzData.js" />
+    <Content Include="Scripts\PressureMonitoringPoint.js" />
+    <Content Include="Scripts\ProcessChart.js" />
+    <Content Include="Scripts\ProcessChartDetail.js" />
+    <Content Include="Scripts\RealtimePage.js" />
+    <Content Include="Scripts\Plugins\Echarts\echarts.min.js" />
+    <Content Include="Scripts\Plugins\HMap\base\config.js" />
+    <Content Include="Scripts\Plugins\HMap\base\md5.min.js" />
+    <Content Include="Scripts\Plugins\HMap\base\ol\ol.css" />
+    <Content Include="Scripts\Plugins\HMap\base\ol\ol.js" />
+    <Content Include="Scripts\Plugins\HMap\base\ol\ol0.css" />
+    <Content Include="Scripts\Plugins\HMap\base\ol\ol0.js" />
+    <Content Include="Scripts\Plugins\HMap\css\HMap.css" />
+    <Content Include="Scripts\Plugins\HMap\css\mapType.css" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\0\0\0.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\1\0\0.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\1\0\1.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\1\1\0.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\1\1\1.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\2\0\0.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\2\0\1.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\2\0\2.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\2\1\0.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\2\1\1.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\2\1\2.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\2\2\0.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\2\2\1.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\2\2\2.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\2\3\0.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\2\3\1.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\2\3\2.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\0\0.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\0\1.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\0\2.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\0\3.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\0\4.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\1\0.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\1\1.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\1\2.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\1\3.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\1\4.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\2\0.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\2\1.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\2\2.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\2\3.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\2\4.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\3\0.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\3\1.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\3\2.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\3\3.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\3\4.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\4\0.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\4\1.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\4\2.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\4\3.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\4\4.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\5\0.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\5\1.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\5\2.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\5\3.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\5\4.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\6\0.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\6\1.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\6\2.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\6\3.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\6\4.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\7\0.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\7\1.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\7\2.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\7\3.png" />
+    <Content Include="Scripts\Plugins\HMap\data\plantTiles\3\7\4.png" />
+    <Content Include="Scripts\Plugins\HMap\HMap.js" />
+    <Content Include="Scripts\Plugins\HMap\img\close.png" />
+    <Content Include="Scripts\Plugins\HMap\img\dark.png" />
+    <Content Include="Scripts\Plugins\HMap\img\full.png" />
+    <Content Include="Scripts\Plugins\HMap\img\img.png" />
+    <Content Include="Scripts\Plugins\HMap\img\mark_bs.png" />
+    <Content Include="Scripts\Plugins\HMap\img\ter.png" />
+    <Content Include="Scripts\Plugins\HMap\img\vec.png" />
+    <Content Include="Scripts\Plugins\HMap\modules\Canvas.js" />
+    <Content Include="Scripts\Plugins\HMap\modules\Coordtrans.js" />
+    <Content Include="Scripts\Plugins\HMap\modules\MapType.js" />
+    <Content Include="Scripts\Plugins\HMap\modules\MeasureTool.js" />
+    <Content Include="Scripts\Plugins\HMap\modules\Projection.js" />
+    <Content Include="Scripts\Plugins\Knockout\knockout.debug.js" />
+    <Content Include="Scripts\Plugins\Knockout\knockout.js" />
+    <Content Include="Scripts\Plugins\Knockout\knockout.mapping-2.4.1.debug.js" />
+    <Content Include="Scripts\Plugins\Knockout\knockout.mapping-2.4.1.js" />
+    <Content Include="Scripts\MonitoringPointList.js" />
+    <Content Include="Scripts\RealtimePageTwo.js" />
+    <Content Include="Scripts\SensorParameterEdit.js" />
+    <Content Include="Scripts\SensorParameterSelect.js" />
+    <Content Include="Scripts\SmsVerification.js" />
+    <Content Include="Scripts\StationDataMonitoring.js" />
+    <Content Include="Scripts\StationRemoteControl.js" />
+    <Content Include="Scripts\SensorParameterList.js" />
+    <Content Include="Scripts\StationRealtimeData.js" />
+    <Content Include="Scripts\StationView.js" />
+    <Content Include="Scripts\Login.js" />
+    <Content Include="Scripts\MapEdit.js" />
+    <Content Include="Scripts\OrganizationEdit.js" />
+    <Content Include="Scripts\OrganizationList.js" />
+    <Content Include="Scripts\OrganizationSelect.js" />
+    <Content Include="Scripts\OrganizationView.js" />
+    <Content Include="Scripts\PlayVideo.js" />
+    <Content Include="Scripts\Plugins\Date\moment.min.js" />
+    <Content Include="Scripts\Plugins\Easyui\datagrid-detailview.js" />
+    <Content Include="Scripts\Plugins\Easyui\easyui-lang-zh_CN.js" />
+    <Content Include="Scripts\Plugins\Easyui\jquery.easyui.min.js" />
+    <Content Include="Scripts\Plugins\Encrypt\jsencrypt.min.js" />
+    <Content Include="Scripts\Plugins\Fancybox\jquery.fancybox.min.js" />
+    <Content Include="Scripts\Plugins\Highcharts\drilldown.js" />
+    <Content Include="Scripts\Plugins\Highcharts\highcharts-zh_CN.js" />
+    <Content Include="Scripts\Plugins\Highcharts\highcharts.js" />
+    <Content Include="Scripts\Plugins\Highcharts\highstock.js" />
+    <Content Include="Scripts\Plugins\Highcharts\rounded-corners.js" />
+    <Content Include="Scripts\Plugins\html5media.min.js" />
+    <Content Include="App_Data\位号编码规则制水%28220817%29.xlsx" />
+    <Content Include="App_Data\电气设备状态标记规则.xlsx" />
+    <Content Include="App_Data\WriteDataConfig.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="App_Data\Template\HistoryData.xlsx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="LargeScreen\assets\index.d124c67d.js.map" />
+    <Content Include="LargeScreen\mapData\cluster.json" />
+    <Content Include="LargeScreen\mapData\factory.json" />
+    <Content Include="LargeScreen\mapData\xmj1.json" />
+    <Content Include="LargeScreen\mapData\xmj2.json" />
+    <Content Include="App_Data\Template\WaterPressure.xlsx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="App_Data\Template\PumpStationDailyReport.xlsx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="App_Data\ReportConfig\102103.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="App_Data\ReportConfig\102101.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="App_Data\ReportConfig\102102.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="App_Data\Template\AlarmProcessReport.xlsx" />
+    <Content Include="Pages\Call\_css\fonts\mui.ttf" />
+    <Content Include="App_Data\Template\AlarmProcessList.xlsx">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <None Include="Scripts\Plugins\jQuery\jquery-1.12.4.intellisense.js" />
+    <Content Include="Scripts\Plugins\Jplayer\jquery.jplayer.min.js" />
+    <Content Include="Scripts\Plugins\Jplayer\jquery.jplayer.swf" />
+    <Content Include="Scripts\Plugins\jquery.cookie.min.js" />
+    <Content Include="Scripts\Plugins\jquery.showLoading.min.js" />
+    <Content Include="Scripts\Plugins\jQuery\jquery-1.12.4.js" />
+    <Content Include="Scripts\Plugins\jQuery\jquery-1.12.4.min.js" />
+    <Content Include="Scripts\Plugins\LeafletMarkerCluster\DistanceGrid.js" />
+    <Content Include="Scripts\Plugins\LeafletMarkerCluster\MarkerCluster.js" />
+    <Content Include="Scripts\Plugins\LeafletMarkerCluster\MarkerCluster.QuickHull.js" />
+    <Content Include="Scripts\Plugins\LeafletMarkerCluster\MarkerCluster.Spiderfier.js" />
+    <Content Include="Scripts\Plugins\LeafletMarkerCluster\MarkerClusterGroup.js" />
+    <Content Include="Scripts\Plugins\LeafletMarkerCluster\MarkerClusterGroup.Refresh.js" />
+    <Content Include="Scripts\Plugins\LeafletMarkerCluster\MarkerOpacity.js" />
+    <Content Include="Scripts\Plugins\Leaflet\leaflet.draw.all.js" />
+    <Content Include="Scripts\Plugins\Leaflet\leaflet.js" />
+    <Content Include="Scripts\Plugins\Leaflet\mapConfig.js" />
+    <Content Include="Scripts\Plugins\Leaflet\wicket.js" />
+    <Content Include="Scripts\Plugins\moment.min.js" />
+    <Content Include="Scripts\Plugins\OpenLayers\ol.js" />
+    <Content Include="Scripts\Plugins\positionUtil.js" />
+    <Content Include="Scripts\Plugins\QRCode\qrcode.min.js" />
+    <Content Include="Scripts\Plugins\SuperSlide\jquery.SuperSlide.2.1.3.js" />
+    <Content Include="Scripts\Plugins\Uploader\jquery.simpleuploader.js" />
+    <Content Include="Scripts\Plugins\Uploader\webuploader.html5only.min.js" />
+    <Content Include="Scripts\QueryData.js" />
+    <Content Include="Scripts\RoleEdit.js" />
+    <Content Include="Scripts\RoleList.js" />
+    <Content Include="Scripts\RoleView.js" />
+    <Content Include="Scripts\SensorEdit.js" />
+    <Content Include="Scripts\SensorList.js" />
+    <Content Include="Scripts\SensorView.js" />
+    <Content Include="Scripts\StationEdit.js" />
+    <Content Include="Scripts\StationList.js" />
+    <Content Include="Scripts\StructureEdit.js" />
+    <Content Include="Scripts\StructureList.js" />
+    <Content Include="Scripts\StructureView.js" />
+    <Content Include="Scripts\DataSync.js" />
+    <Content Include="Scripts\UserEdit.js" />
+    <Content Include="Scripts\UserList.js" />
+    <Content Include="Scripts\UserSelect.js" />
+    <Content Include="Scripts\UserView.js" />
+    <Content Include="Scripts\WaterSupplyStation.js" />
+    <Content Include="Scripts\WaterVolumeAndQualityList.js" />
+    <Content Include="Scripts\WaterVolumeAndQualityEdit.js" />
+    <Content Include="Scripts\Xgbz.js" />
+    <Content Include="Scripts\XgbzData.js" />
+    <Content Include="Scripts\XgcgGate.js" />
+    <Content Include="Scripts\XgcgGateList.js" />
+    <Content Include="Scripts\XgcgGateV2.js" />
+    <Content Include="Scripts\Xigang.js" />
+    <Content Include="Scripts\XigangControlledData.js" />
+    <Content Include="SqlServerTypes\readme.htm" />
+    <Content Include="SqlServerTypes\x64\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x64\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\msvcr120.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SqlServerTypes\x86\SqlServerSpatial140.dll">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Styles\Common\CategoryIcon\021611.png" />
+    <Content Include="Styles\Common\CategoryIcon\021401.png" />
+    <Content Include="Styles\Common\CategoryIcon\021612.png" />
+    <Content Include="Styles\Common\CategoryIcon\021613.png" />
+    <Content Include="Styles\Common\CategoryIcon\021522.png" />
+    <Content Include="Styles\Common\CategoryIcon\021413.png" />
+    <Content Include="Styles\Common\CategoryIcon\021524.png" />
+    <Content Include="Styles\Common\CategoryIcon\021523.png" />
+    <Content Include="Styles\Common\CategoryIcon\021521.png" />
+    <Content Include="Styles\Common\CategoryIcon\021527.png" />
+    <Content Include="Styles\Common\CategoryIcon\021414.png" />
+    <Content Include="Styles\Common\CategoryIcon\021412.png" />
+    <Content Include="Styles\Common\CategoryIcon\021525.png" />
+    <Content Include="Styles\Common\CategoryIcon\021526.png" />
+    <Content Include="Styles\Common\CategoryIcon\021411.png" />
+    <Content Include="Styles\Common\Common.css" />
+    <Content Include="Styles\Common\Form.css" />
+    <Content Include="Styles\Common\Images\404.png" />
+    <Content Include="Styles\Common\Images\archive.png" />
+    <Content Include="Styles\Common\Images\back.png" />
+    <Content Include="Styles\Common\Images\close.png" />
+    <Content Include="Styles\Common\Images\default.png" />
+    <Content Include="Styles\Common\Images\download.png" />
+    <Content Include="Styles\Common\Images\female.png" />
+    <Content Include="Styles\Common\Images\loading.gif" />
+    <Content Include="Styles\Common\Images\male.png" />
+    <Content Include="Styles\Common\Images\marker.png" />
+    <Content Include="Styles\Common\Images\mp4File.png" />
+    <Content Include="Styles\Common\Images\notfound.png" />
+    <Content Include="Styles\Common\Images\ok.png" />
+    <Content Include="Styles\Common\Images\pageLoading.gif" />
+    <Content Include="Styles\Common\Images\notify.png" />
+    <Content Include="Styles\Common\Images\play.gif" />
+    <Content Include="Styles\Common\Images\reversal.png" />
+    <Content Include="Styles\Common\Images\submit.png" />
+    <Content Include="Styles\Common\Images\titleBg.png" />
+    <Content Include="Styles\Common\Images\titleBgTwo.png" />
+    <Content Include="Styles\Default\Audio\warn.wav" />
+    <Content Include="Styles\Default\Default.css" />
+    <Content Include="Styles\Default\Images\accordion_arrows.png" />
+    <Content Include="Styles\Default\Images\bg.jpg" />
+    <Content Include="Styles\Default\Images\bg.png" />
+    <Content Include="Styles\Default\Images\bjtz.png" />
+    <Content Include="Styles\Default\Images\collapse.png" />
+    <Content Include="Styles\Default\Images\existMessage.png" />
+    <Content Include="Styles\Default\Images\expand.png" />
+    <Content Include="Styles\Default\Images\help.png" />
+    <Content Include="Styles\Default\Images\home.png" />
+    <Content Include="Styles\Default\Images\icon-alert.png" />
+    <Content Include="Styles\Default\Images\icon-alertSelect.png" />
+    <Content Include="Styles\Default\Images\icon-device.png" />
+    <Content Include="Styles\Default\Images\icon-deviceSelect.png" />
+    <Content Include="Styles\Default\Images\icon-info.png" />
+    <Content Include="Styles\Default\Images\icon-infoCheck.png" />
+    <Content Include="Styles\Default\Images\icon-infoCheckSelect.png" />
+    <Content Include="Styles\Default\Images\icon-infoSelect.png" />
+    <Content Include="Styles\Default\Images\icon-infoService.png" />
+    <Content Include="Styles\Default\Images\icon-infoServiceSelect.png" />
+    <Content Include="Styles\Default\Images\icon-system.png" />
+    <Content Include="Styles\Default\Images\icon-systemSelect.png" />
+    <Content Include="Styles\Default\Images\icon-workorder.png" />
+    <Content Include="Styles\Default\Images\icon-workorderSelect.png" />
+    <Content Include="Styles\Default\Images\left.png" />
+    <Content Include="Styles\Default\Images\logo.png" />
+    <Content Include="Styles\Default\Images\logo24.png" />
+    <Content Include="Styles\Default\Images\lxjcd.png" />
+    <Content Include="Styles\Default\Images\lxzd.png" />
+    <Content Include="Styles\Default\Images\noMessage.png" />
+    <Content Include="Styles\Default\Images\right.png" />
+    <Content Include="Styles\Desktop\Desktop.css" />
+    <Content Include="Styles\Desktop\Images\facility.png" />
+    <Content Include="Styles\Desktop\Images\fault.png" />
+    <Content Include="Styles\Desktop\Images\geogname.png" />
+    <Content Include="Styles\Desktop\Images\inspection.png" />
+    <Content Include="Styles\Desktop\Images\workorder.png" />
+    <Content Include="Styles\DisplayOnMap\DisplayOnMap.css" />
+    <Content Include="Styles\DisplayOnMap\Images\collapse.png" />
+    <Content Include="Styles\DisplayOnMap\Images\default.png" />
+    <Content Include="Styles\DisplayOnMap\Images\delete.png" />
+    <Content Include="Styles\DisplayOnMap\Images\edit.png" />
+    <Content Include="Styles\DisplayOnMap\Images\expand.png" />
+    <Content Include="Styles\DisplayOnMap\Images\Icons\black.png" />
+    <Content Include="Styles\DisplayOnMap\Images\Icons\blue.png" />
+    <Content Include="Styles\DisplayOnMap\Images\Icons\gold.png" />
+    <Content Include="Styles\DisplayOnMap\Images\Icons\green.png" />
+    <Content Include="Styles\DisplayOnMap\Images\Icons\red.png" />
+    <Content Include="Styles\DisplayOnMap\Images\Icons\shadow.png" />
+    <Content Include="Styles\DisplayOnMap\Images\Icons\violet.png" />
+    <Content Include="Styles\DisplayOnMap\Images\view.png" />
+    <Content Include="Styles\FacilityStatistic\FacilityStatistic.css" />
+    <Content Include="Styles\FlowImage\350201\common.png" />
+    <Content Include="Styles\FlowImage\350201\jsbf.png" />
+    <Content Include="Styles\FlowImage\350201\sqxgs.png" />
+    <Content Include="Styles\FlowImage\350201\xdc.png" />
+    <Content Include="Styles\Flow\Flow.css" />
+    <Content Include="Styles\Flow\FlowTwo.css" />
+    <Content Include="Styles\Flow\Images\bg.png" />
+    <Content Include="Styles\Flow\Images\grid.png" />
+    <Content Include="Styles\Flow\Images\jsbf.png" />
+    <Content Include="Styles\Index\Images\accordion_arrows.png" />
+    <Content Include="Styles\Index\Images\collapse.png" />
+    <Content Include="Styles\Index\Images\existMessage.png" />
+    <Content Include="Styles\Index\Images\expand.png" />
+    <Content Include="Styles\Index\Images\help.png" />
+    <Content Include="Styles\Index\Images\home.png" />
+    <Content Include="Styles\Index\Images\icon-alarm.png" />
+    <Content Include="Styles\Index\Images\icon-alarmSelect.png" />
+    <Content Include="Styles\Index\Images\icon-device.png" />
+    <Content Include="Styles\Index\Images\icon-deviceSelect.png" />
+    <Content Include="Styles\Index\Images\icon-info.png" />
+    <Content Include="Styles\Index\Images\icon-infoCheck.png" />
+    <Content Include="Styles\Index\Images\icon-infoCheckSelect.png" />
+    <Content Include="Styles\Index\Images\icon-infoSelect.png" />
+    <Content Include="Styles\Index\Images\icon-infoService.png" />
+    <Content Include="Styles\Index\Images\icon-infoServiceSelect.png" />
+    <Content Include="Styles\Index\Images\icon-system.png" />
+    <Content Include="Styles\Index\Images\icon-systemSelect.png" />
+    <Content Include="Styles\Index\Images\icon-workorder.png" />
+    <Content Include="Styles\Index\Images\icon-workorderSelect.png" />
+    <Content Include="Styles\Index\Images\loading.gif" />
+    <Content Include="Styles\Index\Images\logo.png" />
+    <Content Include="Styles\Index\Images\logo128.png" />
+    <Content Include="Styles\Index\Images\logo16.png" />
+    <Content Include="Styles\Index\Images\logo24.png" />
+    <Content Include="Styles\Index\Images\logo32.png" />
+    <Content Include="Styles\Index\Images\logo48.png" />
+    <Content Include="Styles\Index\Images\logo64.png" />
+    <Content Include="Styles\Index\Images\menu_arrows_white.png" />
+    <Content Include="Styles\Index\Images\noMessage.png" />
+    <Content Include="Styles\Index\Images\north-bg.gif" />
+    <Content Include="Styles\Index\Index.css" />
+    <Content Include="Styles\Login\Images\background-no.jpg" />
+    <Content Include="Styles\Login\Images\background.jpg" />
+    <Content Include="Styles\Login\Images\bg.jpg" />
+    <Content Include="Styles\Login\Images\collectionApp.png" />
+    <Content Include="Styles\Login\Images\hill.png" />
+    <Content Include="Styles\Login\Images\icon-code.png" />
+    <Content Include="Styles\Login\Images\icon-password.png" />
+    <Content Include="Styles\Login\Images\icon-username.png" />
+    <Content Include="Styles\Login\Images\input.png" />
+    <Content Include="Styles\Login\Images\inspectionApp.png" />
+    <Content Include="Styles\Login\Images\key.png" />
+    <Content Include="Styles\Login\Images\login_sky\bg.png" />
+    <Content Include="Styles\Login\Images\login_sky\button_bg.png" />
+    <Content Include="Styles\Login\Images\login_sky\code_input.png" />
+    <Content Include="Styles\Login\Images\login_sky\line44.png" />
+    <Content Include="Styles\Login\Images\login_sky\line55.png" />
+    <Content Include="Styles\Login\Images\login_sky\login.mp4" />
+    <Content Include="Styles\Login\Images\login_sky\login.swf" />
+    <Content Include="Styles\Login\Images\login_sky\logo_all.png" />
+    <Content Include="Styles\Login\Images\login_sky\no.png" />
+    <Content Include="Styles\Login\Images\login_sky\sign_bg.png" />
+    <Content Include="Styles\Login\Images\login_sky\yes.png" />
+    <Content Include="Styles\Login\Images\logo2.png" />
+    <Content Include="Styles\Login\Images\logo_fourfaith.png" />
+    <Content Include="Styles\Login\Images\outline.png" />
+    <Content Include="Styles\Login\Images\password.png" />
+    <Content Include="Styles\Login\Images\sign-in.png" />
+    <Content Include="Styles\Login\Images\smallinput.png" />
+    <Content Include="Styles\Login\Images\smallinput2.png" />
+    <Content Include="Styles\Login\Images\text.png" />
+    <Content Include="Styles\Login\Images\user.png" />
+    <Content Include="Styles\Login\Images\username.png" />
+    <Content Include="Styles\Login\Login.css" />
+    <Content Include="Styles\Plugins\Easyui\Color.css" />
+    <Content Include="Styles\Plugins\Easyui\Easyui.css" />
+    <Content Include="Styles\Plugins\Easyui\Icon.css" />
+    <Content Include="Styles\Plugins\Easyui\Icons\back.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\blank.gif" />
+    <Content Include="Styles\Plugins\Easyui\Icons\callback.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\cancel.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\changePassword.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\clear.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\cut.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\edit_add.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\edit_remove.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\end.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\export.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\filesave.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\filter.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\help.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\large_chart.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\large_clipart.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\large_picture.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\large_shapes.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\large_smartart.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\lock.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\logout.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\lookup.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\man.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\mini_add.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\mini_edit.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\mini_refresh.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\modify.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\more.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\no.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\ok.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\pencil.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\print.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\profile.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\receive.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\redo.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\reload.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\remove.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\reply.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\search.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\start.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\success.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\sum.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\tip.png" />
+    <Content Include="Styles\Plugins\Easyui\Icons\undo.png" />
+    <Content Include="Styles\Plugins\Easyui\Images\accordion_arrows.png" />
+    <Content Include="Styles\Plugins\Easyui\Images\blank.gif" />
+    <Content Include="Styles\Plugins\Easyui\Images\calendar_arrows.png" />
+    <Content Include="Styles\Plugins\Easyui\Images\combo_arrow.png" />
+    <Content Include="Styles\Plugins\Easyui\Images\datagrid_icons.png" />
+    <Content Include="Styles\Plugins\Easyui\Images\datebox_arrow.png" />
+    <Content Include="Styles\Plugins\Easyui\Images\layout_arrows.png" />
+    <Content Include="Styles\Plugins\Easyui\Images\linkbutton_bg.png" />
+    <Content Include="Styles\Plugins\Easyui\Images\loading.gif" />
+    <Content Include="Styles\Plugins\Easyui\Images\menu_arrows.png" />
+    <Content Include="Styles\Plugins\Easyui\Images\messager_icons.png" />
+    <Content Include="Styles\Plugins\Easyui\Images\pagination_icons.png" />
+    <Content Include="Styles\Plugins\Easyui\Images\panel_tools.png" />
+    <Content Include="Styles\Plugins\Easyui\Images\panel_tools2.png" />
+    <Content Include="Styles\Plugins\Easyui\Images\passwordbox_close.png" />
+    <Content Include="Styles\Plugins\Easyui\Images\passwordbox_open.png" />
+    <Content Include="Styles\Plugins\Easyui\Images\searchbox_button.png" />
+    <Content Include="Styles\Plugins\Easyui\Images\slider_handle.png" />
+    <Content Include="Styles\Plugins\Easyui\Images\spinner_arrows.png" />
+    <Content Include="Styles\Plugins\Easyui\Images\tabs_icons.png" />
+    <Content Include="Styles\Plugins\Easyui\Images\tagbox_icons.png" />
+    <Content Include="Styles\Plugins\Easyui\Images\tree_icons.png" />
+    <Content Include="Styles\Plugins\Easyui\Images\validatebox_warning.png" />
+    <Content Include="Styles\Plugins\Fancybox\jquery.fancybox.min.css" />
+    <Content Include="Styles\Plugins\Jplayer\jplayer.blue.monday.css" />
+    <Content Include="Styles\Plugins\Jplayer\jplayer.blue.monday.jpg" />
+    <Content Include="Styles\Plugins\Jplayer\jplayer.blue.monday.seeking.gif" />
+    <Content Include="Styles\Plugins\Jplayer\jplayer.blue.monday.video.play.png" />
+    <Content Include="Styles\Plugins\LeafletMarkerCluster\MarkerCluster.css" />
+    <Content Include="Styles\Plugins\LeafletMarkerCluster\MarkerCluster.Default.css" />
+    <Content Include="Styles\Plugins\Leaflet\Images\layers-2x.png" />
+    <Content Include="Styles\Plugins\Leaflet\Images\layers.png" />
+    <Content Include="Styles\Plugins\Leaflet\Images\marker-icon-2x.png" />
+    <Content Include="Styles\Plugins\Leaflet\Images\marker-icon.png" />
+    <Content Include="Styles\Plugins\Leaflet\Images\marker-shadow.png" />
+    <Content Include="Styles\Plugins\Leaflet\Images\spritesheet-2x.png" />
+    <Content Include="Styles\Plugins\Leaflet\Images\spritesheet.png" />
+    <Content Include="Styles\Plugins\Leaflet\Images\spritesheet.svg" />
+    <Content Include="Styles\Plugins\Leaflet\Leaflet.css" />
+    <Content Include="Styles\Plugins\Leaflet\Leaflet.draw.css" />
+    <Content Include="Styles\Plugins\ol.css" />
+    <Content Include="Styles\Plugins\Reset.css" />
+    <Content Include="Styles\ProcessChart\Images\bg.png" />
+    <Content Include="Styles\ProcessChart\Images\grid.png" />
+    <Content Include="Styles\ProcessChart\ProcessChart.css" />
+    <Content Include="Styles\ProcessChart\ProcessChartDetail.css" />
+    <Content Include="Styles\StationRealtimeData\Images\row.png" />
+    <Content Include="Styles\StationRealtimeData\MonitoringPointList.css" />
+    <Content Include="Styles\StationRealtimeData\StationRealtimeData.css" />
+    <Content Include="Styles\Xgbz\Images\alert1.png" />
+    <Content Include="Styles\Xgbz\Images\alert2.png" />
+    <Content Include="Styles\Xgbz\Images\bg1.png" />
+    <Content Include="Styles\Xgbz\Images\bg2.png" />
+    <Content Include="Styles\Xgbz\Images\bg3.png" />
+    <Content Include="Styles\Xgbz\Images\bjtj_bg.png" />
+    <Content Include="Styles\Xgbz\Images\control_bg.png" />
+    <Content Include="Styles\Xgbz\Images\device_box_bg.png" />
+    <Content Include="Styles\Xgbz\Images\control.png" />
+    <Content Include="Styles\Xgbz\Images\device_box_bg2.png" />
+    <Content Include="Styles\Xgbz\Images\header_left.png" />
+    <Content Include="Styles\Xgbz\Images\header_middle.png" />
+    <Content Include="Styles\Xgbz\Images\header_right.png" />
+    <Content Include="Styles\Xgbz\Images\head_bg.png" />
+    <Content Include="Styles\Xgbz\Images\left1.png" />
+    <Content Include="Styles\Xgbz\Images\left2.png" />
+    <Content Include="Styles\Xgbz\Images\left3.png" />
+    <Content Include="Styles\Xgbz\Images\menu_bg.png" />
+    <Content Include="Styles\Xgbz\Images\menu_bg_selected.png" />
+    <Content Include="Styles\Xgbz\Images\notify.png" />
+    <Content Include="Styles\Xgbz\Images\sbkz.png" />
+    <Content Include="Styles\Xgbz\Images\selected_menu_bg.png" />
+    <Content Include="Styles\Xgbz\Images\time.png" />
+    <Content Include="Styles\Xgbz\Images\tssl.png" />
+    <Content Include="Styles\Xgbz\Images\user.png" />
+    <Content Include="Styles\Xgbz\Images\wxby.png" />
+    <Content Include="Styles\Xgbz\Images\xxzx.png" />
+    <Content Include="Styles\Xgbz\Images\zdjj.png" />
+    <Content Include="Styles\Xgbz\Video\10hwq.png" />
+    <Content Include="Styles\Xgbz\Video\11qwq.png" />
+    <Content Include="Styles\Xgbz\Video\12hwq.png" />
+    <Content Include="Styles\Xgbz\Video\13bcwq.png" />
+    <Content Include="Styles\Xgbz\Video\1gag.png" />
+    <Content Include="Styles\Xgbz\Video\2gag.png" />
+    <Content Include="Styles\Xgbz\Video\3dyg.png" />
+    <Content Include="Styles\Xgbz\Video\4dyg.png" />
+    <Content Include="Styles\Xgbz\Video\5dyg1.png" />
+    <Content Include="Styles\Xgbz\Video\6dyg1.png" />
+    <Content Include="Styles\Xgbz\Video\7dmqj.png" />
+    <Content Include="Styles\Xgbz\Video\8dmqj2.png" />
+    <Content Include="Styles\Xgbz\Video\9ytd.png" />
+    <Content Include="Styles\Xgbz\Xgbz.css" />
+    <Content Include="Styles\XgcgGateList\Images\kz.png" />
+    <Content Include="Styles\XgcgGateList\XgcgGateList.css" />
+    <Content Include="Styles\XgcgGate\Images\kz.png" />
+    <Content Include="Styles\XgcgGate\Images\logout.png" />
+    <Content Include="Styles\XgcgGate\Images\top-bg.png" />
+    <Content Include="Styles\XgcgGate\XgcgGate.css" />
+    <Content Include="Styles\XiamenDrainage\Images\bnehbz.png" />
+    <Content Include="Styles\XiamenDrainage\Images\device_box_bg2.png" />
+    <Content Include="Styles\XiamenDrainage\Images\hcbz.png" />
+    <Content Include="Styles\XiamenDrainage\Images\head_bg.png" />
+    <Content Include="Styles\XiamenDrainage\Images\pkbz.png" />
+    <Content Include="Styles\XiamenDrainage\Images\xgbz.png" />
+    <Content Include="Styles\XiamenDrainage\XiamenDrainage.css" />
+    <Content Include="Styles\Xigang\Images\control.png" />
+    <Content Include="Styles\Xigang\Images\header_left.png" />
+    <Content Include="Styles\Xigang\Images\header_middle.png" />
+    <Content Include="Styles\Xigang\Images\header_right.png" />
+    <Content Include="Styles\Xigang\Images\head_bg.png" />
+    <Content Include="Styles\Xigang\Images\menu_bg.png" />
+    <Content Include="Styles\Xigang\Images\sbkz.png" />
+    <Content Include="Styles\Xigang\Images\menu_bg_selected.png" />
+    <Content Include="Styles\Xigang\Images\time.png" />
+    <Content Include="Styles\Xigang\Images\tssl.png" />
+    <Content Include="Styles\Xigang\Images\user.png" />
+    <Content Include="Styles\Xigang\Images\wxby.png" />
+    <Content Include="Styles\Xigang\Images\xxzx.png" />
+    <Content Include="Styles\Xigang\Images\zdjj.png" />
+    <Content Include="Styles\Xigang\Video\10hwq.png" />
+    <Content Include="Styles\Xigang\Video\11qwq.png" />
+    <Content Include="Styles\Xigang\Video\12hwq.png" />
+    <Content Include="Styles\Xigang\Video\13bcwq.png" />
+    <Content Include="Styles\Xigang\Video\1gag.png" />
+    <Content Include="Styles\Xigang\Video\2gag.png" />
+    <Content Include="Styles\Xigang\Video\3dyg.png" />
+    <Content Include="Styles\Xigang\Video\4dyg.png" />
+    <Content Include="Styles\Xigang\Video\5dyg1.png" />
+    <Content Include="Styles\Xigang\Video\6dyg1.png" />
+    <Content Include="Styles\Xigang\Video\7dmqj.png" />
+    <Content Include="Styles\Xigang\Video\8dmqj2.png" />
+    <Content Include="Styles\Xigang\Video\9ytd.png" />
+    <Content Include="Styles\Xigang\Xigang.css" />
+    <Content Include="Web.config" />
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Areas\HelpPage\Views\_ViewStart.cshtml" />
+    <Content Include="Views\Web.config" />
+    <Content Include="Views\_ViewStart.cshtml" />
+    <Content Include="Views\Home\Index.cshtml" />
+    <Content Include="Views\Shared\Error.cshtml" />
+    <Content Include="Views\Shared\_Layout.cshtml" />
+    <Content Include="Scripts\Plugins\Leaflet\leaflet.js.map" />
+    <Content Include="Scripts\Plugins\jQuery\jquery.min.js" />
+    <Content Include="Scripts\Plugins\Leaflet\jquery.webmap.js" />
+    <Content Include="Styles\Login\Images\login_sky\logo_all.psd" />
+    <Content Include="Styles\Flow\Font\PingFangMedium.ttf" />
+    <Content Include="Styles\Flow\Font\SourceHanSansCNRegular.ttf" />
+    <Content Include="Styles\ProcessChart\Font\PingFangMedium.ttf" />
+    <Content Include="Styles\ProcessChart\Font\SourceHanSansCNRegular.ttf" />
+    <Content Include="Styles\Xigang\Font\ZiTiQuanXinYiGuanHeiTi.ttf" />
+    <Content Include="Styles\Xigang\Font\NotoSansHans-Regular.otf" />
+    <Content Include="Styles\Xigang\Font\YouSheBiaoTiHei.ttf" />
+    <Content Include="Styles\XgcgGateList\Font\PingFangMedium.ttf" />
+    <Content Include="Styles\XgcgGateList\Font\SourceHanSansCNRegular.ttf" />
+    <Content Include="Styles\XgcgGate\Font\PingFangMedium.ttf" />
+    <Content Include="Styles\XgcgGate\Font\SourceHanSansCNRegular.ttf" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\Download\AlarmProcess\" />
+    <Folder Include="App_Data\Download\HistoryData\" />
+    <Folder Include="Models\" />
+    <Folder Include="Styles\FlowImage\350202\" />
+    <Folder Include="Styles\FlowImage\350203\" />
+    <Folder Include="Styles\FlowImage\350204\" />
+    <Folder Include="Styles\FlowImage\350205\" />
+    <Folder Include="Styles\FlowImage\350206\" />
+    <Folder Include="Styles\FlowImage\350207\" />
+    <Folder Include="Styles\FlowImage\350208\" />
+    <Folder Include="Styles\FlowImage\350209\" />
+    <Folder Include="Styles\FlowImage\350501\" />
+    <Folder Include="Styles\FlowImage\350502\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Abp\Framework\styles\abp.mixings.less" />
+    <Content Include="Abp\Framework\styles\abp.mixings.css.map" />
+    <Content Include="Abp\Framework\styles\abp.less" />
+    <Content Include="Abp\Framework\styles\abp.css.map" />
+    <Content Include="log4net.config" />
+    <None Include="packages.config" />
+    <None Include="Properties\PublishProfiles\FolderProfile.pubxml" />
+    <Content Include="Scripts\Plugins\jQuery\jquery-1.12.4.min.map" />
+    <Content Include="Styles\Login\Images\login_sky\login.flv" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\01_Core\Yczy.Core\Yczy.Core.csproj">
+      <Project>{14acd670-b41e-4698-a1cf-3e3b37246302}</Project>
+      <Name>Yczy.Core</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\02_Infrastructure\Yczy.Mqtt\Yczy.Mqtt.csproj">
+      <Project>{165a6172-97f7-43e8-8dab-2724621fca91}</Project>
+      <Name>Yczy.Mqtt</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\02_Infrastructure\Yczy.Sms\Yczy.Sms.csproj">
+      <Project>{124387ad-8360-482a-a9d6-db363bd4a5aa}</Project>
+      <Name>Yczy.Sms</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\03_Common\Yczy.Common.Model\Yczy.Common.Model.csproj">
+      <Project>{f6eff185-78c2-4e7d-b3eb-9b5aa976c6b9}</Project>
+      <Name>Yczy.Common.Model</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\03_Common\Yczy.Common.Repository\Yczy.Common.Repository.csproj">
+      <Project>{6045a494-5aa5-4330-a557-23855953b81f}</Project>
+      <Name>Yczy.Common.Repository</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\03_Common\Yczy.Common.Service\Yczy.Common.Service.csproj">
+      <Project>{99405667-57d7-46c7-9277-b0910ff60615}</Project>
+      <Name>Yczy.Common.Service</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\..\03_Common\Yczy.Common.WebApi\Yczy.Common.WebApi.csproj">
+      <Project>{c3da188c-1873-4945-92a4-890c3a2fc7db}</Project>
+      <Name>Yczy.Common.WebApi</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <TypeScriptCompile Include="Abp\Framework\scripts\abp.d.ts" />
+    <TypeScriptCompile Include="Abp\Framework\scripts\libs\abp.jquery.d.ts" />
+    <TypeScriptCompile Include="Abp\Framework\scripts\libs\abp.signalr.d.ts" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{4A0DDDB5-7A95-4FBF-97CC-616D07737A77}" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\TypeScript\Microsoft.TypeScript.targets" Condition="Exists('$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\TypeScript\Microsoft.TypeScript.targets')" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <Target Name="MvcBuildViews" AfterTargets="AfterBuild" Condition="'$(MvcBuildViews)'=='true'">
+    <AspNetCompiler VirtualPath="temp" PhysicalPath="$(WebProjectOutputDir)" />
+  </Target>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>12679</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:12680/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>这台计算机上缺少此项目引用的 NuGet 程序包。使用“NuGet 程序包还原”可下载这些程序包。有关更多信息，请参见 http://go.microsoft.com/fwlink/?LinkID=322105。缺少的文件是 {0}。</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target> -->
+</Project>

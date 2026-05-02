@@ -1,0 +1,225 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>兴国长冈灌区闸门控制系统</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Common/Form.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+    <link href="../Styles/XgcgGate/XgcgGate.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="ui-page-loading"></div>
+
+    <div class="ui-layout">
+        <div class="ui-top">
+            <a class="ui-btn-logout" href="javascript:void(0);"></a>
+        </div>
+        <div class="ui-wrapper" data-bind="template: {name: 'staion-template', foreach: AllStation, as: 'Station'}"></div>
+    </div>
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Plugins/Knockout/knockout.debug.js"></script>
+    <script src="../Scripts/Plugins/Knockout/knockout.mapping-2.4.1.debug.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/XgcgGateV2.js"></script>
+    <!--站点模板-->
+    <script id="staion-template" type="text/html">
+        <div class="ui-station">
+            <div class="ui-station-head">
+                <span class="ui-station-head-text" data-bind="text:StructureName"></span>
+                <button class="ui-station-head-btn" data-bind="click:startControl,attr:{key:Id}" type="button">远程控制</button>
+                <span class="ui-station-head-time" data-bind="text:Time"></span>
+            </div>
+            <div class="ui-station-body" data-bind="template: {name: 'device-template', foreach: DeviceList, as: 'Device'}">
+            </div>
+            <div data-bind="attr:{id:Id,title:StructureName}" class="ui-station-control" style="padding:10px;">
+                <!-- ko if: DeviceList()[0].DeviceName()=='1#液位计' -->
+                <div class="ui-station-level" data-bind="template: {name: 'tag-template5', foreach: DeviceList()[0].TagList, as: 'Tag'}">
+                </div>
+                <!-- /ko -->
+                <table class="ui-station-table" cellpadding="0" cellspacing="0" border="0">
+                    <tr data-bind="template: {name: 'device-template2', foreach: DeviceList, as: 'Device'}">
+                        <!--<td>
+                            <span>设备名称</span>
+                        </td>
+                        <td>
+                            <span>1#闸门</span>
+                        </td>
+                        <td>
+                            <span>2#闸门</span>
+                        </td>
+                        <td>
+                            <span>3#闸门</span>
+                        </td>
+                        <td>
+                            <span>4#闸门</span>
+                        </td>-->
+                    </tr>
+                    <tr data-bind="template: {name: 'device-template3', foreach: DeviceList, as: 'Device'}">
+                        <!--<td>
+                            <span>设备状态</span>
+                        </td>
+                        <td>
+                        </td>
+                        <td>
+                        </td>
+                        <td>
+                        </td>
+                        <td>
+                        </td>-->
+                    </tr>
+                    <tr data-bind="template: {name: 'device-template4', foreach: DeviceList, as: 'Device'}">
+                        <!--<td>
+                            <span>开度设置</span>
+                        </td>
+                        <td>
+                        </td>
+                        <td>
+                        </td>
+                        <td>
+                        </td>
+                        <td>
+                        </td>-->
+                    </tr>
+                    <tr data-bind="template: {name: 'device-template5', foreach: DeviceList, as: 'Device'}">
+                        <!--<td>
+                            <span>设备操作</span>
+                        </td>
+                        <td>
+                        </td>
+                        <td>
+                        </td>
+                        <td>
+                        </td>
+                        <td>
+                        </td>-->
+                    </tr>
+                </table>
+                <footer class="ui-popup-box-footer">
+                    <input class="ui-popup-box-btn" type="button" value="关闭" data-bind="click:closeWinddow" />
+                </footer>
+            </div>
+        </div>
+    </script>
+    <!--设备模板-->
+    <script id="device-template" type="text/html">
+        <div class="ui-station-device">
+            <div class="ui-station-device-head"><span class="ui-station-device-name" data-bind="text:DeviceName"></span></div>
+            <div class="ui-station-device-body" data-bind="template: {name: 'tag-template', foreach: TagList, as: 'Tag'}">
+            </div>
+        </div>
+    </script>
+    <!--设备名称模板-->
+    <script id="device-template2" type="text/html">
+        <!-- ko if: Device.DeviceName()=='1#液位计' -->
+        <td rowspan="4" style="width:378px;padding:0;">
+            <iframe class="ui-iframe" style="height:368px;" data-bind="attr:{key:$parent.VideoUrl}"></iframe>
+        </td>
+        <!-- /ko -->
+        <!-- ko if: Device.DeviceName()!='1#液位计' -->
+        <td style="width:168px">
+            <span data-bind="text:DeviceName"></span>
+        </td>
+        <!-- /ko -->
+    </script>
+    <!--设备状态模板-->
+    <script id="device-template3" type="text/html">
+        <!-- ko if: Device.DeviceName()!='1#液位计' -->
+        <td data-bind="template: {name: 'tag-template3', foreach: TagList, as: 'Tag'}">
+        </td>
+        <!-- /ko -->
+    </script>
+    <!--设备开闸上限模板-->
+    <script id="device-template4" type="text/html">
+        <!-- ko if: Device.DeviceName()!='1#液位计' -->
+        <td data-bind="template: {name: 'tag-template4', foreach: TagList, as: 'Tag'}">
+        </td>
+        <!-- /ko -->
+    </script>
+    <!--设备操作模板-->
+    <script id="device-template5" type="text/html">
+        <!-- ko if: Device.DeviceName()!='1#液位计' -->
+        <td data-bind="">
+            <!-- ko if: $.startsWith(DeviceName(),'闸门') -->
+            <input type="button" class="ui-station-ope-btn" value="开闸" data-bind="click:openGateEvent" />
+            <input type="button" class="ui-station-ope-btn" value="停闸" data-bind="click:stopGateEvent" />
+            <input type="button" class="ui-station-ope-btn" value="关闸" data-bind="click:closeGateEvent" />
+            <input type="button" class="ui-station-ope-btn" value="故障复位" data-bind="click:resetFaultEvent" />
+            <!-- /ko -->
+        </td>
+        <!-- /ko -->
+    </script>
+    <!--标签模板1-->
+    <script id="tag-template" type="text/html">
+        <div class="ui-station-device-row">
+            <div class="ui-station-device-leftcol">
+                <span class="ui-station-tag-name" data-bind="text:(TagName()+'：'),attr:{title:TagName}"></span>
+            </div>
+            <div class="ui-station-device-rightcol">
+                <div class="ui-station-tag" data-bind="class: tagClass">
+                    <!-- ko if: Text()!=null && Text().length>0 -->
+                    <span class="ui-station-tag-value" data-bind="text:Text,attr:{title:Time}"></span>
+                    <!-- /ko -->
+                    <!-- ko if: Text()==null && Value()!=null -->
+                    <span class="ui-station-tag-value" data-bind="text:Value,attr:{title:Time}"></span>
+                    <!-- /ko -->
+                    <span class="ui-station-tag-unit" data-bind="text:Unit"></span>
+                </div>
+            </div>
+        </div>
+    </script>
+    <!--标签模板3-->
+    <script id="tag-template3" type="text/html">
+        <!-- ko if: TagName()!=null && TagName()!='开闸上限' -->
+        <div class="ui-station-device-row">
+            <div class="ui-station-device-leftcol">
+                <span class="ui-station-tag-name" data-bind="text:(TagName()+'：'),attr:{title:TagName}"></span>
+            </div>
+            <div class="ui-station-device-rightcol">
+                <div class="ui-station-tag" data-bind="class: tagClass">
+                    <!-- ko if: Text()!=null && Text().length>0 -->
+                    <span class="ui-station-tag-value" data-bind="text:Text,attr:{title:Time}"></span>
+                    <!-- /ko -->
+                    <!-- ko if: Text()==null && Value()!=null -->
+                    <span class="ui-station-tag-value" data-bind="text:Value,attr:{title:Time}"></span>
+                    <!-- /ko -->
+                    <span class="ui-station-tag-unit" data-bind="text:Unit"></span>
+                </div>
+            </div>
+        </div>
+        <!-- /ko -->
+    </script>
+    <!--标签模板4-->
+    <script id="tag-template4" type="text/html">
+        <!-- ko if: TagName()!=null && TagName()=='开闸上限' -->
+        <div class="ui-station-device-row">
+            <div class="ui-station-device-leftcol">
+                <span class="ui-station-tag-name" data-bind="text:(TagName()+'：'),attr:{title:TagName}"></span>
+            </div>
+            <div class="ui-station-device-rightcol">
+                <div class="ui-station-tag" data-bind="class: tagClass">
+                    <span class="ui-station-tag-value" data-bind="text:Text,attr:{title:Time}"></span>
+                    <input class="ui-station-tag-input" type="number" min="0" max="100" step="1" data-bind="value:Value" />
+                    <span class="ui-station-tag-unit" data-bind="text:Unit"></span>
+                    <input class="ui-station-tag-setting" type="button" value="设置" data-bind="click:$parent.setMaxSizeEvent,attr:{key:$parent.SetMaxSize.OperationId}" />
+                </div>
+            </div>
+        </div>
+        <!-- /ko -->
+    </script>
+    <!--标签模板5-->
+    <script id="tag-template5" type="text/html">
+        <div class="ui-station-level-item">
+            <span class="ui-station-tag-name" data-bind="text:(TagName()+'：'),attr:{title:TagName}"></span>
+            <span class="ui-station-tag-value" data-bind="text:Value,attr:{title:Time}"></span>
+            <span class="ui-station-tag-unit" data-bind="text:Unit">m</span>
+        </div>
+    </script>
+</body>
+</html>

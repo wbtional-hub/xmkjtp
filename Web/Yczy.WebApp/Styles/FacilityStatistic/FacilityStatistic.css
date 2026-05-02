@@ -1,0 +1,21 @@
+﻿html, body {
+    width: 100%;
+    height: 100%;
+}
+
+text {
+    text-decoration:none !important;
+    /*font-size:12px !important;*/
+}
+
+.highcharts-drilldown-axis-label {
+    font-size:12px !important;
+}
+
+.ui-wrapper {
+    height: 100%;
+    width: 100%;
+    padding: 16px;
+    background-color: #f0f2f5;
+}
+

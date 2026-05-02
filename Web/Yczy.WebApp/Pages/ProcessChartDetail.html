@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>运行监测</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Color.css" rel="stylesheet" />
+    <link href="../Styles/Common/Form.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+    <link href="../Styles/ProcessChart/ProcessChartDetail.css" rel="stylesheet" />
+</head>
+<body>
+    <div id="main" class="ui-box">
+        <div class="ui-left-box" data-bind="template: {name: 'custom-template', foreach: Items, as: 'item'}"></div>
+        <div class="ui-main-box"></div>
+    </div>
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Plugins/Knockout/knockout.debug.js"></script>
+    <script src="../Scripts/Plugins/Knockout/knockout.mapping-2.4.1.debug.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/ProcessChartDetail.js"></script>
+    <script id="custom-template" type="text/html">
+        <fieldset class="ui-fieldset">
+            <legend class="ui-legend" data-bind="text:GroupName"></legend>
+            <div data-bind="template: { name: 'two-template', foreach: Data, as: 'sensor' }"></div>
+        </fieldset>
+    </script>
+    <script id="two-template" type="text/html">
+        <div class="ui-left-row" data-bind="click:view">
+            <span class="ui-left-label" data-bind="text:TagName"></span>
+            <span class="ui-left-value" data-bind="text:Value"></span>
+            <span class="ui-left-unit" data-bind="text:Unit"></span>
+        </div>
+    </script>
+</body>
+</html>

@@ -1,0 +1,167 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>编辑数据权限</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Common/Form.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+    <style type="text/css">
+
+        #box {
+            width:670px;
+            margin:10px auto;
+        }
+
+        .ui-layout {
+            border-collapse: collapse;
+        }
+
+            .ui-layout th {
+                background-color: #bbe1ff;
+                padding: 5px;
+                border: solid 1px gray;
+                text-align: center;
+                color: #024579;
+                font-weight:bold;
+            }
+
+            .ui-layout td {
+                padding: 5px;
+                border: solid 1px gray;
+                text-align: center;
+                color: #024579;
+            }
+
+        .ui-layout-group {
+            width: 220px;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+        }
+    </style>
+</head>
+<body>
+    <div class="ui-page-loading"></div>
+    <div id="wrapper">
+        <form id="mainForm" class="ui-form">
+             <div id="box">
+
+             </div>
+        </form>
+    </div>
+    <div id="toolbar" class="ui-toolbar">
+        <div class="ui-toolbar-options">
+            <div class="ui-space">
+                <div class="ui-space-item">
+                    <a id="openFactoryLevelPermission" href="javascript:void(0);" class="btn" data-options="">开启厂级权限</a>
+                </div>
+                <div class="ui-space-item">
+                    <a id="openOperationPermission" href="javascript:void(0);" class="btn" data-options="">开启运营权限</a>
+                </div>
+                <div class="ui-space-item">
+                    <a id="close" href="javascript:void(0);" class="btn" data-options="">关 闭</a>
+                </div>
+                <div class="ui-space-item">
+                    <a id="btnReset" href="javascript:void(0);" class="btn" data-options="">重 置</a>
+                </div>
+                <div class="ui-space-item">
+                    <a id="save" href="javascript:void(0);" class="btn btn-primary" data-options="">保 存</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/DataPermissionEdit.js"></script>
+    <script id="firstTemplate" type="text/html">
+        <table class="ui-layout" cellpadding="0" cellspacing="0" border="0">
+            <tr class="ui-layout-row">
+                <th class="ui-layout-group" rowspan="2">
+                    分组名称
+                </th>
+                <th rowspan="2">
+                    <input class="ui-check-all" type="checkbox" />是否可看
+                </th>
+                <th colspan="2">
+                    接收一级报警<br />(特别严重)
+                </th>
+                <th colspan="2">
+                    接收二级报警<br />(严重)
+                </th>
+                <th colspan="2">
+                    接收三级报警<br />(较重)
+                </th>
+                <th colspan="2">
+                    恒值报警<br />(特别严重)
+                </th>
+            </tr>
+            <tr class="ui-layout-row">
+                <th style="color:orange">
+                    短信
+                </th>
+                <th style="color:green">
+                    微信
+                </th>
+                <th style="color:orange">
+                    短信
+                </th>
+                <th style="color:green">
+                    微信
+                </th>
+                <th style="color:orange">
+                    短信
+                </th>
+                <th style="color:green">
+                    微信
+                </th>
+                <th style="color:orange">
+                    短信
+                </th>
+                <th style="color:green">
+                    微信
+                </th>
+            </tr>
+            {0}
+        </table>
+    </script>
+    <script id="secondTemplate" type="text/html">
+        <tr id="row{1}" class="ui-data-row" station="{2}" group="{3}" user="{4}">
+            <td>{0}</td>
+            <td>
+                <input class="ui-layout-enable" type="checkbox" />
+            </td>
+            <td style="background-color:#e0d064;">
+                <input class="ui-layout-cb ui-layout-one" type="checkbox" disabled="disabled" title="接收一级短信报警" />
+            </td>
+            <td style="background-color: #74e685;">
+                <input class="ui-layout-cb ui-layout-four" type="checkbox" disabled="disabled" title="接收一级微信报警" />
+            </td>
+            <td style="background-color:#e0d064;">
+                <input class="ui-layout-cb ui-layout-two" type="checkbox" disabled="disabled" title="接收二级短信报警" />
+            </td>
+            <td style="background-color: #74e685;">
+                <input class="ui-layout-cb ui-layout-five" type="checkbox" disabled="disabled" title="接收二级微信报警" />
+            </td>
+            <td style="background-color:#e0d064;">
+                <input class="ui-layout-cb ui-layout-three" type="checkbox" disabled="disabled" title="接收三级短信报警" />
+            </td>
+            <td style="background-color: #74e685;">
+                <input class="ui-layout-cb ui-layout-six" type="checkbox" disabled="disabled" title="接收三级微信报警" />
+            </td>
+            <td style="background-color:#e0d064;">
+                <input class="ui-layout-cb ui-layout-seven" type="checkbox" disabled="disabled" title="接收恒值短信报警" />
+            </td>
+            <td style="background-color: #74e685;">
+                <input class="ui-layout-cb ui-layout-eight" type="checkbox" disabled="disabled" title="接收恒值微信报警" />
+            </td>
+        </tr>
+    </script>
+</body>
+</html>

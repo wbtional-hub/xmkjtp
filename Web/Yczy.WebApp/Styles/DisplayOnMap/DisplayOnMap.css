@@ -1,0 +1,436 @@
+﻿
+/*mark图标*/
+.ui-map-mark {
+    width: 25px;
+    height: 41px;
+}
+
+.ui-map-mark-normal {
+    background: url(Images/Icons/green.png) no-repeat center;
+}
+
+.ui-map-mark-notinstalled {
+    background: url(Images/Icons/violet.png) no-repeat center;
+}
+
+.ui-map-mark-abnormal {
+    background: url(Images/Icons/gold.png) no-repeat center;
+}
+
+.ui-map-mark-abnormal .ui-map-mark-text {
+    color:#4d4d4d;
+}
+
+.ui-map-mark-malfunctioning {
+    background: url(Images/Icons/red.png) no-repeat center;
+}
+
+.ui-map-mark-scrapped {
+    background: url(Images/Icons/black.png) no-repeat center;
+}
+
+.ui-map-mark-text {
+    display: block;
+    height:20px;
+    line-height:20px;
+    margin-top:5px;
+    text-align: center;
+    color: white;
+    font: 12px/16px '微软雅黑','宋体';
+}
+
+.wrapper {
+    width: 100%;
+    height: 100%;
+}
+
+.ui-popup-box {
+    overflow: hidden;
+}
+
+.ui-popup-col-one {
+    float: left;
+    width: 200px;
+    margin-right: 15px;
+}
+
+.ui-popup-col-two {
+    float: left;
+    position: relative;
+}
+
+/*图例*/
+.ui-legend {
+    position: absolute;
+    z-index: 999;
+    bottom: 30px;
+    right: 10px;
+    width: 220px;
+    height: auto;
+    border: solid 1px #ccc;
+    background-color: rgba(255,255,255,0.8);
+    overflow:auto;
+}
+
+.ui-legend-wrapper {
+    position: relative;
+    width:100%;
+    height:100%;
+    padding-top:40px;
+}
+.ui-legend-title {
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height: 40px;
+    padding: 5px;
+    line-height: 30px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    border-bottom: solid 1px #ccc;
+}
+
+.ui-legend-body {
+    width:100%;
+    height:100%;
+    padding: 10px;
+    overflow:auto;
+}
+
+.ui-legend-item {
+    margin: 5px 0;
+    overflow: hidden;
+}
+
+.ui-legend-item-icon {
+    float: left;
+    display: block;
+    width: 25px;
+    height: 41px;
+    padding-top: 5px;
+    text-align: center;
+    color: white;
+    font: 12px/16px '微软雅黑','宋体';
+}
+
+.ui-legend-item-icon-notinstalled {
+    background: url(Images/Icons/violet.png) no-repeat center;
+}
+.ui-legend-item-icon-normal {
+    background: url(Images/Icons/green.png) no-repeat center;
+}
+.ui-legend-item-icon-abnormal {
+    color:black;
+    background: url(Images/Icons/gold.png) no-repeat center;
+}
+
+.ui-legend-item-icon-malfunctioning {
+    background: url(Images/Icons/red.png) no-repeat center;
+}
+.ui-legend-item-icon-scrapped {
+    background: url(Images/Icons/black.png) no-repeat center;
+}
+
+.ui-legend-item-text {
+    float: left;
+    display: block;
+    margin-left: 10px;
+    height: 20px;
+    line-height: 20px;
+    margin-top: 5px;
+}
+
+.ui-legend-item input[type="checkbox"] {
+    vertical-align:middle;
+}
+
+.ui-legend-splitter {
+    overflow:hidden;
+    border-bottom:dotted 2px #ccc;
+    margin:5px 0;
+}
+
+.ui-legend-collapse:link,.ui-legend-collapse:visited {
+    position:absolute;
+    left:10px;
+    top:10px;
+    display:block;
+    width:20px;
+    height:20px;
+    background:url(Images/collapse.png) no-repeat center;
+}
+
+.ui-legend-collapse:hover {
+    opacity:0.8;
+}
+
+/*图例缩略图*/
+.ui-legend-remark {
+    position: absolute;
+    z-index: 999;
+    bottom: 30px;
+    right: 0;
+    width: 80px;
+    height: 42px;
+    border: solid 1px #ccc;
+    background-color: rgba(255,255,255,0.8);
+    overflow:auto;
+    cursor:pointer;
+}
+.ui-legend-title-special {
+    border-bottom:none;
+}
+.ui-legend-expand:link, .ui-legend-expand:visited {
+    float:left;
+    display:block;
+    width:20px;
+    height:20px;
+    margin-top:5px;
+    background:url(Images/expand.png) no-repeat center;
+}
+
+.ui-legend-expand:hover {
+    opacity:0.8;
+}
+
+/*聚合帮助*/
+.ui-clusterhelp {
+    position: absolute;
+    z-index: 999;
+    bottom: 10px;
+    left: 10px;
+    width: 220px;
+   /* height: 400px;*/
+    border: solid 1px #ccc;
+    background-color: rgba(255,255,255,0.8);
+    overflow:auto;
+}
+
+.ui-clusterhelp-wrapper {
+    position: relative;
+    width:100%;
+    height:100%;
+    padding-top:40px;
+}
+
+.ui-clusterhelp-title {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 40px;
+    padding: 5px;
+    line-height: 30px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    border-bottom: solid 1px #ccc;
+}
+
+.ui-clusterhelp-collapse:link, .ui-clusterhelp-collapse:visited {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    display: block;
+    width: 20px;
+    height: 20px;
+    background: url(Images/expand.png) no-repeat center;
+}
+
+.ui-clusterhelp-collapse:hover {
+    opacity:0.8;
+}
+
+.ui-clusterhelp-body {
+    width: 100%;
+    height: 100%;
+    padding: 10px;
+    overflow: auto;
+    font-size:13px;
+}
+
+.ui-clusterhelp-abstract {
+    text-indent:2em;
+}
+
+.ui-clusterhelp-row {
+    margin:6px 0;
+    overflow:hidden;
+    clear:both;
+}
+
+    .ui-clusterhelp-row:last-child {
+        margin-bottom:0;
+    }
+
+.ui-clusterhelp-icon {
+    float:left;
+    position:static;
+    width: 40px;
+    height: 40px;
+    overflow:hidden;
+}
+.ui-clusterhelp-text {
+    float:left;
+    margin-top:10px;
+    margin-left:10px;
+}
+
+/*聚合帮助缩略图*/
+.ui-clusterhelp-remark {
+    position: absolute;
+    z-index: 999;
+    bottom: 10px;
+    left: 0;
+    width: 110px;
+    height: 42px;
+    border: solid 1px #ccc;
+    background-color: rgba(255,255,255,0.8);
+    overflow:auto;
+    cursor:pointer;
+}
+.ui-clusterhelp-title-special {
+    border-bottom:none;
+}
+.ui-clusterhelp-expand:link, .ui-clusterhelp-expand:visited {
+    float:right;
+    display:block;
+    width:20px;
+    height:20px;
+    margin-top:5px;
+    background:url(Images/collapse.png) no-repeat center;
+}
+
+.ui-clusterhelp-expand:hover {
+    opacity:0.8;
+}
+
+.ui-toolbar-view:link, .ui-toolbar-view:visited {
+    color: #0e89f5;
+}
+
+.ui-facility-toolbar {
+    margin-top:0;
+}
+
+.ui-btn:link, .ui-btn:visited {
+    height: 24px;
+    line-height: 24px;
+    font-size: 12px;
+    color: #0e89f5;
+}
+
+.ui-btn:hover {
+    color: #009cf9;
+    opacity: .8;
+}
+
+.ui-facility-title {
+    width: 195px;
+    overflow: hidden;
+    height: 26px;
+    line-height: 26px;
+    font-size: 14px;
+    color: #4d4d4d;
+    height: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.ui-facility-item {
+    position:relative;
+    width: 195px;
+    overflow: hidden;
+    font-size: 12px;
+    color: #4d4d4d;
+    height: 19px;
+    line-height: 19px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.ui-facility-item-right {
+    position:absolute;
+    right:0;
+    top:0;
+    display:block;
+    width:40%;
+    height: 20px;
+    text-align:right;
+}
+
+.ui-btn-view:link, .ui-btn-view:visited {
+    padding-left: 18px;
+    background: url(Images/view.png) no-repeat left center;
+}
+
+.ui-btn-edit:link, .ui-btn-edit:visited {
+    padding-left: 18px;
+    background: url(Images/edit.png) no-repeat left center;
+}
+
+.ui-btn-delete:link, .ui-btn-delete:visited {
+    padding-left: 18px;
+    background: url(Images/delete.png) no-repeat left center;
+}
+
+.ui-facility-img {
+    width: 200px;
+    height: 150px;
+}
+
+.ui-category-021401 {
+    background: url(../Common/CategoryIcon/021401.png) no-repeat center;
+}
+.ui-category-021411 {
+    background: url(../Common/CategoryIcon/021411.png) no-repeat center;
+}
+.ui-category-021412 {
+    background: url(../Common/CategoryIcon/021412.png) no-repeat center;
+}
+.ui-category-021413 {
+    background: url(../Common/CategoryIcon/021413.png) no-repeat center;
+}
+.ui-category-021414 {
+    background: url(../Common/CategoryIcon/021414.png) no-repeat center;
+}
+.ui-category-021521 {
+    background: url(../Common/CategoryIcon/021521.png) no-repeat center;
+}
+.ui-category-021522 {
+    background: url(../Common/CategoryIcon/021522.png) no-repeat center;
+}
+.ui-category-021523 {
+    background: url(../Common/CategoryIcon/021523.png) no-repeat center;
+}
+.ui-category-021524 {
+    background: url(../Common/CategoryIcon/021524.png) no-repeat center;
+}
+.ui-category-021525 {
+    background: url(../Common/CategoryIcon/021525.png) no-repeat center;
+}
+.ui-category-021526 {
+    background: url(../Common/CategoryIcon/021526.png) no-repeat center;
+}
+.ui-category-021527 {
+    background: url(../Common/CategoryIcon/021527.png) no-repeat center;
+}
+.ui-category-021611 {
+    background: url(../Common/CategoryIcon/021611.png) no-repeat center;
+}
+.ui-category-021612 {
+    background: url(../Common/CategoryIcon/021612.png) no-repeat center;
+}
+.ui-category-021613 {
+    background: url(../Common/CategoryIcon/021613.png) no-repeat center;
+}
+
+
+
+
+

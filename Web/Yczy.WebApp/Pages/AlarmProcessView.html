@@ -1,0 +1,274 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>报警处理明细</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Common/Form.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="ui-page-loading"></div>
+    <div id="wrapper">
+        <form id="mainForm" class="ui-form">
+            <div class="ui-card">
+                <div class="ui-card-head">
+                    <div class="ui-card-head-title">报警信息</div>
+                </div>
+                <div class="ui-card-body">
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">标题</label>
+                            </div>
+                            <div class="control">
+                                <input id="Title" name="Title" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">报警时间</label>
+                            </div>
+                            <div class="control">
+                                <input id="Time" name="Time" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">厂站</label>
+                            </div>
+                            <div class="control">
+                                <input id="StationName" name="StationName" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">位号</label>
+                            </div>
+                            <div class="control">
+                                <input id="ParameterName" name="ParameterName" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">报警值</label>
+                            </div>
+                            <div class="control">
+                                <input id="ParameterValue" name="ParameterValue" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">参考值</label>
+                            </div>
+                            <div class="control">
+                                <input id="ReferenceValue" name="ReferenceValue" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="ui-card">
+                <div class="ui-card-head">
+                    <div class="ui-card-head-title">开始处理信息</div>
+                </div>
+                <div class="ui-card-body">
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label required">报警原因</label>
+                            </div>
+                            <div class="control">
+                                <input id="AlarmReason" name="AlarmReason" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label required">处理措施</label>
+                            </div>
+                            <div class="control">
+                                <input id="Measures" name="Measures" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label required">预计影响时段</label>
+                            </div>
+                            <div class="control">
+                                <input id="AffectedPeriod" name="AffectedPeriod" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label required">到场处理时间</label>
+                            </div>
+                            <div class="control">
+                                <input id="ArrivalTime" name="ArrivalTime" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label required">提交人</label>
+                            </div>
+                            <div class="control">
+                                <input id="ProcessingSubmitter" name="ProcessingSubmitter" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">提交时间</label>
+                            </div>
+                            <div class="control">
+                                <input id="ProcessingSubmittedTime" name="ProcessingSubmittedTime" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col1">
+                            <div class="field">
+                                <label class="label">汇报短信内容</label>
+                            </div>
+                            <div class="control multiline">
+                                <input id="ProcessingSmsContent" name="ProcessingSmsContent" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">是否短信通知</label>
+                            </div>
+                            <div class="control">
+                                <input id="ProcessingNotificatioStatus" name="ProcessingNotificatioStatus" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                            </div>
+                            <div class="control">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="ui-card">
+                <div class="ui-card-head">
+                    <div class="ui-card-head-title">完成处理信息</div>
+                </div>
+                <div class="ui-card-body">
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label required">处理结果</label>
+                            </div>
+                            <div class="control">
+                                <input id="ProcessedResult" name="ProcessedResult" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                            </div>
+                            <div class="control">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label required">造成影响</label>
+                            </div>
+                            <div class="control">
+                                <input id="Effect" name="Effect" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label required">处理完成时间</label>
+                            </div>
+                            <div class="control">
+                                <input id="ProcessedTime" name="ProcessedTime" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label required">提交人</label>
+                            </div>
+                            <div class="control">
+                                <input id="ProcessedSubmitter" name="ProcessedSubmitter" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">提交时间</label>
+                            </div>
+                            <div class="control">
+                                <input id="ProcessedSubmittedTime" name="ProcessedSubmittedTime" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col1">
+                            <div class="field">
+                                <label class="label">汇报短信内容</label>
+                            </div>
+                            <div class="control multiline">
+                                <input id="ProcessedSmsContent" name="ProcessedSmsContent" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">是否短信通知</label>
+                            </div>
+                            <div class="control">
+                                <input id="ProcessedNotificatioStatus" name="ProcessedNotificatioStatus" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                            </div>
+                            <div class="control">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="ui-hide">
+                <input type="hidden" name="Id" />
+                <input id="StationId" name="StationId" type="text" style="width:100%;" />
+            </div>
+        </form>
+    </div>
+    <div id="toolbar" class="ui-toolbar">
+        <div class="ui-toolbar-options">
+            <div class="ui-space">
+                <div class="ui-space-item">
+                    <a id="close" href="javascript:void(0);" class="btn" data-options="">关 闭</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/AlarmProcessView.js"></script>
+</body>
+</html>

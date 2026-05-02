@@ -1,0 +1,342 @@
+﻿@charset "utf-8";
+
+html, body {
+    height: 100%;
+}
+
+* {
+    box-sizing:border-box;
+}
+
+/* CSS Document */
+.login_background {
+    background: url(Images/login_sky/bg.png) no-repeat;
+    background-size: 100% 125%;
+    background-color: #081325;
+    width: 100%;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    font-size: 12px;
+    color: rgb(56, 57, 57);
+    font-family: 微软雅黑;
+    text-size-adjust: none;
+    height: 100%;
+}
+
+div, p {
+    margin: 0;
+    padding: 0;
+}
+
+input {
+    outline: none;
+}
+
+.waterbg {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.ui-bg {
+    position: fixed;
+    right: 0px;
+    bottom: 0px;
+    min-width: 100%;
+    min-height: 100%;
+    opacity: 0.4;
+    width: auto;
+    height: auto;
+    background: url(Images/bg.jpg) no-repeat;
+    background-size: 100% 100%;
+}
+
+#mpbg {
+    position: fixed;
+    right: 0px;
+    bottom: 0px;
+    min-width: 100%;
+    min-height: 100%;
+    height: auto;
+    width: auto;
+    opacity: 0.2;
+}
+
+source {
+    min-width: 100%;
+    min-height: 100%;
+    height: auto;
+    width: auto;
+}
+
+.box {
+    width: 416px;
+    height: 400px;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    margin: auto;
+    /*opacity: 0.6;*/
+}
+
+
+.waterlog {
+    position: relative;
+    width: 416px;
+    height:400px;
+    overflow: hidden;
+    background: url(Images/login_sky/sign_bg.png) no-repeat;
+    background-size: 100% 100%;
+}
+
+/*@media screen and (max-width: 1365px) {
+    .waterlog {
+        margin: 0% auto 0 auto;
+    }
+
+    .login_button {
+        padding: 24px 0 6% 0;
+    }
+}
+
+@media screen and (min-width: 1366px) and (max-width: 1599px) {
+    .waterlog {
+        margin: 0% auto 0 auto;
+    }
+}
+
+@media screen and (min-width: 1600px) and (max-width: 1919px) {
+    .waterlog {
+        margin: 0% auto 0 auto;
+        width: 460px;
+    }
+}
+
+@media screen and (min-width: 1920px) {
+    .waterlog {
+        margin: 7% auto 0 auto;
+        width: 500px;
+    }
+}*/
+
+.logintitle {
+    text-align: center;
+    padding-top: 7%;
+}
+
+.form-sign img {
+    width: 100%;
+}
+
+.login_username {
+    padding-top: 6%;
+    text-align: center;
+}
+
+.login_password {
+    padding-top: 4%;
+    text-align: center;
+}
+
+.login_tip {
+    position: relative;
+    padding-top: 4%;
+    text-align: center;
+}
+
+.login_button {
+    padding: 4% 0 0 0;
+    text-align: center;
+}
+
+.login_msg {
+    padding: 2% 0 3% 0;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+    font-size: 14px;
+    color: white;
+}
+
+.ui-red {
+    color: red;
+}
+
+.form-user {
+    height: 50px;
+    width: 70%;
+    border: none;
+    line-height: 50px;
+    background:transparent url(Images/icon-username.png) no-repeat 14px 8px;
+    border:solid 1px #09a6c4;
+    font-size: 19px;
+    padding-left: 60px;
+    color: #92f1fe;
+}
+
+.form-pass {
+    height: 50px;
+    width: 70%;
+    border: 0px solid;
+    line-height: 50px;
+    /*background: url(Images/login_sky/line55.png) no-repeat;*/
+    background:transparent url(Images/icon-password.png) no-repeat 14px 8px;
+    border:solid 1px #09a6c4;
+    font-size: 19px;
+    padding-left: 60px;
+    color: #92f1fe;
+}
+
+.form-code {
+    height: 50px;
+    width: 70%;
+    border: 0px solid;
+    line-height: 50px;
+    /*background: url(Images/login_sky/code_input.png) no-repeat;*/
+    background:transparent url(Images/icon-code.png) no-repeat 14px 8px;
+    border:solid 1px #09a6c4;
+    font-size: 19px;
+    padding-left: 60px;
+    color: #92f1fe;
+}
+
+.form-img {
+    position: absolute;
+    right: 67px;
+    top: 22px;
+    width:86px;
+    cursor: pointer;
+}
+
+.form-sign {
+    width: 70%;
+    padding:0;
+    border: 0px solid;
+    height:50px;
+    line-height: 50px;
+    /*background: url(Images/login_sky/button_bg.png) no-repeat;*/
+    border:solid 1px #09a6c4;
+    background-color:#08122e;
+    color: #92f1fe;
+    font-size: 22px;
+    background-size: 100% 100%;
+    cursor: pointer;
+}
+
+    .form-sign:hover {
+        opacity: 0.8;
+    }
+
+.login-bottom {
+    position: absolute;
+    width: 100%;
+    font-size: 12px;
+    text-align: center;
+    color: #92f1fe;
+    bottom: 2%;
+}
+
+.login_checkbox {
+    -webkit-appearance: none;
+    width: 16px;
+    height: 16px;
+    position: relative;
+    top: 6px;
+    background: url(Images/login_sky/no.png) no-repeat;
+    background-size: contain;
+}
+
+    .login_checkbox:checked {
+        background: url(Images/login_sky/yes.png) no-repeat;
+        background-size: contain;
+    }
+
+.QR_code {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    margin-top: 2%;
+}
+
+.QR_codeleft {
+    float: left;
+    width: 70%;
+}
+
+.QR_coderight {
+    float: right;
+    width: 20%;
+}
+
+.code_all {
+    width: 26%;
+    text-align: center;
+    float: left;
+    margin-right: 3%;
+}
+
+.code_img {
+    max-width: 100%;
+}
+
+.code_text {
+    color: #92f1fe;
+    font-size: 12px;
+}
+
+.login_text {
+    background: url(Images/text.png)
+}
+
+.remerber {
+    color: #92f1fe;
+    padding-left: 3px;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+.login_text_span {
+    color: #fff;
+    font-size: 26px;
+}
+
+.tops {
+    position: absolute;
+    top: 0;
+    left: 30px;
+    /*margin-left: 30px;*/
+    background: url(Images/login_sky/logo_all.png) no-repeat left;
+    height: 130px;
+    width: 500px;
+}
+
+.ui-app {
+    position:fixed;
+    height:155px;
+    right:0;
+    bottom:0;
+    overflow:hidden;
+}
+
+.ui-app-item {
+    float:left;
+    margin-right:20px;
+}
+
+.ui-app-code {
+    display:block;
+    width:130px;
+    height:130px;
+    border-radius:5px;
+}
+
+.ui-app-text {
+    text-align:center;
+    height:20px;
+    line-height:20px;
+    color:white;
+    font-size:13px;
+}

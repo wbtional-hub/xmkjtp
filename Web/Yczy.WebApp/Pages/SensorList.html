@@ -1,0 +1,138 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>管理传感器</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Common/Form.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+</head>
+<body id="wrapper" style="background-color: #f0f2f5;">
+    <div class="ui-page-loading"></div>
+    <div data-options="region:'west',split:false,border:false"
+         style="width:260px;padding: 10px 0 10px 10px;background-color: transparent;">
+        <table id="gridGeogname"></table>
+    </div>
+    <div data-options="region:'center',split:false,border:false" style="background-color:transparent;">
+        <div id="subLayout">
+            <div data-options="region:'north',split:false,border:false" style="height: 154px;padding: 10px;background-color: transparent;">
+                <div id="northBox" style="background-color: white; padding:0 10px;">
+                    <form class="ui-form" id="mainForm">
+                        <div class="row row-start">
+                            <div class="col3">
+                                <div class="field">
+                                    <label class="label">名称或编号</label>
+                                </div>
+                                <div class="control">
+                                    <input id="SensorKey" name="SensorKey" style="width:100%;" type="text" />
+                                </div>
+                            </div>
+                            <div class="col3">
+                                <div class="field">
+                                    <label class="label">数据类型</label>
+                                </div>
+                                <div class="control">
+                                    <input id="DataType" name="DataType" style="width:100%;" type="text" />
+                                </div>
+                            </div>
+                            <div class="col3">
+                                <div class="field">
+                                    <label class="label">是否启用</label>
+                                </div>
+                                <div class="control">
+                                    <input id="EnableAlarm" name="EnableAlarm" style="width:100%;" type="text" />
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="col3">
+                                <div class="field">
+                                    <label class="label">是否显示</label>
+                                </div>
+                                <div class="control">
+                                    <input id="IsDisplay" name="IsDisplay" style="width:100%;" type="text" />
+                                </div>
+                            </div>
+                            <div class="col3">
+                                <div class="field">
+                                </div>
+                                <div class="control">
+                                </div>
+                            </div>
+                            <div class="col3 search-button">
+                                <div class="ui-space">
+                                    <div class="ui-space-item">
+                                        <a class="btn" data-options="" href="javascript:void(0);" id="btnReset">重 置</a>
+                                    </div>
+                                    <div class="ui-space-item">
+                                        <a class="btn btn-primary" data-options="" href="javascript:void(0);" id="btnQuery">查 询</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="ui-hide">
+                            <input type="text" id="groupId" name="GroupId" />
+                            <input type="text" id="deviceId" name="deviceId" />
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div data-options="region:'center',split:false,border:false"
+                 style="padding:0 10px 10px; background-color:transparent;">
+                <table id="dg"></table>
+            </div>
+        </div>
+    </div>
+    <div class="ui-toolbar" id="toolbar">
+        <div id="title" class="ui-toolbar-title">传感器列表</div>
+        <div class="ui-toolbar-options">
+            <div class="ui-space">
+                <div class="ui-space-item">
+                    <a class="btn btn-primary" data-options="" href="javascript:void(0);" id="create">新 建</a>
+                </div>
+                <div class="ui-space-item">
+                    <a class="btn" data-options="" href="javascript:void(0);" id="view">查 看</a>
+                </div>
+                <div class="ui-space-item">
+                    <a class="btn" data-options="" href="javascript:void(0);" id="update">编 辑</a>
+                </div>
+                <div class="ui-space-item">
+                    <a class="btn" data-options="" href="javascript:void(0);" id="del">删 除</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="ui-grid-head" id="toolbarGeogname">
+        <div class="ui-grid-head-title">构筑物列表</div>
+        <div class="ui-grid-head-body">
+            <form id="formGeogname">
+                <div>
+                    <div class="ui-grid-head-row"><input id="treeDivision" type="text" style="width:100%;" /></div>
+                    <div class="ui-grid-head-row"><input id="geognameKey" name="Key" type="text" style="width:100%;" /></div>
+                </div>
+                <div class="ui-hide">
+                    <input type="text" id="DivisionId" name="DivisionId" value="" />
+                </div>
+            </form>
+        </div>
+    </div>
+    <div class="ui-hide">
+        <iframe id="download"></iframe>
+    </div>
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../scripts/sensorList.js" type="text/javascript"></script>
+    <script id="geognameTemplate" type="text/html">
+        <div class="ui-cell-box">
+            <div class="ui-cell-first">{0}</div>
+            <div class="ui-cell-second">{1}</div>
+        </div>
+    </script>
+</body>
+</html>

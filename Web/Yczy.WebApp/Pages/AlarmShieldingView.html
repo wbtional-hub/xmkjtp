@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>查看报警屏蔽</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Common/Form.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+</head>
+<body>
+    <div class="ui-page-loading"></div>
+    <div id="wrapper">
+        <form id="mainForm" class="ui-form">
+            <div class="ui-card-head">
+                <div class="ui-card-head-title">屏蔽信息</div>
+            </div>
+            <div class="ui-card">
+                <div class="ui-card-body">
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">厂站</label>
+                            </div>
+                            <div class="control">
+                                <input id="StationName" name="StationName" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">屏蔽事由</label>
+                            </div>
+                            <div class="control">
+                                <input id="ShieldingReason" name="ShieldingReason" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">屏蔽开始时间</label>
+                            </div>
+                            <div class="control">
+                                <input id="ShieldingStartTime" name="ShieldingStartTime" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">屏蔽结束时间</label>
+                            </div>
+                            <div class="control">
+                                <input id="ShieldingEndTime" name="ShieldingEndTime" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col1">
+                            <div class="field">
+                                <label class="label">屏蔽出水指标</label>
+                            </div>
+                            <div class="control">
+                                <input id="Indicators" name="Indicators" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col1">
+                            <div class="field">
+                                <label class="label">屏蔽汇报短信</label>
+                            </div>
+                            <div class="control multiline">
+                                <input id="ShieldingContent" name="ShieldingContent" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">屏蔽提交人</label>
+                            </div>
+                            <div class="control">
+                                <input id="ShieldingSubmitter" name="ShieldingSubmitter" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">屏蔽提交时间</label>
+                            </div>
+                            <div class="control">
+                                <input id="ShieldingSubmitTime" name="ShieldingSubmitTime" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="ui-card-head">
+                <div class="ui-card-head-title">解除信息</div>
+            </div>
+            <div class="ui-card">
+                <div class="ui-card-body">
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">解除事由</label>
+                            </div>
+                            <div class="control">
+                                <input id="UnshieldReason" name="UnshieldReason" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col1">
+                            <div class="field">
+                                <label class="label">解除汇报短信</label>
+                            </div>
+                            <div class="control multiline">
+                                <input id="UnshieldContent" name="UnshieldContent" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">解除提交人</label>
+                            </div>
+                            <div class="control">
+                                <input id="UnshieldSubmitter" name="UnshieldSubmitter" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">解除提交时间</label>
+                            </div>
+                            <div class="control">
+                                <input id="UnshieldSubmitTime" name="UnshieldSubmitTime" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col2">
+                            <div class="field">
+                                <label class="label">状态</label>
+                            </div>
+                            <div class="control">
+                                <input id="Status" name="Status" type="text" style="width:100%;" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+    <div id="toolbar" class="ui-toolbar">
+        <div class="ui-toolbar-options">
+            <div class="ui-space">
+                <div class="ui-space-item">
+                    <a id="close" href="javascript:void(0);" class="btn" data-options="">关 闭</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/moment.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/AlarmShieldingView.js"></script>
+</body>
+</html>

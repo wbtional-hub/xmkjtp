@@ -1,0 +1,122 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>一张图</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Fancybox/jquery.fancybox.min.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Leaflet/Leaflet.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/LeafletMarkerCluster/MarkerCluster.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/LeafletMarkerCluster/MarkerCluster.Default.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+    <link href="../Styles/DisplayOnMap/DisplayOnMap.css" rel="stylesheet" />
+</head>
+<body>
+    <div id="map" class="wrapper">
+    </div>
+    <!--图例-->
+    <div id="legend" class="ui-legend">
+        <div class="ui-legend-wrapper">
+            <div class="ui-legend-title"><span>图 例</span><a href="javascript:void(0);" class="ui-legend-collapse" title="折叠"></a></div>
+            <div class="ui-legend-body">
+                <div class="ui-legend-item"><span class="ui-legend-item-icon ui-legend-item-icon-normal">信</span><span class="ui-legend-item-text">正常的交通信号设施</span></div>
+                <div class="ui-legend-item"><span class="ui-legend-item-icon ui-legend-item-icon-abnormal">信</span><span class="ui-legend-item-text">异常的交通信号设施</span></div>
+                <div class="ui-legend-item"><span class="ui-legend-item-icon ui-legend-item-icon-malfunctioning">信</span><span class="ui-legend-item-text">故障的交通信号设施</span></div>
+                <div class="ui-legend-item"><span class="ui-legend-item-icon ui-legend-item-icon-scrapped">信</span><span class="ui-legend-item-text">报废的交通信号设施</span></div>
+                <div class="ui-legend-item"><span class="ui-legend-item-icon ui-legend-item-icon-notinstalled">信</span><span class="ui-legend-item-text">未安装的交通信号设施</span></div>
+                <div class="ui-legend-splitter"></div>
+                <div class="ui-legend-item"><span class="ui-legend-item-icon ui-legend-item-icon-normal">电</span><span class="ui-legend-item-text">正常的监控电子眼</span></div>
+                <div class="ui-legend-item"><span class="ui-legend-item-icon ui-legend-item-icon-abnormal">电</span><span class="ui-legend-item-text">异常的监控电子眼</span></div>
+                <div class="ui-legend-item"><span class="ui-legend-item-icon ui-legend-item-icon-malfunctioning">电</span><span class="ui-legend-item-text">故障的监控电子眼</span></div>
+                <div class="ui-legend-item"><span class="ui-legend-item-icon ui-legend-item-icon-scrapped">电</span><span class="ui-legend-item-text">报废的监控电子眼</span></div>
+                <div class="ui-legend-item"><span class="ui-legend-item-icon ui-legend-item-icon-notinstalled">电</span><span class="ui-legend-item-text">未安装的监控电子眼</span></div>
+                <div class="ui-legend-splitter"></div>
+                <div class="ui-legend-item"><span class="ui-legend-item-icon ui-legend-item-icon-normal">屏</span><span class="ui-legend-item-text">正常的道路信息显示屏</span></div>
+                <div class="ui-legend-item"><span class="ui-legend-item-icon ui-legend-item-icon-abnormal">屏</span><span class="ui-legend-item-text">异常的道路信息显示屏</span></div>
+                <div class="ui-legend-item"><span class="ui-legend-item-icon ui-legend-item-icon-malfunctioning">屏</span><span class="ui-legend-item-text">故障的道路信息显示屏</span></div>
+                <div class="ui-legend-item"><span class="ui-legend-item-icon ui-legend-item-icon-scrapped">屏</span><span class="ui-legend-item-text">报废的道路信息显示屏</span></div>
+                <div class="ui-legend-item"><span class="ui-legend-item-icon ui-legend-item-icon-notinstalled">屏</span><span class="ui-legend-item-text">未安装的道路信息显示屏</span></div>
+            </div>
+        </div>
+    </div>
+    <div class="ui-legend-remark ui-hide">
+        <div class="ui-legend-title ui-legend-title-special"><span>图 例</span><a href="javascript:void(0);" class="ui-legend-expand" title="展开"></a></div>
+    </div>
+    <!--聚合说明-->
+    <div class="ui-clusterhelp">
+        <div class="ui-clusterhelp-wrapper">
+            <div class="ui-clusterhelp-title"><span>聚合说明</span><a href="javascript:void(0);" class="ui-clusterhelp-collapse" title="折叠"></a></div>
+            <div class="ui-clusterhelp-body">
+                <div class="ui-clusterhelp-abstract">为加快地图显示速度，位置临近的点聚合在一起显示，并根据聚合的点的数量级显示为不同颜色的图标，图标中心的数字即为聚合的点的数量。各图标含义如下：</div>
+                <div>
+                    <div class="ui-clusterhelp-row">
+                        <div class="marker-cluster marker-cluster-small ui-clusterhelp-icon"><div></div></div>
+                        <div class="ui-clusterhelp-text">聚合点数2-9个</div>
+                    </div>
+                    <div class="ui-clusterhelp-row">
+                        <div class="marker-cluster marker-cluster-medium ui-clusterhelp-icon"><div></div></div>
+                        <div class="ui-clusterhelp-text">聚合点数10-99个</div>
+                    </div>
+                    <div class="ui-clusterhelp-row">
+                        <div class="marker-cluster marker-cluster-large ui-clusterhelp-icon"><div></div></div>
+                        <div class="ui-clusterhelp-text">聚合点数100-999个</div>
+                    </div>
+                    <div class="ui-clusterhelp-row">
+                        <div class="marker-cluster marker-cluster-verylarge ui-clusterhelp-icon"><div></div></div>
+                        <div class="ui-clusterhelp-text">聚合点数1000-9999个</div>
+                    </div>
+                    <div class="ui-clusterhelp-row">
+                        <div class="marker-cluster marker-cluster-upperlimit ui-clusterhelp-icon"><div></div></div>
+                        <div class="ui-clusterhelp-text">聚合点数多于9999个</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="ui-clusterhelp-remark ui-hide">
+        <div class="ui-clusterhelp-title ui-clusterhelp-title-special"><span>聚合说明</span><a href="javascript:void(0);" class="ui-clusterhelp-expand" title="展开"></a></div>
+    </div>
+
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Plugins/Fancybox/jquery.fancybox.min.js"></script>
+    <script src="../Scripts/Plugins/Leaflet/leaflet.js"></script>
+    <script src="../Scripts/Plugins/Leaflet/wicket.js"></script>
+    <script src="../Scripts/Plugins/Leaflet/mapConfig.js"></script>
+    <script src="../Scripts/Plugins/LeafletMarkerCluster/MarkerClusterGroup.js"></script>
+    <script src="../Scripts/Plugins/LeafletMarkerCluster/MarkerCluster.js"></script>
+    <script src="../Scripts/Plugins/LeafletMarkerCluster/MarkerOpacity.js"></script>
+    <script src="../Scripts/Plugins/LeafletMarkerCluster/DistanceGrid.js"></script>
+    <script src="../Scripts/Plugins/LeafletMarkerCluster/MarkerCluster.QuickHull.js"></script>
+    <script src="../Scripts/Plugins/LeafletMarkerCluster/MarkerCluster.Spiderfier.js"></script>
+    <script src="../Scripts/Plugins/LeafletMarkerCluster/MarkerClusterGroup.Refresh.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/Daqing.js"></script>
+    <script src="../Scripts/DisplayOnMap.js"></script>
+    <script id="temp" type="text/html">
+        <div class="ui-popup-box">
+            <div class="ui-popup-col-one">
+                <img class="ui-facility-img" src="{7}" onerror="DisplayOnMap.loadImgError(this);" alt="{0}" />
+            </div>
+            <div class="ui-popup-col-two">
+                <div class="ui-facility-title" title="{0}">{0}</div>
+                <div class="ui-facility-item">所在区划：{1}</div>
+                <div class="ui-facility-item">所在地名：{2}</div>
+                <div class="ui-facility-item">设施类别：{3}</div>
+                <div class="ui-facility-item">所在方位：{4} <span class="ui-facility-item-right">顺序码：{5}</span></div>
+                <div class="ui-facility-item">建设年份：{6}年 <span class="ui-facility-item-right">状态：{9}</span></div>
+                <div class="ui-facility-toolbar">
+                    <a class="ui-btn ui-btn-view" href="javascript:void(0);" data="{8}" val="{0}">查看</a>
+                    <a class="ui-btn ui-btn-edit" href="javascript:void(0);" data="{8}" val="{0}">编辑</a>
+                    <a class="ui-btn ui-btn-delete" href="javascript:void(0);" data="{8}" val="{0}">删除</a>
+                </div>
+            </div>
+        </div>
+    </script>
+</body>
+</html>

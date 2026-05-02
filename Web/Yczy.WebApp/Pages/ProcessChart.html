@@ -1,0 +1,111 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>工艺流程图</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Color.css" rel="stylesheet" />
+    <link href="../Styles/Common/Form.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+    <link href="../Styles/ProcessChart/ProcessChart.css" rel="stylesheet" />
+</head>
+<body>
+    <div id="main">
+        <div data-options="region:'west',split:true,noheader:true,border:false" style="width:200px;">
+            <div class="ui-west">
+                <div class="ui-west-top"><input id="stationList" type="text" style="width:100%;" /></div>
+                <div class="ui-west-main">
+                    <ul id="tree" data-options="url:'',method:'get',animate:true"></ul>
+                </div>
+            </div>
+            <div id="dropdownModule" class="ui-station-content">
+                <div class="ui-station-row">
+                    <div class="ui-station-column">
+                        <span class="ui-station-header">福建厦门思明区</span>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="350201">前埔水质净化厂</a>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="350202">筼筜水质净化厂</a>
+                    </div>
+                    <div class="ui-station-column">
+                        <span class="ui-station-header">福建厦门湖里区</span>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="350213">高崎水质净化厂</a>
+                    </div>
+                    <div class="ui-station-column">
+                        <span class="ui-station-header">福建厦门海沧区</span>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="350205">海沧水质净化厂</a>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="350211">马銮湾水质净化厂</a>
+                    </div>
+                </div>
+                <div class="ui-station-row">
+                    <div class="ui-station-column">
+                        <span class="ui-station-header">福建厦门集美区</span>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="350203">集美水质净化厂</a>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="350204">杏林水质净化厂</a>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="350212">前场水质净化厂</a>
+                    </div>
+                    <div class="ui-station-column">
+                        <span class="ui-station-header">福建厦门同安区</span>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="350206">同安水质净化厂</a>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="350210">西柯水质净化厂</a>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="350215">洪塘水质净化厂</a>
+                    </div>
+                    <div class="ui-station-column">
+
+                        <span class="ui-station-header">福建厦门翔安区</span>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="350207">翔安水质净化厂</a>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="350209">澳头水质净化厂</a>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="350208">新圩水质净化厂</a>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="350216">内田水质净化厂</a>
+                    </div>
+                </div>
+
+                <div class="ui-station-row">
+                    <div class="ui-station-column">
+                        <span class="ui-station-header">福建泉州</span>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="350501">城东水质净化厂</a>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="350502">东海水质净化厂</a>
+                    </div>
+                    <div class="ui-station-column">
+                        <span class="ui-station-header">福建南平</span>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="350701">马厂洲水质净化厂</a>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="350702">江源水质净化厂</a>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="350704">建瓯水质净化厂</a>
+                    </div>
+                    <div class="ui-station-column">
+                        <span class="ui-station-header">河南平顶山</span>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="410401">平顶山第一污水处理厂</a>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="410402">平顶山第二污水处理厂</a>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="410403">平顶山第三污水处理厂</a>
+                    </div>
+                </div>
+
+                <div class="ui-station-row">
+                    <div class="ui-station-column">
+                        <span class="ui-station-header">河南新乡</span>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="410701">骆驼湾污水厂</a>
+                    </div>
+                    <div class="ui-station-column">
+                        <span class="ui-station-header">河北唐山</span>
+                        <a href="javascript:void(0);" class="ui-station-link" stationId="130201">乐亭污水厂</a>
+                    </div>
+                    <div class="ui-station-column">
+                       
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div data-options="region:'center',title:'',noheader:true,border:false,cls:'center-panel'">
+            <iframe class="ui-iframe" id="page"></iframe>
+        </div>
+    </div>
+
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/ProcessChart.js"></script>
+</body>
+</html>

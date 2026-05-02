@@ -1,0 +1,599 @@
+﻿body {
+    line-height: 20px;
+    font: 14px Helvetica Neue,Helvetica,PingFang SC,Tahoma,Arial,sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+.ui-hide, span.ui-hide, img.ui-hide {
+    display: none;
+}
+
+.ui-red {
+    color: red;
+}
+
+.ui-iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/*滚动条*/
+
+::-webkit-scrollbar {
+    width: 5px;
+    height: 5px;
+    background-color: #1C2E40;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #ACACAC;
+    border-radius: 2px;
+}
+
+    ::-webkit-scrollbar-thumb:hover {
+        background-color: rgba(172,172,172,0.9);
+    }
+
+
+/*多媒体播放*/
+div.fancybox-slide--iframe .fancybox-content {
+    width: 642px;
+    height: 432px;
+    max-width: 80%;
+    max-height: 80%;
+    margin: 0;
+}
+
+.ui-row {
+    margin-bottom: 10px;
+}
+
+.dialog-button {
+    text-align: center;
+}
+
+.l-btn-text, .menu-text, .menu-text span {
+    font-size: 14px;
+}
+
+
+.ui-navBox {
+    float: left;
+    margin-top:21px;
+    overflow: hidden;
+}
+
+.ui-list-fleft {
+    display: block;
+    overflow: hidden;
+}
+
+.ui-item-fleft {
+    display: block;
+    float: left;
+    white-space: nowrap;
+}
+
+.ui-logoBox {
+    float: left;
+    width: 208px;
+    height: 64px;
+    background-color: #001529;
+}
+
+.ui-logoImg {
+    display: block;
+    width: 32px;
+    margin: 16px auto 0;
+}
+
+.ui-systemName {
+    display: block;
+    color: #fff;
+    height: 64px;
+    line-height: 64px;
+    text-align: left;
+    font-size: 17px;
+    font-weight: 600;
+    padding-left: 40px;
+    background: url(Images/logo32.png) no-repeat 3px 16px;
+}
+
+.ui-link-expand:link, .ui-link-expand:visited {
+    display: block;
+    width: 20px;
+    height: 20px;
+    /* border-top: solid 2px transparent;
+    border-bottom: solid 2px transparent;*/
+    margin-left: 20px;
+    background: url(Images/collapse.png) no-repeat center;
+}
+
+.ui-link-collapse:link, .ui-link-collapse:visited {
+    display: block;
+    width: 20px;
+    height: 20px;
+    margin-left: 20px;
+    background: url(Images/expand.png) no-repeat center;
+}
+
+.ui-link-expand:hover, .ui-link-collapse:hover {
+    opacity: 0.6;
+}
+
+.ui-link-home:link, .ui-link-home:visited {
+    display: block;
+    width: 20px;
+    height: 20px;
+    margin-top: 12px;
+    margin-left: 20px;
+    background: url(Images/home.png) no-repeat center;
+}
+
+.ui-link-home:hover {
+    opacity: 0.6;
+}
+
+.ui-userinfoBox {
+    float: right;
+    margin-top:9px;
+    overflow: hidden;
+}
+
+.ui-username:link, .ui-username:visited {
+    color: white;
+}
+
+.ui-username .m-btn-downarrow,
+.ui-username .s-btn-downarrow {
+    background: url(Images/menu_arrows_white.png) no-repeat 0 center;
+}
+
+.ui-username:hover {
+    color: black;
+}
+
+.ui-username.m-btn-plain-active:link,
+.ui-username.m-btn-plain-active:visited {
+    color: black;
+}
+
+.ui-username.m-btn-plain-active .m-btn-downarrow,
+.ui-username.m-btn-plain-active .s-btn-downarrow {
+    background: url(../Plugins/Easyui/images/menu_arrows.png) no-repeat 0 center;
+}
+
+
+/*面包屑*/
+.ui-breadcrumb {
+    box-sizing: border-box;
+    height: 22px;
+    line-height: 22px;
+    /*margin-top: 5px;*/
+    padding-left: 10px;
+    color: rgba(255,255,255,.75);
+    font-size: 14px;
+}
+
+    .ui-breadcrumb .ui-breadcrumb-link-first {
+        padding-left: 18px;
+        background: url(Images/home.png) no-repeat left center;
+        cursor:pointer;
+    }
+
+    .ui-breadcrumb a:link, .ui-breadcrumb a:visited {
+        color: rgba(255,255,255,.75);
+        transition: color .3s;
+        font-size: 14px;
+    }
+
+.ui-breadcrumb-separator {
+    margin: 0 6px;
+    color: rgba(255,255,255,.75);
+}
+
+.ui-breadcrumb > span:last-child {
+    color: rgba(255,255,255,.95);
+}
+
+    .ui-breadcrumb > span:last-child a:link, .ui-breadcrumb > span:last-child a:visited {
+        color: rgba(255,255,255,.95);
+    }
+
+    .ui-breadcrumb > span:last-child .ui-breadcrumb-separator {
+        display: none;
+    }
+/*消息*/
+.ui-link-message:link, .ui-link-message:visited {
+    position: relative;
+    display: block;
+    width: 22px;
+    height: 46px;
+    border-top: solid 2px transparent;
+    border-bottom: solid 2px transparent;
+    margin-right: 30px;
+    background: url(Images/noMessage.png) no-repeat center;
+}
+
+.ui-link-message:hover {
+    border-top-color: #20222a;
+}
+
+/*未读消息数*/
+.ui-link-messagecount {
+    position: absolute;
+    top: 3px;
+    left: 10px;
+    min-width: 16px;
+    height: 20px;
+    line-height: 20px;
+    background-color: red;
+    color: white;
+    text-align: center;
+    border-radius: 20px;
+    font-size: 11px;
+    padding: 0 2px;
+}
+
+/*帮助*/
+.ui-link-help:link, .ui-link-help:visited {
+    display: block;
+    width: 22px;
+    height: 46px;
+    border-top: solid 2px transparent;
+    border-bottom: solid 2px transparent;
+    margin-right: 30px;
+    background: url(Images/help.png) no-repeat center;
+}
+
+.ui-link-help:hover {
+    border-top-color: #20222a;
+}
+
+
+.ui-link-username:link, .ui-link-username:visited {
+    display: block;
+    height: 46px;
+    line-height: 46px;
+    border-top: solid 2px transparent;
+    border-bottom: solid 2px transparent;
+    margin-right: 30px;
+    color: #333;
+}
+
+.ui-link-username:hover {
+    border-top-color: #20222a;
+}
+
+.ui-lastItem {
+    padding-top: 10px;
+    margin-right: 20px;
+}
+
+/*左边菜单*/
+.panel-title, .tree-title {
+    font-size: 14px;
+}
+
+.panel-tool {
+    right: 15px;
+}
+
+    .panel-tool a:hover {
+        background-color: transparent;
+        opacity: 1;
+    }
+
+.sidemenu .accordion-header .panel-title {
+    height: 50px;
+    line-height: 51px;
+    color: rgba(255,255,255,0.65);
+    font-size: 14px;
+    padding-left: 46px;
+}
+
+.sidemenu .accordion-header.accordion-header-selected .panel-title {
+    color: #fff;
+}
+
+    .sidemenu .accordion-header.accordion-header-selected .panel-title .panel-tool a {
+        opacity: 1;
+    }
+
+.sidemenu .accordion-body {
+}
+
+.tree-title {
+    padding-left: 8px;
+    color: rgba(255,255,255,0.65);
+}
+
+.tree-node-selected .tree-title {
+    padding-left: 16px;
+    color: rgba(255,255,255,1);
+}
+
+.tree-indent {
+    width: 37px;
+    border-right: 1px solid #fff;
+    border-color: rgba(255,255,255,0.4);
+    margin: 0;
+    height: 40px;
+    vertical-align: top;
+}
+
+.tree-file {
+    background: none;
+    width: 9px;
+    height: 9px;
+    border: 2px solid #001529;
+    border-color: transparent;
+    border-radius: 50%;
+}
+
+.tree-node-selected .tree-file {
+    border-color: #4F8AEC;
+}
+
+.tree-node-selected .tree-indent {
+    width: 30px;
+    border-right: none;
+}
+
+.accordion {
+    background-color: #001529;
+}
+
+.iconPng {
+    height: 51px;
+    width: 24px;
+    top: 0;
+    margin-top: 0;
+}
+
+.icon-device {
+    background: url(Images/icon-device.png) no-repeat left center;
+    background-size: 22px 22px;
+}
+
+.icon-workorder {
+    background: url(Images/icon-workorder.png) no-repeat left center;
+    background-size: 22px 22px;
+}
+
+.icon-info {
+    background: url(Images/icon-info.png) no-repeat left center;
+    background-size: 22px 22px;
+}
+
+.icon-infoCheck {
+    background: url(Images/icon-infoCheck.png) no-repeat left center;
+    background-size: 22px 22px;
+}
+
+.icon-infoService {
+    background: url(Images/icon-infoService.png) no-repeat left center;
+    background-size: 22px 22px;
+}
+
+.icon-system {
+    background: url(Images/icon-system.png) no-repeat left center;
+    background-size: 22px 22px;
+}
+
+.icon-alarm {
+    background: url(Images/icon-alarm.png) no-repeat left center;
+    background-size: 22px 22px;
+}
+
+.sidemenu .accordion .accordion-header.accordion-header-selected .icon-device {
+    background: url(Images/icon-deviceSelect.png) no-repeat center center;
+    background-size: 22px 22px;
+}
+
+.sidemenu .accordion .accordion-header.accordion-header-selected .icon-workorder {
+    background: url(Images/icon-workorderSelect.png) no-repeat center center;
+    background-size: 22px 22px;
+}
+
+.sidemenu .accordion .accordion-header.accordion-header-selected .icon-info {
+    background: url(Images/icon-infoSelect.png) no-repeat center center;
+    background-size: 22px 22px;
+}
+
+.sidemenu .accordion .accordion-header.accordion-header-selected .icon-infoCheck {
+    background: url(Images/icon-infoCheckSelect.png) no-repeat center center;
+    background-size: 22px 22px;
+}
+
+.sidemenu .accordion .accordion-header.accordion-header-selected .icon-infoService {
+    background: url(Images/icon-infoServiceSelect.png) no-repeat center center;
+    background-size: 22px 22px;
+}
+
+.sidemenu .accordion .accordion-header.accordion-header-selected .icon-system {
+    background: url(Images/icon-systemSelect.png) no-repeat center center;
+    background-size: 22px 22px;
+}
+
+.sidemenu .accordion .accordion-header.accordion-header-selected .icon-alarm {
+    background: url(Images/icon-alarmSelect.png) no-repeat center center;
+    background-size: 22px 22px;
+}
+
+.sidemenu .accordion-header:hover .icon-device {
+    background: url(Images/icon-deviceSelect.png) no-repeat center center;
+    background-size: 22px 22px;
+}
+
+.sidemenu .accordion-header:hover .icon-workorder {
+    background: url(Images/icon-workorderSelect.png) no-repeat center center;
+    background-size: 22px 22px;
+}
+
+.sidemenu .accordion-header:hover .icon-info {
+    background: url(Images/icon-infoSelect.png) no-repeat center center;
+    background-size: 22px 22px;
+}
+
+.sidemenu .accordion-header:hover .icon-infoCheck {
+    background: url(Images/icon-infoCheckSelect.png) no-repeat center center;
+    background-size: 22px 22px;
+}
+
+.sidemenu .accordion-header:hover .icon-infoService {
+    background: url(Images/icon-infoServiceSelect.png) no-repeat center center;
+    background-size: 22px 22px;
+}
+
+.sidemenu .accordion-header:hover .icon-system {
+    background: url(Images/icon-systemSelect.png) no-repeat center center;
+    background-size: 22px 22px;
+}
+
+.panel-icon.icon-lishiguanggaoji, .panel-icon.icon-gongdanguanli, .panel-icon.icon-xinxifabu, .panel-icon.icon-icon-test {
+    top: 46%;
+}
+
+.icon-shezhi:before {
+    font-size: 14px;
+}
+
+.panel-icon.icon-xinxifuwu {
+    top: 45%;
+}
+
+.accordion-collapse {
+    background: url('Images/accordion_arrows.png') no-repeat 0 0;
+}
+
+.accordion-expand {
+    background: url('Images/accordion_arrows.png') no-repeat -16px 0;
+}
+
+.tree li {
+    background-color: #001B35;
+    height: 40px;
+}
+
+.sidemenu .tree-node {
+    height: 40px;
+    line-height: 40px;
+    background-color: #001529;
+}
+
+.panel-icon {
+    left: 16px;
+}
+
+.panel-with-icon {
+    padding-left: 48px;
+}
+
+.sidemenu .accordion .accordion-header {
+    color: #fff;
+    padding: 0;
+    border-bottom: 1px solid #001B35;
+}
+
+    .sidemenu .accordion .accordion-header.accordion-header-selected {
+        background: #4F8AEC;
+    }
+
+.sidemenu .tree-node-selected {
+    border-right: none;
+}
+
+.sidemenu .accordion-header:hover {
+    background-color: #4F8AEC;
+    color: #fff;
+}
+
+.sidemenu .accordion-header .panel-title:hover {
+    color: #fff;
+}
+
+.sidemenu .tree-node-hover {
+}
+
+    .sidemenu .tree-node-hover .tree-file {
+        border-color: #4F8AEC;
+    }
+
+    .sidemenu .tree-node-hover .tree-indent {
+        width: 30px;
+        border-right: none;
+    }
+
+    .sidemenu .tree-node-hover .tree-title {
+        padding-left: 16px;
+        color: rgba(255,255,255,1);
+    }
+
+/* 遮罩层 */
+.loading-indicator {
+    height: 80px;
+    width: 80px;
+    background: url( 'Images/loading.gif' );
+    background-repeat: no-repeat;
+    background-position: center center;
+}
+
+.loading-indicator-overlay {
+    background-color: #c1c1c1;
+    opacity: 0.6;
+    filter: alpha(opacity = 60);
+}
+
+
+/* webuploader */
+.webuploader-container {
+    position: relative;
+    height: 32px;
+    overflow: hidden;
+}
+
+.webuploader-element-invisible {
+    position: absolute !important;
+    clip: rect(1px 1px 1px 1px); /* IE6, IE7 */
+    clip: rect(1px,1px,1px,1px);
+}
+
+.webuploader-pick {
+    display: inline-block;
+    cursor: pointer;
+    background: #84909c;
+    height: 32px;
+    width: 70px;
+    line-height: 32px;
+    padding: 0 5px;
+    color: #fff;
+    text-align: center;
+    overflow: hidden;
+    font-size: 14px;
+}
+
+.webuploader-pick-hover {
+    background: #a6b0bb;
+}
+
+.webuploader-pick-disable {
+    opacity: 0.6;
+    pointer-events: none;
+}
+/* north-panel */
+.north-panel {
+    box-sizing: border-box;
+    box-shadow: 0 1px 2px 0 rgba(0,0,0,.1);
+}
+
+.north-bodypanel {
+    /*background:url(Images/north-bg.gif) repeat-x left center;*/
+    background-color: #001529;
+}

@@ -1,0 +1,148 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+html,
+body,
+#qrcode,
+#login,
+#dialForm,
+#videoShow {
+	width: 100%;
+	height: 100%;
+}
+
+body {
+	background: url(call/callBg2.jpg) no-repeat;
+	background-size: cover;
+}
+
+.personInfo {
+	position: absolute;
+	top: 100px;
+	left: 0;
+	width: 100%;
+	height: 100px;
+	text-align: center;
+}
+
+.personInfo img {
+	width: 90px;
+	height: 90px;
+	border-radius: 50%;
+}
+
+.personInfo span {
+	color: #fff;
+	width: 100%;
+	display: block;
+	font-size: 15px;
+	letter-spacing: 3px;
+}
+
+.callBtn {
+	position: absolute;
+	bottom: 30px;
+	width: 100%;
+}
+
+.callBtn ul {
+	width: 100%;
+	list-style: none;
+}
+
+.callBtn ul li {
+	float: left;
+	width: 50%;
+}
+
+.callBtn ul li div {
+	width: 80px;
+	height: 80px;
+	border-radius: 50%;
+	margin: 0 auto;
+	text-align: center;
+	line-height: 110px;
+}
+
+.callBtn ul li div span {
+	width: 100%;
+	height: 100%;
+	display: block;
+}
+
+.callBtn ul li#mic div.open span {
+	background: url(call/mic.png) no-repeat center center;
+	background-size: 43px 43px;
+}
+
+.callBtn ul li#mic.mui-disabled div.open span {
+	background: url(call/micDisabled.fw.png) no-repeat center center;
+	background-size: 43px 43px;
+}
+
+.callBtn ul li#mic div.close span {
+	background: url(call/micStop.png) no-repeat center center;
+	background-size: 43px 43px;
+}
+
+.callBtn ul li#audio div.open span {
+	background: url(call/audioStart.png) no-repeat center center;
+	background-size: 40px 40px;
+}
+
+.callBtn ul li#audio div.close span {
+	background: url(call/audioStop.png) no-repeat center center;
+	background-size: 40px 40px;
+}
+
+.callBtn ul li#phone div.red span {
+	background: url(call/phone.png) no-repeat center center;
+	background-size: 43px 43px;
+}
+
+.callBtn ul li#video div.green span {
+	background: url(call/video.png) no-repeat center center;
+	background-size: 43px 43px;
+}
+
+.callBtn ul li#changeAudio div.close span {
+	background: url(call/switchVoice.png) no-repeat center center;
+	background-size: 40px 40px;
+}
+
+.callBtn ul li span.text {
+	display: block;
+	width: 100%;
+	text-align: center;
+	color: #ccc;
+	letter-spacing: 3px;
+	height: 35px;
+	line-height: 35px;
+	font-size: 13px;
+}
+
+.callBtn ul li div.open {
+	background: #fff;
+}
+
+.callBtn ul li.mui-disabled div.open {
+	background: #ccc;
+}
+
+.callBtn ul li div.red {
+	background: #e14438;
+}
+
+.callBtn ul li div.close {
+	background: rgba(123, 127, 133, 0.65);
+}
+
+.callBtn ul li div.green {
+	background: #32b109;
+}
+
+.callBtn ul li.mui-disabled div.green {
+	background: #ccc;
+}

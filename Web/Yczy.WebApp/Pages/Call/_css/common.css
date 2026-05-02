@@ -1,0 +1,134 @@
+* {
+	touch-action: pan-y;
+}
+
+[v-cloak] {
+	display: none !important;
+}
+
+/*----------------mui.showLoading 提示信息---------------*/
+.mui-show-loading {
+	position: fixed;
+	padding: 5px;
+	width: 120px;
+	min-height: 120px;
+	top: 45%;
+	left: 50%;
+	margin-left: -60px;
+	background: rgba(0, 0, 0, 0.5);
+	text-align: center;
+	border-radius: 5px;
+	color: #FFFFFF;
+	visibility: hidden;
+	margin: 0;
+	z-index: 2000;
+	-webkit-transition-duration: .2s;
+	transition-duration: .2s;
+	opacity: 0;
+	-webkit-transform: scale(0.9) translate(-50%, -50%);
+	transform: scale(0.9) translate(-50%, -50%);
+	-webkit-transform-origin: 0 0;
+	transform-origin: 0 0;
+}
+
+.mui-show-loading.loading-visible {
+	opacity: 1;
+	visibility: visible;
+	-webkit-transform: scale(1) translate(-50%, -50%);
+	transform: scale(1) translate(-50%, -50%);
+}
+
+.mui-show-loading .mui-spinner {
+	margin-top: 24px;
+	width: 36px;
+	height: 36px;
+}
+
+.mui-show-loading .text {
+	line-height: 1.6;
+	font-family: -apple-system-font, "Helvetica Neue", sans-serif;
+	font-size: 14px;
+	margin: 10px 0 0;
+	color: #fff;
+}
+
+.mui-show-loading-mask {
+	position: fixed;
+	z-index: 1000;
+	top: 0;
+	right: 0;
+	left: 0;
+	bottom: 0;
+}
+
+.mui-show-loading-mask-hidden {
+	display: none !important;
+}
+
+.mui-show-success,
+.mui-show-error,
+.mui-show-warning {
+	-webkit-transform-origin: 0;
+	transform-origin: 0;
+	-webkit-animation: none;
+	animation: none;
+}
+
+.mui-show-success::after {
+	background: url(./images/successG.png) no-repeat center center;
+	background-size: 90%;
+	-webkit-transform-origin: 0;
+	transform-origin: 0;
+	-webkit-animation: none;
+	animation: none;
+}
+
+.mui-show-error::after {
+	background: url(./images/errorR.png) no-repeat center center;
+	background-size: 90%;
+	-webkit-transform-origin: 0;
+	transform-origin: 0;
+	-webkit-animation: none;
+	animation: none;
+}
+
+.mui-show-warning::after {
+	background: url(./images/warningY.png) no-repeat center center;
+	background-size: 90%;
+	-webkit-transform-origin: 0;
+	transform-origin: 0;
+	-webkit-animation: none;
+	animation: none;
+}
+
+/*toast信息提示*/
+.mui-toast-container {
+	bottom: 50% !important;
+}
+
+.mui-toast-message {
+	background: rgba(0, 0, 0, 0.8);
+	color: #fff;
+	font-size: 14px;
+	width: auto;
+	padding: 10px 15px 10px 15px;
+}
+
+/***********/
+::-webkit-input-placeholder {
+	/* WebKit browsers */
+	font-size: 14px;
+	color: #fff;
+}
+
+::-moz-placeholder {
+	/* Mozilla Firefox 19+ */
+	font-size: 14px;
+	color: #fff;
+}
+
+:-ms-input-placeholder {
+	/* Internet Explorer 10+ */
+	font-size: 14px;
+	color: #fff;
+}

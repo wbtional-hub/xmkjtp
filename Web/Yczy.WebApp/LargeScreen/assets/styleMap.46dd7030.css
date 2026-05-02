@@ -1,0 +1,294 @@
+/* 设置滚动条的样式 */
+::-webkit-scrollbar {
+    width: 3px;
+}
+/* 滚动槽 */
+::-webkit-scrollbar-track {
+    -webkit-box-shadow: inset006pxrgba(0,0,0,0.3);
+    border-radius: 10px;
+}
+/* 滚动条滑块 */
+::-webkit-scrollbar-thumb {
+    border-radius: 10px;
+    background: rgba(38,111,215,0.5);
+    -webkit-box-shadow: inset006pxrgba(0,0,0,0.5);
+}
+
+    ::-webkit-scrollbar-thumb:window-inactive {
+        background: rgba(38,111,215,0.5);
+    }
+.statisMap {
+    width: 20rem;
+    position: absolute;
+    z-index: 10;
+    overflow: auto;
+    overflow-x: hidden;
+    top: 8rem;
+    bottom: 1rem;
+    height: auto;
+    display: none;
+}
+
+    .statisMap.show {
+        display: grid;
+    }
+
+.legend.show {
+    display: none;
+    right: 27rem;
+}
+
+.statisMap.statisAll {
+    left: 27rem;
+    grid-row-gap: 1rem;
+    /*grid-template-rows:4rem 8rem 10rem auto 18rem;*/
+    grid-template-rows: 4rem 8rem 10rem 1fr 1fr;
+}
+    .statisMap.statisAll.oneFac {
+        left: 1rem;
+        grid-template-rows:0rem 10rem 1fr 1fr;
+    }
+    .statisProc {
+        right: 1rem;
+        top: 7.5rem;
+        width: 24rem;
+        grid-row-gap: 1rem;
+        /* grid-template-rows: 2.5rem calc(33.3% - 4rem) calc(33.3% - 4rem) 6rem auto;*/
+        grid-template-rows: 14rem 1fr 8rem 1fr;
+    }
+
+.statisTitle {
+    color: #efefef;
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: left;
+    height: 4rem;
+    line-height: 4rem;
+    vertical-align: middle;
+}
+
+.statisBack {
+    color: #efefef;
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: left;
+    height: 3rem;
+    width: 3rem;
+    line-height: 3rem;
+    vertical-align: middle;
+    /*   margin-left:0.8rem;*/
+    margin-top: -0.4rem;
+}
+
+.back2Base {
+    display: inline-block;
+    float: left;
+    height: 3rem;
+    width: 3em;
+    line-height: 3rem;
+    background-image: url(../image/close2.svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 2.4rem;
+    border-radius: 3rem;
+}
+
+.statisItem {
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 1rem;
+    border-radius: 0.5rem;
+    border: 1px solid rgb(43,94,126);
+    /*margin: 1rem 0 0 0;*/
+    background-color: rgba(29,41,61,0.9);
+    color: rgb(0,176,240);
+    text-align: center;
+    font-size: 1.2rem;
+    overflow: auto;
+    overflow-x: hidden;
+    box-sizing: border-box;
+}
+
+.statisItem {
+    max-height: 20rem;
+}
+
+.statisFactoryCurr.collapsed {
+    display: none;
+}
+
+.statisAll.collapsed {
+    grid-template-rows: 4rem 8rem 1fr 1fr;
+}
+
+.statisAmNiRej, .statisChange, .statisPassRate, .statisWater {
+    max-height: none;
+}
+
+.statisAmNiRej {
+    margin-top: -1rem;
+    border-top: none;
+    border-radius: 0px 0px 0.5rem 0.5rem;
+}
+
+.statisAmNi {
+    border-bottom: none;
+    border-radius: 0.5rem 0rem 0 0;
+}
+
+.statisChange {
+    max-height: none;
+    min-height: 3rem;
+}
+
+.numInfo {
+    background-image: -webkit-linear-gradient(bottom,#FF9E4D,#F6BD16,yellow);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 2.5rem;
+    height: 4.5rem;
+    line-height: 4.5rem;
+}
+
+.statisXiamen {
+    display: grid;
+    grid-template-columns: 3rem calc(100% - 3rem);
+}
+
+.textVer {
+    vertical-align: middle;
+    writing-mode: vertical-lr;
+    line-height: 3rem;
+}
+
+.slctInfo {
+    outline: none;
+    display: inline-block;
+    padding: 0.5rem 0;
+    font-size: 1.2rem;
+    line-height: 1.5rem;
+    background: rgba(29,41,61,0.7);
+    color: #fff;
+    border: none;
+    width: 100%;
+}
+
+.slctPnt {
+    overflow: hidden;
+    background: rgba(50,66,116,0.7);
+    margin-right: 1rem;
+}
+
+.statisSelect {
+    display: flex;
+    overflow: visible;
+   
+}
+
+/*.statisAmNi {
+    display: grid;
+    grid-template-rows: 2rem 1fr;
+    color: #efefef;
+    text-align: center;
+}
+
+#statisAmNiTitle {
+    line-height: 2rem;
+    text-align: left;
+    margin-left: 1rem;
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+}
+
+#statisAmNIBody {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    color: #efefef;
+    text-align: center;
+}
+
+#statisAmNiTitle {
+    width: 100%;
+}
+*/
+.statisByItem > .statisByItemNum {
+    height: 3rem;
+    box-sizing: border-box;
+    font-size: 2rem;
+    line-height: 3.5rem;
+}
+
+.statisByItem > .statisByTemText {
+    height: calc(100% - 3rem);
+    box-sizing: border-box;
+    padding-top: 0.5rem;
+    font-size: 1.3rem;
+}
+
+.statisByTemText.selected {
+    /*background-color:rgba(55,89,140,0.5);*/
+    background: url(../image/selbg2.png) no-repeat center bottom;
+}
+
+.statisFactoryCurr {
+    display: grid;
+    grid-template-columns: 3rem calc(100% - 3rem);
+}
+
+    .statisFactoryCurr .numInfoWrap {
+        display: grid;
+        grid-template-columns: 50% 50%;
+        grid-template-rows: 50% 50%;
+    }
+
+.numInfo2 {
+    height: 2.2rem;
+    line-height: 3rem;
+    overflow: hidden;
+    /*color: rgb(255,214,153);*/
+    background-image: -webkit-linear-gradient(bottom,#FF9E4D,#F6BD16,yellow);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.numInfo2Text {
+    height: 2rem;
+    line-height: 2rem;
+}
+
+.numInfoNow {
+    color: #ff2222;
+}
+
+.numAddPnt {
+    display: flex;
+}
+
+.numAddPct {
+    /*color: rgb(255,214,153);*/
+    background-image: -webkit-linear-gradient(bottom,#FF9E4D,#F6BD16,yellow);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-size: 1.8rem;
+    font-weight: bold;
+    height: 5rem;
+    line-height: 5rem;
+    vertical-align: middle;
+}
+
+.numAddPctImg {
+    background-image: url(../image/factory/arrow.svg);
+    background-size: 2rem;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 5rem;
+    width: 2rem;
+    vertical-align: middle;
+    line-height: 5rem;
+}
+
+    .numAddPctImg.Minus {
+        transform: rotate(180deg);
+    }

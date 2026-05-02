@@ -1,0 +1,147 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>首页</title>
+    <link href="../Styles/Common/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+    <link href="../Styles/Default/Default.css" rel="stylesheet" />
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Plugins/Encrypt/jsencrypt.min.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/Default.js"></script>
+</head>
+<body id="layout" class="easyui-layout" data-options="fit:true">
+    <div data-options="region:'north',split:true,noheader:true,split:false,border:false,bodyCls:'north-body'" style="height: 60px;">
+        <div class="ui-north-left">
+            <span id="txtSystemName" class="ui-systemName">厦门市政水务数据中台</span>
+        </div>
+        <div class="ui-north-right">
+            <ul class="ui-list-fleft">
+                <li class="ui-item-fleft ui-item-msg-one">
+                    <div class="ui-north-msg-one"><span>离线监测点：</span><span id="lxjcd">0</span><span>个</span></div>
+                </li>
+                <li class="ui-item-fleft ui-item-msg-two">
+                    <div class="ui-north-msg-two"><span>离线站点：</span><span id="lxzd">0</span><span>个</span></div>
+                </li>
+                <li class="ui-item-fleft ui-item-msg-three">
+                    <div class="ui-north-msg-three"><span>报警通知：</span><span id="bjtz">0</span><span>条</span></div>
+                </li>
+                <li class="ui-item-fleft ui-item-time">
+                    <span id="time" class="ui-north-time">2023-07-24 20:20:21</span>
+                </li>
+                <li class="ui-item-fleft ui-lastItem">
+                    <a id="txtUsername" href="javascript:void(0);" class="easyui-menubutton ui-north-username" data-options="menu:'#mm'"></a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div data-options="region:'west',split:false,noheader:true,border:false,onResize:resizeWestPanel" style="width:200px; overflow: hidden; background-color: #f8f8f8;">
+        <div class="ui-west-wrapper">
+            <div class="ui-west-sidemenu">
+                <div class="ui-west-sidemenu-row"><a href="javascript:void(0);" class="ui-west-sidemenu-link ui-west-sidemenu-link-selected">原水泵站</a></div>
+                <div class="ui-west-sidemenu-row"><a href="javascript:void(0);" class="ui-west-sidemenu-link">制水水厂</a></div>
+                <div class="ui-west-sidemenu-row"><a href="javascript:void(0);" class="ui-west-sidemenu-link">管网监测</a></div>
+                <div class="ui-west-sidemenu-row"><a href="javascript:void(0);" class="ui-west-sidemenu-link">二供泵站</a></div>
+                <div class="ui-west-sidemenu-row"><a href="javascript:void(0);" class="ui-west-sidemenu-link">报警记录</a></div>
+            </div>
+            <div class="ui-west-menu">
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePage.html?station=江东泵站&diagram=processDiagram">江东泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePage.html?station=埔仔泵站&diagram=processDiagram">埔仔泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePage.html?station=北引泵站&diagram=processDiagram">北引泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePage.html?station=集美水源站&diagram=processDiagram">集美水源站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePage.html?station=西水东调泵站&diagram=processDiagram">西水东调泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePage.html?station=集翔泵站&diagram=processDiagram">集翔泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePage.html?station=兑山泵站&diagram=processDiagram">兑山泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePage.html?station=莲花泵站&diagram=processDiagram">莲花泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePage.html?station=金山泵站&diagram=processDiagram">金山泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePage.html?station=安兜泵站&diagram=processDiagram">安兜泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePage.html?station=金尚泵站&diagram=processDiagram">金尚泵站</a></div>
+            </div>
+            <div class="ui-west-menu ui-hide">
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePage.html?station=高殿水厂&diagram=processDiagram">高殿水厂</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePage.html?station=莲坂水厂&diagram=processDiagram">莲坂水厂</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePage.html?station=集美水厂&diagram=processDiagram">集美水厂</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePage.html?station=杏林水厂&diagram=processDiagram">杏林水厂</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePage.html?station=海沧水厂&diagram=processDiagram">海沧水厂</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePage.html?station=西山水厂&diagram=processDiagram">西山水厂</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePage.html?station=同安梅山水厂&diagram=processDiagram">同安梅山水厂</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePage.html?station=翔安水厂&diagram=processDiagram">翔安水厂</a></div>
+            </div>
+            <div class="ui-west-menu ui-hide">
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="PressureMonitoringPoint.html?TypeName=压力点">压力监测点</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="MonitoringPoint.html?TypeName=水质点">水质监测点</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="MonitoringPoint.html?TypeName=大用户">流量监测点</a></div>
+            </div>
+            <div class="ui-west-menu ui-hide">
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePageTwo.html?station=瑞景泵站&diagram=processDiagram">瑞景泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePageTwo.html?station=鼓浪屿泵站&diagram=processDiagram">鼓浪屿泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePageTwo.html?station=不见天泵站&diagram=processDiagram">不见天泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePageTwo.html?station=坑内泵站&diagram=processDiagram">坑内泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePageTwo.html?station=万寿泵站&diagram=processDiagram">万寿泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePageTwo.html?station=岳阳泵站&diagram=processDiagram">岳阳泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePageTwo.html?station=仙岳泵站&diagram=processDiagram">仙岳泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePageTwo.html?station=金鸡亭泵站&diagram=processDiagram">金鸡亭泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePageTwo.html?station=东坪山泵站&diagram=processDiagram">东坪山泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePageTwo.html?station=软件园二期泵站&diagram=processDiagram">软件园二期泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePageTwo.html?station=柯厝泵站&diagram=processDiagram">柯厝泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePageTwo.html?station=金鼎泵站&diagram=processDiagram">金鼎泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePageTwo.html?station=东渡泵站&diagram=processDiagram">东渡泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePageTwo.html?station=南山泵站&diagram=processDiagram">南山泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePageTwo.html?station=高科技泵站&diagram=processDiagram">高科技泵站</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="RealtimePageTwo.html?station=北站泵站&diagram=processDiagram">北站泵站</a></div>
+            </div>
+            <div class="ui-west-menu ui-hide">
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="AlarmNoticeList.html">报警通知</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="AlarmList.html">报警记录</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="OfflineStation.html">离线站点</a></div>
+                <div class="ui-west-menu-row"><a href="javascript:void(0);" class="ui-west-menu-link" url="OfflineMonitoringPoint.html">离线监测点</a></div>
+            </div>
+        </div>
+    </div>
+    <div data-options="region:'center',title:'center title',noheader:true,border:false" style="border-bottom: none;background-color: #fff">
+        <iframe id="main" name="main" class="ui-iframe" frameborder="0" src="Desktop.html" onload="loadComplete()"></iframe>
+        <div class="ui-center-tool ui-center-tool-expand"></div>
+    </div>
+    <div class="ui-hide">
+        <iframe id="downloader"></iframe>
+        <div class="warning">
+            <audio id="audioPlayer" class="audio" src="../Styles/Default/Audio/warn.wav" preload="auto" />
+        </div>
+    </div>
+    <div id="mm" style="width:100px;" data-options="onClick:menuHandler">
+        <div data-options="iconCls:'ui-profile'">个人资料</div>
+        <div data-options="iconCls:'ui-changePassword',onClick:changePassword">修改密码</div>
+        <div class="menu-sep"></div>
+        <div data-options="iconCls:'ui-logout'">退出</div>
+    </div>
+    <div class="ui-hide" style="display:none;">
+        <div class="ui-notice">
+            <div class="ui-notice-detail">
+                <div class="ui-notice-row ui-notice-title"><span></span></div>
+                <div class="ui-notice-row">
+                    <div class="ui-notice-row-left"><span class="ui-notice-value ui-notice-level1"></span><span class="ui-notice-unit"></span></div>
+                    <div class="ui-notice-row-right ui-notice-ref"><span>参考值</span><span class="ui-notice-refvalue"></span><span class="ui-notice-unit"></span></div>
+                </div>
+                <div class="ui-notice-row ui-notice-tag"><span></span></div>
+                <div class="ui-notice-row">
+                    <div class="ui-notice-row-left ui-notice-station"></div>
+                    <div class="ui-notice-row-right ui-notice-time"></div>
+                </div>
+            </div>
+            <div class="ui-notice-pagination">
+                <div class="ui-pagination"></div>
+                <div class="ui-pagination-tool">
+                    <input class="ui-btn-confirm" type="button" value="确认" />
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,10 @@
+﻿[
+	{Id:385871352877420544,Name:"公务码头排海闸",TrueTag:"",FalseTag:"",ResetOther:false,OpeningValueTag:"ns=2;s=Gongwumatou.Device1.GateOpenSize1HiSet"},
+	{Id:385871352873226241,Name:"公务码头进水闸",TrueTag:"",FalseTag:"",ResetOther:false,OpeningValueTag:"ns=2;s=Gongwumatou.Device1.GateOpenSize2HiSet"},
+	{Id:385840136992198657,Name:"第一码头排海闸",TrueTag:"",FalseTag:"",ResetOther:false,OpeningValueTag:"ns=2;s=DiyimatouPump.Device1.GateOpenSize1HiSet"},
+	{Id:385845818739003393,Name:"第一码头进水闸",TrueTag:"",FalseTag:"",ResetOther:false,OpeningValueTag:"ns=2;s=DiyimatouPump.Device1.GateOpenSize2HiSet"},
+	{Id:389491576268787712,Name:"和平码头控制模式",TrueTag:"ns=2;s=HepingmatouPump.Device1.AutoHand",FalseTag:"ns=2;s=HepingmatouPump.Device1.AutoHand",ResetOther:false,OpeningValueTag:null},
+	{Id:389485364290654208,Name:"和平码头格栅机",TrueTag:"ns=2;s=HepingmatouPump.Device1.GridStartZZ",FalseTag:"ns=2;s=HepingmatouPump.Device1.GridStartZZ",ResetOther:false,OpeningValueTag:null},
+	{Id:389487250615963648,Name:"和平码头水泵1",TrueTag:"ns=2;s=HepingmatouPump.Device1.PumpStart1",FalseTag:"ns=2;s=HepingmatouPump.Device1.PumpStart1",ResetOther:false,OpeningValueTag:null},
+	{Id:389487773125578752,Name:"和平码头水泵2",TrueTag:"ns=2;s=HepingmatouPump.Device1.PumpStart2",FalseTag:"ns=2;s=HepingmatouPump.Device1.PumpStart2",ResetOther:false,OpeningValueTag:null}
+]

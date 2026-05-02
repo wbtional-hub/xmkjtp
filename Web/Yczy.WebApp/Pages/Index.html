@@ -1,0 +1,75 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>首页-数据中台管理系统</title>
+    <link href="../Styles/Plugins/Reset.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Easyui.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Easyui/Icon.css" rel="stylesheet" />
+    <link href="../Styles/Plugins/Fancybox/jquery.fancybox.min.css" rel="stylesheet" />
+    <link href="../Styles/Common/Common.css" rel="stylesheet" />
+    <link href="../Styles/Index/Index.css" rel="stylesheet" />
+</head>
+<body id="body">
+    <div class="ui-page-loading"></div>
+    <div data-options="region:'north',split:true,noheader:true,split:false,border:false,cls:'north-panel',bodyCls:'north-bodypanel'"
+         style="height: 64px;">
+        <div class="ui-logoBox">
+            <span id="txtSystemName" class="ui-systemName">数据中台管理系统</span>
+            <img id="imgLogo" src="../Styles/Index/Images/logo32.png" class="ui-logoImg ui-hide" />
+        </div>
+        <div class="ui-navBox">
+            <div>
+                <ul class="ui-list-fleft">
+                    <li class="ui-item-fleft">
+                        <a href="javascript:void(0);" onclick="toggleMenu(this);" class="ui-link-expand" title="展开/折叠"></a>
+                    </li>
+                    <li class="ui-item-fleft">
+                        <div id="breadcrumb" class="ui-breadcrumb">
+                            <span><span class="ui-breadcrumb-link ui-breadcrumb-link-first"><span>首页</span></span><span class="ui-breadcrumb-separator">/</span></span>
+                        </div>
+                        <!--<a href="javascript:showDesktop();" class="ui-link-home" title="主页"></a>-->
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+        <div class="ui-userinfoBox">
+            <ul class="ui-list-fleft">
+                <li class="ui-item-fleft">
+                    <a href="javascript:void(0);" class="ui-link-message" title="消息"><span class="ui-link-messagecount ui-hide"></span></a>
+                </li>
+                <li class="ui-item-fleft">
+                    <a href="javascript:void(0);" class="ui-link-help" title="帮助"></a>
+                </li>
+                <li class="ui-item-fleft ui-lastItem">
+                    <a id="txtUsername" href="javascript:void(0);" class="ui-username" data-options="menu:'#mm'">李中华</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div id="west" data-options="region:'west',split:false,noheader:true,border:false,onResize:resizeSidemenu" style="width:208px; overflow: hidden; background-color: #001529;">
+        <div id="sm" class="ui-sidemenu"></div>
+    </div>
+    <div data-options="region:'center',title:'center title',noheader:true,border:false" style="border-bottom: none;background-color: #fff">
+        <iframe id="main" name="main" class="ui-iframe" frameborder="0" src="Desktop.html"></iframe>
+    </div>
+    <div class="ui-hide">
+        <iframe id="downloader"></iframe>
+    </div>
+    <div id="mm" style="width:100px;" data-options="onClick:menuHandler">
+        <div data-options="iconCls:'ui-profile'">个人资料</div>
+        <div data-options="iconCls:'ui-changePassword',onClick:changePassword">修改密码</div>
+        <div class="menu-sep"></div>
+        <div data-options="iconCls:'ui-logout'">退出</div>
+    </div>
+    <script src="../Scripts/Plugins/jQuery/jquery.min.js" type="text/javascript"></script>
+    <script src="../Scripts/Plugins/Easyui/jquery.easyui.min.js"></script>
+    <script src="../Scripts/Plugins/Easyui/easyui-lang-zh_CN.js"></script>
+    <script src="../Scripts/Plugins/jquery.cookie.min.js"></script>
+    <script src="../Scripts/Plugins/jquery.showLoading.min.js"></script>
+    <script src="../Scripts/Plugins/Fancybox/jquery.fancybox.min.js"></script>
+    <script src="../Scripts/Common.js"></script>
+    <script src="../Scripts/Index.js" type="text/javascript"></script>
+</body>
+</html>
